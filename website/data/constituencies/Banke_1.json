@@ -1,0 +1,1046 @@
+{
+  "province": "Lumbini Province",
+  "district": "Banke",
+  "constituency": 1,
+  "local_levels": [
+    "कोहलपुर नगरपालिका",
+    "नरैनापुर गाउँपालिका",
+    "राप्तीसोनारी गाउँपालिका"
+  ],
+  "rsp_members": {
+    "total": 2557,
+    "members": []
+  },
+  "election_2079": {
+    "margin_absolute": 5394,
+    "margin_pct": 7.62,
+    "winner_party": "UML",
+    "runner_up_party": "Maoist",
+    "winner_party_np": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+    "runner_up_party_np": "नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)(एकल चुनाव चिन्ह)",
+    "rsp_candidate": "आनन्द बाबु काफ्ले",
+    "rsp_votes": 10071,
+    "rsp_vote_share": 14.22,
+    "rsp_rank": 4,
+    "winner_votes": 25026,
+    "winner_name": "सुर्य प्रसाद ढकाल",
+    "total_valid_votes": 70811,
+    "total_candidates": 11,
+    "runner_up_name": "महेश्‍वर जंग गहतराज (अथक)",
+    "runner_up_votes": 19632,
+    "gap_to_winner_abs": 14955,
+    "gap_to_winner_pct": 21.12,
+    "candidates": [
+      {
+        "name": "सुर्य प्रसाद ढकाल",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "party_abbrev": "UML",
+        "votes": 25026,
+        "rank": 1
+      },
+      {
+        "name": "महेश्‍वर जंग गहतराज (अथक)",
+        "party": "नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)(एकल चुनाव चिन्ह)",
+        "party_abbrev": "Maoist",
+        "votes": 19632,
+        "rank": 2
+      },
+      {
+        "name": "सुरेश कुमार चौधरी",
+        "party": "नागरिक उन्मुक्ति पार्टी",
+        "party_abbrev": "NUP",
+        "votes": 11465,
+        "rank": 3
+      },
+      {
+        "name": "आनन्द बाबु काफ्ले",
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 10071,
+        "rank": 4
+      },
+      {
+        "name": "राम कुमार यादव",
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 2693,
+        "rank": 5
+      },
+      {
+        "name": "प्रदिप कुमार शाह",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 925,
+        "rank": 6
+      },
+      {
+        "name": "राम चरण चौधरी",
+        "party": "लोकतान्त्रिक समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "LSP",
+        "votes": 388,
+        "rank": 7
+      },
+      {
+        "name": "नवीन कुमार शाही",
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "नेपाल मजदुर किसान पार्टी",
+        "votes": 257,
+        "rank": 8
+      },
+      {
+        "name": "भक्त बहादुर थापा मगर",
+        "party": "नेपालका लागि नेपाली पार्टी",
+        "party_abbrev": "NLP",
+        "votes": 142,
+        "rank": 9
+      },
+      {
+        "name": "कुन्ती शर्मा",
+        "party": "नेपाली कांग्रेस (बी.पी.)",
+        "party_abbrev": "NC-BP",
+        "votes": 134,
+        "rank": 10
+      },
+      {
+        "name": "उब्जङ शाही",
+        "party": "नेपाल कम्युनिष्ट पार्टी माओवादी समाजवादी",
+        "party_abbrev": "Maoist",
+        "votes": 78,
+        "rank": 11
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 124725,
+    "estimated_turnout": 78578,
+    "turnout_rate": 0.63,
+    "win_target": 21272,
+    "rsp_base_votes": 10071,
+    "swing_pool": 114654,
+    "votes_needed": 11201,
+    "required_capture_rate": 44.7,
+    "difficulty": "challenging",
+    "enp": 4.0,
+    "rsp_2079_votes": 10071,
+    "rsp_2079_share": 14.22
+  },
+  "total_voters": 124725,
+  "total_male": 62358,
+  "total_female": 62367,
+  "polling_stations": [
+    {
+      "name": "कृष्ण मा.वि., कौशिलानगर",
+      "municipality": "कोहलपुर नगरपालिका",
+      "ward": "1",
+      "total": 2826,
+      "male": 1307,
+      "female": 1519,
+      "swing_voters": 524,
+      "first_time": 106,
+      "top_community": {
+        "मगर": 200,
+        "थापा": 143,
+        "सुनार": 134
+      }
+    },
+    {
+      "name": "त्रिभुवन मा.वि. कोहलपुर",
+      "municipality": "कोहलपुर नगरपालिका",
+      "ward": "10",
+      "total": 4782,
+      "male": 2257,
+      "female": 2525,
+      "swing_voters": 799,
+      "first_time": 122,
+      "top_community": {
+        "थारु": 786,
+        "शर्मा": 212,
+        "थापा": 182
+      }
+    },
+    {
+      "name": "श्री बागेश्वरी बहुमुखी क्याम्पस कोहलपुर",
+      "municipality": "कोहलपुर नगरपालिका",
+      "ward": "11",
+      "total": 6878,
+      "male": 3182,
+      "female": 3696,
+      "swing_voters": 1145,
+      "first_time": 230,
+      "top_community": {
+        "थारु": 1136,
+        "चौधरी": 217,
+        "थापा": 209
+      }
+    },
+    {
+      "name": "ज्ञानज्योती मा.वि. चप्परगौडी",
+      "municipality": "कोहलपुर नगरपालिका",
+      "ward": "12",
+      "total": 5903,
+      "male": 2816,
+      "female": 3087,
+      "swing_voters": 1235,
+      "first_time": 246,
+      "top_community": {
+        "थारु": 331,
+        "मगर": 208,
+        "खत्री": 195
+      }
+    },
+    {
+      "name": "विद्याज्योती प्रा.बि. चपरगौडी",
+      "municipality": "कोहलपुर नगरपालिका",
+      "ward": "13",
+      "total": 3866,
+      "male": 1854,
+      "female": 2012,
+      "swing_voters": 774,
+      "first_time": 129,
+      "top_community": {
+        "वली": 441,
+        "थारु": 406,
+        "मगर": 313
+      }
+    },
+    {
+      "name": "राम मा.वि. हवलदारपुर",
+      "municipality": "कोहलपुर नगरपालिका",
+      "ward": "14",
+      "total": 3035,
+      "male": 1548,
+      "female": 1487,
+      "swing_voters": 516,
+      "first_time": 94,
+      "top_community": {
+        "खटिक": 247,
+        "थापा": 162,
+        "मगर": 162
+      }
+    },
+    {
+      "name": "ने.रा.आ.बि. चन्‍नहवा",
+      "municipality": "कोहलपुर नगरपालिका",
+      "ward": "15",
+      "total": 1139,
+      "male": 547,
+      "female": 592,
+      "swing_voters": 198,
+      "first_time": 25,
+      "top_community": {
+        "थारु": 730,
+        "थरुनी": 230,
+        "चौधरी": 34
+      }
+    },
+    {
+      "name": "ने.रा.आ.बि. चौधरिया गाउँ",
+      "municipality": "कोहलपुर नगरपालिका",
+      "ward": "15",
+      "total": 2192,
+      "male": 1139,
+      "female": 1053,
+      "swing_voters": 304,
+      "first_time": 31,
+      "top_community": {
+        "थारु": 725,
+        "थरुनी": 183,
+        "चौधरी": 166
+      }
+    },
+    {
+      "name": "मुक्ति आधारभूत विद्यालय, मुक्तिनगर",
+      "municipality": "कोहलपुर नगरपालिका",
+      "ward": "2",
+      "total": 2498,
+      "male": 1154,
+      "female": 1344,
+      "swing_voters": 388,
+      "first_time": 77,
+      "top_community": {
+        "थारु": 307,
+        "शाही": 196,
+        "वली": 94
+      }
+    },
+    {
+      "name": "लक्ष्मी मा.वि. बर्दहवा",
+      "municipality": "कोहलपुर नगरपालिका",
+      "ward": "2",
+      "total": 5524,
+      "male": 2498,
+      "female": 3026,
+      "swing_voters": 1138,
+      "first_time": 248,
+      "top_community": {
+        "थारु": 743,
+        "शाही": 285,
+        "थापा": 167
+      }
+    },
+    {
+      "name": "जनता मा.बि. मैटहवा",
+      "municipality": "कोहलपुर नगरपालिका",
+      "ward": "3",
+      "total": 4410,
+      "male": 2098,
+      "female": 2312,
+      "swing_voters": 816,
+      "first_time": 176,
+      "top_community": {
+        "थारु": 1208,
+        "शाही": 189,
+        "जैसी": 127
+      }
+    },
+    {
+      "name": "मदरसा हिमालय गरिब नवाज प्राथमिक विद्यालय, वेडनपुर",
+      "municipality": "कोहलपुर नगरपालिका",
+      "ward": "4",
+      "total": 2141,
+      "male": 1066,
+      "female": 1075,
+      "swing_voters": 430,
+      "first_time": 95,
+      "top_community": {
+        "थारु": 497,
+        "बेडुवा": 213,
+        "थरुनी": 106
+      }
+    },
+    {
+      "name": "सिद्धार्थ मा.वि. भवन रझेना पश्चिम",
+      "municipality": "कोहलपुर नगरपालिका",
+      "ward": "5",
+      "total": 4165,
+      "male": 1948,
+      "female": 2216,
+      "swing_voters": 779,
+      "first_time": 153,
+      "top_community": {
+        "थारु": 642,
+        "शाही": 208,
+        "मगर": 116
+      }
+    },
+    {
+      "name": "सिद्धार्थ मा.वि. भवन रझेना दक्षिण",
+      "municipality": "कोहलपुर नगरपालिका",
+      "ward": "6",
+      "total": 2620,
+      "male": 1254,
+      "female": 1366,
+      "swing_voters": 466,
+      "first_time": 94,
+      "top_community": {
+        "थारु": 977,
+        "थरुनी": 134,
+        "चौधरी": 83
+      }
+    },
+    {
+      "name": "ने.रा.आ.वि. लखनावार",
+      "municipality": "कोहलपुर नगरपालिका",
+      "ward": "7",
+      "total": 1750,
+      "male": 857,
+      "female": 893,
+      "swing_voters": 279,
+      "first_time": 37,
+      "top_community": {
+        "थारु": 586,
+        "चौधरी": 161,
+        "थरुनी": 155
+      }
+    },
+    {
+      "name": "सरस्वती मा.वि., पिपरी",
+      "municipality": "कोहलपुर नगरपालिका",
+      "ward": "8",
+      "total": 3300,
+      "male": 1552,
+      "female": 1748,
+      "swing_voters": 621,
+      "first_time": 127,
+      "top_community": {
+        "खत्री": 154,
+        "मगर": 149,
+        "सुनार": 144
+      }
+    },
+    {
+      "name": "९ नं वडा कार्यालय, ठाकुरपुर",
+      "municipality": "कोहलपुर नगरपालिका",
+      "ward": "9",
+      "total": 2325,
+      "male": 1156,
+      "female": 1169,
+      "swing_voters": 420,
+      "first_time": 82,
+      "top_community": {
+        "थारु": 443,
+        "साई": 213,
+        "चौधरी": 120
+      }
+    },
+    {
+      "name": "ने.रा. प्रा.बि बानियाँगाउँ",
+      "municipality": "नरैनापुर गाउँपालिका",
+      "ward": "1",
+      "total": 1664,
+      "male": 992,
+      "female": 672,
+      "swing_voters": 185,
+      "first_time": 33,
+      "top_community": {
+        "खाँ": 236,
+        "अहिर": 155,
+        "पासी": 133
+      }
+    },
+    {
+      "name": "ने.रा. प्रा.बि महतनिया",
+      "municipality": "नरैनापुर गाउँपालिका",
+      "ward": "1",
+      "total": 1387,
+      "male": 792,
+      "female": 595,
+      "swing_voters": 213,
+      "first_time": 37,
+      "top_community": {
+        "खाँ": 212,
+        "शेष": 209,
+        "जोलाह": 129
+      }
+    },
+    {
+      "name": "आदर्शनगर मा.बि. लक्ष्मणपुर",
+      "municipality": "नरैनापुर गाउँपालिका",
+      "ward": "2",
+      "total": 1346,
+      "male": 833,
+      "female": 513,
+      "swing_voters": 116,
+      "first_time": 12,
+      "top_community": {
+        "खाँ": 359,
+        "पठानिन": 84,
+        "शेष": 84
+      }
+    },
+    {
+      "name": "२ नं वडा कार्यालय लक्ष्मणपुर",
+      "municipality": "नरैनापुर गाउँपालिका",
+      "ward": "2",
+      "total": 1396,
+      "male": 807,
+      "female": 589,
+      "swing_voters": 125,
+      "first_time": 13,
+      "top_community": {
+        "खाँ": 468,
+        "पठानिन": 181,
+        "शेष": 69
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.वि. शंकरनगर कोटिया",
+      "municipality": "नरैनापुर गाउँपालिका",
+      "ward": "3",
+      "total": 2562,
+      "male": 1503,
+      "female": 1059,
+      "swing_voters": 293,
+      "first_time": 44,
+      "top_community": {
+        "खाँ": 562,
+        "पठानिन": 241,
+        "चमार": 195
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि. जयरामपुरुवा",
+      "municipality": "नरैनापुर गाउँपालिका",
+      "ward": "4",
+      "total": 1614,
+      "male": 971,
+      "female": 643,
+      "swing_voters": 154,
+      "first_time": 15,
+      "top_community": {
+        "खाँ": 338,
+        "अहिर": 177,
+        "यादव": 131
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.वि. खोदावाँ",
+      "municipality": "नरैनापुर गाउँपालिका",
+      "ward": "4",
+      "total": 1379,
+      "male": 829,
+      "female": 550,
+      "swing_voters": 173,
+      "first_time": 12,
+      "top_community": {
+        "खाँ": 262,
+        "कुर्मी": 67,
+        "पठानिन": 62
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि. जमुनहा",
+      "municipality": "नरैनापुर गाउँपालिका",
+      "ward": "5",
+      "total": 1416,
+      "male": 844,
+      "female": 572,
+      "swing_voters": 147,
+      "first_time": 14,
+      "top_community": {
+        "खाँ": 454,
+        "यादव": 186,
+        "तमोली": 70
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि. भगवानपुर",
+      "municipality": "नरैनापुर गाउँपालिका",
+      "ward": "5",
+      "total": 871,
+      "male": 505,
+      "female": 366,
+      "swing_voters": 80,
+      "first_time": 10,
+      "top_community": {
+        "तिवारी": 130,
+        "खाँ": 95,
+        "मुकेरी": 92
+      }
+    },
+    {
+      "name": "महेन्द्र मा.बि. मटेहिया",
+      "municipality": "नरैनापुर गाउँपालिका",
+      "ward": "5",
+      "total": 1589,
+      "male": 920,
+      "female": 669,
+      "swing_voters": 186,
+      "first_time": 19,
+      "top_community": {
+        "यादव": 426,
+        "शेष": 94,
+        "अहिर": 86
+      }
+    },
+    {
+      "name": "जय किसान माध्यमिक विद्यालय जमुनी",
+      "municipality": "नरैनापुर गाउँपालिका",
+      "ward": "6",
+      "total": 2024,
+      "male": 1093,
+      "female": 931,
+      "swing_voters": 258,
+      "first_time": 42,
+      "top_community": {
+        "मुराउ": 228,
+        "मौर्य": 155,
+        "मुकेरी": 155
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि कोदरबेटवा",
+      "municipality": "नरैनापुर गाउँपालिका",
+      "ward": "6",
+      "total": 1538,
+      "male": 924,
+      "female": 614,
+      "swing_voters": 140,
+      "first_time": 19,
+      "top_community": {
+        "राढ": 229,
+        "यादव": 165,
+        "मुराउ": 106
+      }
+    },
+    {
+      "name": "कुसुमेश्वर मा.वि. बैरीया",
+      "municipality": "राप्तीसोनारी गाउँपालिका",
+      "ward": "1",
+      "total": 2378,
+      "male": 1191,
+      "female": 1187,
+      "swing_voters": 485,
+      "first_time": 91,
+      "top_community": {
+        "कुमाल": 558,
+        "खुना": 220,
+        "चौधरी": 164
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.वि. गाभर",
+      "municipality": "राप्तीसोनारी गाउँपालिका",
+      "ward": "1",
+      "total": 855,
+      "male": 438,
+      "female": 417,
+      "swing_voters": 150,
+      "first_time": 30,
+      "top_community": {
+        "कुमाल": 128,
+        "भण्डारी": 64,
+        "वली": 64
+      }
+    },
+    {
+      "name": "सिद्देश्वर मा.बि. लौकी",
+      "municipality": "राप्तीसोनारी गाउँपालिका",
+      "ward": "1",
+      "total": 1220,
+      "male": 605,
+      "female": 615,
+      "swing_voters": 199,
+      "first_time": 27,
+      "top_community": {
+        "खुना": 123,
+        "चौधरी": 113,
+        "खड्का": 107
+      }
+    },
+    {
+      "name": "जयदुर्गा प्रा.वि., मदुवा",
+      "municipality": "राप्तीसोनारी गाउँपालिका",
+      "ward": "2",
+      "total": 2537,
+      "male": 1228,
+      "female": 1309,
+      "swing_voters": 564,
+      "first_time": 98,
+      "top_community": {
+        "थारु": 888,
+        "वली": 164,
+        "चौधरी": 138
+      }
+    },
+    {
+      "name": "दुर्गाभवानी मा.बि. शम्शेरगन्ज",
+      "municipality": "राप्तीसोनारी गाउँपालिका",
+      "ward": "2",
+      "total": 2308,
+      "male": 1139,
+      "female": 1169,
+      "swing_voters": 443,
+      "first_time": 55,
+      "top_community": {
+        "खत्री": 361,
+        "थारु": 315,
+        "मगर": 112
+      }
+    },
+    {
+      "name": "ने.रा.मा.वि. अगैया",
+      "municipality": "राप्तीसोनारी गाउँपालिका",
+      "ward": "2",
+      "total": 463,
+      "male": 235,
+      "female": 228,
+      "swing_voters": 84,
+      "first_time": 16,
+      "top_community": {
+        "थारु": 89,
+        "थापा": 38,
+        "चौधरी": 30
+      }
+    },
+    {
+      "name": "सहिदस्मारक आ.बि. खोरिया",
+      "municipality": "राप्तीसोनारी गाउँपालिका",
+      "ward": "2",
+      "total": 1647,
+      "male": 808,
+      "female": 839,
+      "swing_voters": 269,
+      "first_time": 29,
+      "top_community": {
+        "थारु": 474,
+        "खत्री": 198,
+        "वली": 152
+      }
+    },
+    {
+      "name": "सरस्वती मा.वि. भवनीयापुर",
+      "municipality": "राप्तीसोनारी गाउँपालिका",
+      "ward": "3",
+      "total": 4271,
+      "male": 2046,
+      "female": 2225,
+      "swing_voters": 897,
+      "first_time": 137,
+      "top_community": {
+        "थारु": 2915,
+        "चौधरी": 440,
+        "श्रेष्ठ": 53
+      }
+    },
+    {
+      "name": "जनशक्ती मा.बि. बैजापुर",
+      "municipality": "राप्तीसोनारी गाउँपालिका",
+      "ward": "4",
+      "total": 2899,
+      "male": 1428,
+      "female": 1471,
+      "swing_voters": 578,
+      "first_time": 92,
+      "top_community": {
+        "थारु": 1394,
+        "चौधरी": 291,
+        "भण्डारी": 107
+      }
+    },
+    {
+      "name": "ने.रा.आ.वि. सूर्यलालपुर",
+      "municipality": "राप्तीसोनारी गाउँपालिका",
+      "ward": "4",
+      "total": 2726,
+      "male": 1344,
+      "female": 1382,
+      "swing_voters": 459,
+      "first_time": 66,
+      "top_community": {
+        "थारु": 1903,
+        "चौधरी": 255,
+        "थरुनी": 50
+      }
+    },
+    {
+      "name": "ने.रा.मा.बि. चिलहरिया",
+      "municipality": "राप्तीसोनारी गाउँपालिका",
+      "ward": "5",
+      "total": 2509,
+      "male": 1279,
+      "female": 1230,
+      "swing_voters": 393,
+      "first_time": 55,
+      "top_community": {
+        "थारु": 1455,
+        "वली": 119,
+        "चौधरी": 98
+      }
+    },
+    {
+      "name": "भुवरभवानी मा.वि. बिनौना",
+      "municipality": "राप्तीसोनारी गाउँपालिका",
+      "ward": "5",
+      "total": 3026,
+      "male": 1484,
+      "female": 1542,
+      "swing_voters": 498,
+      "first_time": 81,
+      "top_community": {
+        "थारु": 1821,
+        "वली": 139,
+        "चौधरी": 133
+      }
+    },
+    {
+      "name": "ने.रा.मा.वि. गुलरी",
+      "municipality": "राप्तीसोनारी गाउँपालिका",
+      "ward": "6",
+      "total": 1959,
+      "male": 987,
+      "female": 971,
+      "swing_voters": 321,
+      "first_time": 40,
+      "top_community": {
+        "थारु": 1082,
+        "मगर": 94,
+        "चौधरी": 87
+      }
+    },
+    {
+      "name": "सिद्धेश्वरी मा.वि. सिद्यनवा",
+      "municipality": "राप्तीसोनारी गाउँपालिका",
+      "ward": "6",
+      "total": 3654,
+      "male": 1728,
+      "female": 1926,
+      "swing_voters": 678,
+      "first_time": 109,
+      "top_community": {
+        "थारु": 2095,
+        "चौधरी": 233,
+        "मगर": 222
+      }
+    },
+    {
+      "name": "अमर ज्योती मा.बि. नन्कौपुर",
+      "municipality": "राप्तीसोनारी गाउँपालिका",
+      "ward": "7",
+      "total": 1816,
+      "male": 985,
+      "female": 831,
+      "swing_voters": 267,
+      "first_time": 56,
+      "top_community": {
+        "थारु": 332,
+        "खाँ": 122,
+        "शेष": 91
+      }
+    },
+    {
+      "name": "ने.रा.आ.वि. फत्तेपुर",
+      "municipality": "राप्तीसोनारी गाउँपालिका",
+      "ward": "7",
+      "total": 1424,
+      "male": 849,
+      "female": 575,
+      "swing_voters": 176,
+      "first_time": 24,
+      "top_community": {
+        "गद्दी": 268,
+        "मुराउ": 182,
+        "मौर्य": 77
+      }
+    },
+    {
+      "name": "फत्तेपुर स्वास्थ्य चौकी सर्रा",
+      "municipality": "राप्तीसोनारी गाउँपालिका",
+      "ward": "7",
+      "total": 2763,
+      "male": 1444,
+      "female": 1319,
+      "swing_voters": 427,
+      "first_time": 55,
+      "top_community": {
+        "थारु": 1376,
+        "चौधरी": 169,
+        "थरुनी": 93
+      }
+    },
+    {
+      "name": "शिवशक्ति मा.वि. पेरानी",
+      "municipality": "राप्तीसोनारी गाउँपालिका",
+      "ward": "8",
+      "total": 3924,
+      "male": 1881,
+      "female": 2043,
+      "swing_voters": 788,
+      "first_time": 101,
+      "top_community": {
+        "थारु": 681,
+        "खत्री": 383,
+        "खड्का": 281
+      }
+    },
+    {
+      "name": "जनता मा.वि. बैजनाथपुर",
+      "municipality": "राप्तीसोनारी गाउँपालिका",
+      "ward": "9",
+      "total": 4208,
+      "male": 2013,
+      "female": 2195,
+      "swing_voters": 871,
+      "first_time": 127,
+      "top_community": {
+        "थारु": 1212,
+        "वली": 441,
+        "खत्री": 378
+      }
+    }
+  ],
+  "swing_voters": 21449,
+  "female_ratio": 50.0,
+  "first_time_voters": 3631,
+  "top_communities": {
+    "थारु": 27549,
+    "खाँ": 3108,
+    "चौधरी": 2932,
+    "खत्री": 1669,
+    "वली": 1614,
+    "मगर": 1576,
+    "थरुनी": 951,
+    "यादव": 908,
+    "थापा": 901,
+    "शाही": 878,
+    "कुमाल": 686,
+    "पठानिन": 568,
+    "शेष": 547,
+    "मुराउ": 516,
+    "अहिर": 418,
+    "खड्का": 388,
+    "खुना": 343,
+    "सुनार": 278,
+    "गद्दी": 268,
+    "खटिक": 247
+  },
+  "age_distribution": {
+    "36-50": 41613,
+    "26-35": 31370,
+    "51-65": 24715,
+    "65+": 16702,
+    "18-25": 10326
+  },
+  "average_age": 44.9,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Musalman": 110004,
+      "Kshetri": 95389,
+      "Tharu": 80776,
+      "Magar": 33197,
+      "Brahman - Hill": 31133,
+      "Yadav": 26143,
+      "Bishwokarma": 25092,
+      "Thakuri": 23801,
+      "Kurmi": 14047,
+      "Brahman - Tarai": 7322,
+      "Chamar/Harijan/Ram": 6930,
+      "Pariyar": 5784,
+      "Baniyan": 4990,
+      "Koiri/Kushwaha": 4767,
+      "Dhobi": 3488,
+      "Dusadh/Pasawan/Pasi": 3381,
+      "Kanu": 2212,
+      "Sanyasi/Dasnami": 2073,
+      "Gurung": 1934,
+      "Khatik": 1603,
+      "Kori": 1440,
+      "Kumal": 1315,
+      "Gaderi/Bhediyar": 1175,
+      "Nuniya": 1112
+    },
+    "religion": {
+      "hindu": 470681,
+      "islam": 112160,
+      "christian": 9507,
+      "bouddha": 4007,
+      "sikha": 717,
+      "kirat": 103,
+      "prakriti": 52,
+      "bon": 33,
+      "jain": 21,
+      "bahai": 18
+    },
+    "mother_tongue": {
+      "Nepali": 248225,
+      "Avadhi": 223859,
+      "Tharu": 80134,
+      "Urdu": 18809,
+      "Hindi": 12343,
+      "Magar Dhut": 6052,
+      "Nepalbhasha (Newari)": 1754,
+      "Khash": 1100,
+      "Maithili": 925,
+      "Gurung": 297,
+      "Bhojpuri": 193,
+      "Rajbanshi": 166,
+      "Mugali": 129,
+      "Magar Kham": 90,
+      "Others": 73,
+      "Tamang": 61,
+      "Kumal": 40,
+      "Kagate": 22,
+      "Sadhani": 15
+    },
+    "literacy": {
+      "read_write": 397236,
+      "read_only": 2874,
+      "cannot_read_write": 142552,
+      "total": 542958
+    },
+    "marital_status": {
+      "never_married": 163057,
+      "married": 294802,
+      "widow": 19457,
+      "divorced": 737,
+      "separated": 1621
+    },
+    "total_ethnic_groups": 24,
+    "census_population": 603194,
+    "census_pop_male": 296745,
+    "census_pop_female": 306449
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 69765,
+    "total_parties": 47,
+    "winner_party": "CPN-ML",
+    "winner_party_np": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+    "winner_votes": 16876,
+    "rsp_votes": 8992,
+    "rsp_vote_share": 12.89,
+    "rsp_rank": 5,
+    "rsp_gap_to_winner": 7884,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 16876,
+        "vote_share": 24.19
+      },
+      {
+        "rank": 2,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 14218,
+        "vote_share": 20.38
+      },
+      {
+        "rank": 3,
+        "party": "नागरिक उन्मुक्ति पार्टी",
+        "party_abbrev": "NUP",
+        "votes": 9997,
+        "vote_share": 14.33
+      },
+      {
+        "rank": 4,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 8993,
+        "vote_share": 12.89
+      },
+      {
+        "rank": 5,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 8992,
+        "vote_share": 12.89
+      },
+      {
+        "rank": 6,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 5142,
+        "vote_share": 7.37
+      },
+      {
+        "rank": 7,
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 2482,
+        "vote_share": 3.56
+      },
+      {
+        "rank": 8,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 460,
+        "vote_share": 0.66
+      },
+      {
+        "rank": 9,
+        "party": "जनमत पार्टी",
+        "party_abbrev": "Janmat",
+        "votes": 336,
+        "vote_share": 0.48
+      },
+      {
+        "rank": 10,
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "NMKP",
+        "votes": 332,
+        "vote_share": 0.48
+      }
+    ]
+  }
+}

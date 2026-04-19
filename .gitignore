@@ -1,0 +1,29 @@
+# Sensitive Raw Data
+website/data/Swing Voters List/
+website/data/Extracted members data/
+website/data/Polling Station Data/
+website/data/nepal_caste_ethnicity_macrodata.json
+website/data/nepal_additional_macrodata.json
+
+# Large AI/Processed Artifacts
+ai_chunks/
+ai_data/
+briefings/
+nepali_docs/
+*.rar
+*.zip
+*.pdf
+*.txt
+
+# Dev & OS files
+.vscode/
+.env
+node_modules/
+dist/
+Thumbs.db
+.DS_Store
+
+# Utility Scripts
+scrub_pii.py
+test_dir/
+sanitized_repo/

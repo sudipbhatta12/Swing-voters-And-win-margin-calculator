@@ -1,0 +1,1028 @@
+{
+  "province": "Koshi Province",
+  "district": "Jhapa",
+  "constituency": 1,
+  "local_levels": [
+    "बुद्धशान्ति गाउँपालिका",
+    "भद्रपुर नगरपालिका",
+    "मेचीनगर नगरपालिका"
+  ],
+  "rsp_members": {
+    "total": 2221,
+    "members": []
+  },
+  "election_2079": {
+    "margin_absolute": 14275,
+    "margin_pct": 18.52,
+    "winner_party": "NC",
+    "runner_up_party": "UML",
+    "winner_party_np": "नेपाली काँग्रेस",
+    "runner_up_party_np": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+    "rsp_candidate": "ओमनाथ भण्डारी",
+    "rsp_votes": 8564,
+    "rsp_vote_share": 11.11,
+    "rsp_rank": 3,
+    "gap_to_winner_abs": 31060,
+    "gap_to_winner_pct": 40.3,
+    "winner_votes": 39624,
+    "winner_name": "विश्व प्रकाश शर्मा",
+    "total_valid_votes": 77071,
+    "total_candidates": 15,
+    "runner_up_name": "अग्नि प्रसाद खरेल",
+    "runner_up_votes": 25349,
+    "candidates": [
+      {
+        "name": "विश्व प्रकाश शर्मा",
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 39624,
+        "rank": 1
+      },
+      {
+        "name": "अग्नि प्रसाद खरेल",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "party_abbrev": "UML",
+        "votes": 25349,
+        "rank": 2
+      },
+      {
+        "name": "ओमनाथ भण्डारी",
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 8564,
+        "rank": 3
+      },
+      {
+        "name": "सन्तोष तामाङ्ग",
+        "party": "मंगोल नेशनल अर्गनाइजेसन",
+        "party_abbrev": "MNO",
+        "votes": 1577,
+        "rank": 4
+      },
+      {
+        "name": "पदममाया लिम्बु",
+        "party": "संघीय लोकतान्त्रिक राष्ट्रिय मञ्च",
+        "party_abbrev": "SLRM",
+        "votes": 386,
+        "rank": 5
+      },
+      {
+        "name": "राधा थापा",
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 363,
+        "rank": 6
+      },
+      {
+        "name": "ठण्डबहादुर अधिकारी",
+        "party": "हाम्रो नेपाली पार्टी",
+        "party_abbrev": "HNP",
+        "votes": 331,
+        "rank": 7
+      },
+      {
+        "name": "ओलीन राजवंशी",
+        "party": "लोकतान्त्रिक समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "LSP",
+        "votes": 304,
+        "rank": 8
+      },
+      {
+        "name": "मुकुन्द दाहाल",
+        "party": "नेपालका लागि नेपाली पार्टी",
+        "party_abbrev": "NLP",
+        "votes": 209,
+        "rank": 9
+      },
+      {
+        "name": "बिकास राजवंशी",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 126,
+        "rank": 10
+      },
+      {
+        "name": "विदुर कुमार खतिवडा",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 103,
+        "rank": 11
+      },
+      {
+        "name": "चित्रहाङ जबेगु",
+        "party": "राष्ट्रिय जनमुक्ति पार्टी",
+        "party_abbrev": "RJP",
+        "votes": 48,
+        "rank": 12
+      },
+      {
+        "name": "रमेश बास्तोला",
+        "party": "जनसमाजवादी पार्टी नेपाल",
+        "party_abbrev": "JanaSam",
+        "votes": 46,
+        "rank": 13
+      },
+      {
+        "name": "राम कुमार काफ्ले",
+        "party": "नेपाल जनता पार्टी",
+        "party_abbrev": "नेपाल जनता पार्टी",
+        "votes": 27,
+        "rank": 14
+      },
+      {
+        "name": "केन्द्र कुमारी दाहाल",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 14,
+        "rank": 15
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 131067,
+    "estimated_turnout": 79951,
+    "turnout_rate": 0.61,
+    "win_target": 33680,
+    "rsp_base_votes": 8564,
+    "swing_pool": 26148,
+    "votes_needed": 25116,
+    "required_capture_rate": 96.1,
+    "difficulty": "uphill",
+    "enp": 2.6,
+    "rsp_2079_votes": 8564,
+    "rsp_2079_share": 11.11
+  },
+  "total_voters": 131067,
+  "total_male": 65858,
+  "total_female": 65209,
+  "polling_stations": [
+    {
+      "name": "गणेश मा वि, सट्टाभर्ना",
+      "municipality": "बुद्धशान्ति गाउँपालिका",
+      "ward": "4",
+      "total": 9471,
+      "male": 4745,
+      "female": 4726,
+      "swing_voters": 1303,
+      "first_time": 342,
+      "top_community": {
+        "लिम्बु": 1662,
+        "राई": 1022,
+        "तामाङ्ग": 347
+      }
+    },
+    {
+      "name": "गढीगाउँ मा.वि., गढीगाउँ",
+      "municipality": "बुद्धशान्ति गाउँपालिका",
+      "ward": "5",
+      "total": 1966,
+      "male": 1037,
+      "female": 929,
+      "swing_voters": 309,
+      "first_time": 83,
+      "top_community": {
+        "मगर": 152,
+        "कुमाल": 148,
+        "खतिवडा": 129
+      }
+    },
+    {
+      "name": "जनज्योति माध्यामिक विद्यालय, आयाबारी",
+      "municipality": "बुद्धशान्ति गाउँपालिका",
+      "ward": "5",
+      "total": 1220,
+      "male": 628,
+      "female": 592,
+      "swing_voters": 146,
+      "first_time": 37,
+      "top_community": {
+        "धिमाल": 244,
+        "चौधरी": 165,
+        "दनुवार": 104
+      }
+    },
+    {
+      "name": "आदर्श आधारभूत विद्यालय, सन्तपुर",
+      "municipality": "बुद्धशान्ति गाउँपालिका",
+      "ward": "6",
+      "total": 2569,
+      "male": 1335,
+      "female": 1234,
+      "swing_voters": 381,
+      "first_time": 117,
+      "top_community": {
+        "भट्टराई": 197,
+        "राई": 166,
+        "अधिकारी": 166
+      }
+    },
+    {
+      "name": "राष्ट्रिय विजय मा.वि., सुनमाई",
+      "municipality": "बुद्धशान्ति गाउँपालिका",
+      "ward": "7",
+      "total": 1729,
+      "male": 856,
+      "female": 873,
+      "swing_voters": 239,
+      "first_time": 75,
+      "top_community": {
+        "राई": 376,
+        "गड्तौला": 68,
+        "अर्याल": 60
+      }
+    },
+    {
+      "name": "कलवलगुढी आधारभूत विद्यालय कलवलगुढी",
+      "municipality": "भद्रपुर नगरपालिका",
+      "ward": "10",
+      "total": 3395,
+      "male": 1674,
+      "female": 1721,
+      "swing_voters": 451,
+      "first_time": 121,
+      "top_community": {
+        "राजवंशी": 472,
+        "दाहाल": 110,
+        "काफ्ले": 93
+      }
+    },
+    {
+      "name": "भगवती आधारभूत विद्यालय, सत्रविघे",
+      "municipality": "भद्रपुर नगरपालिका",
+      "ward": "10",
+      "total": 3387,
+      "male": 1653,
+      "female": 1734,
+      "swing_voters": 561,
+      "first_time": 209,
+      "top_community": {
+        "राजवंशी": 273,
+        "न्यौपाने": 115,
+        "भट्टराई": 104
+      }
+    },
+    {
+      "name": "जीवनज्याति माध्यामिक विद्यालय, प्रकाशपुर",
+      "municipality": "भद्रपुर नगरपालिका",
+      "ward": "9",
+      "total": 1931,
+      "male": 936,
+      "female": 995,
+      "swing_voters": 303,
+      "first_time": 115,
+      "top_community": {
+        "राजवंशी": 184,
+        "मगर": 67,
+        "कार्की": 57
+      }
+    },
+    {
+      "name": "पशुपति माध्यामिक विद्यालय, घोडामारा",
+      "municipality": "भद्रपुर नगरपालिका",
+      "ward": "9",
+      "total": 2431,
+      "male": 1219,
+      "female": 1212,
+      "swing_voters": 401,
+      "first_time": 117,
+      "top_community": {
+        "राजवंशी": 755,
+        "राजबंशी": 225,
+        "राई": 162
+      }
+    },
+    {
+      "name": "पुहातु जनज्योति मा.वि., पुहातुवाढी",
+      "municipality": "भद्रपुर नगरपालिका",
+      "ward": "9",
+      "total": 1928,
+      "male": 969,
+      "female": 959,
+      "swing_voters": 294,
+      "first_time": 97,
+      "top_community": {
+        "राजवंशी": 131,
+        "कार्की": 90,
+        "अधिकारी": 87
+      }
+    },
+    {
+      "name": "कृष्ण नि.मा. बि. गाढागल्ली",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "1",
+      "total": 1771,
+      "male": 929,
+      "female": 842,
+      "swing_voters": 300,
+      "first_time": 64,
+      "top_community": {
+        "राई": 317,
+        "तामाङ्ग": 122,
+        "भुजेल": 87
+      }
+    },
+    {
+      "name": "जनकल्याण आधारभूत विद्यालय, देवीगञ्ज",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "1",
+      "total": 2075,
+      "male": 1066,
+      "female": 1009,
+      "swing_voters": 319,
+      "first_time": 84,
+      "top_community": {
+        "तामाङ्ग": 262,
+        "मगर": 135,
+        "राई": 106
+      }
+    },
+    {
+      "name": "पवित्र माध्यामिक विद्यालय, तिरिङ्ग",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "1",
+      "total": 1440,
+      "male": 738,
+      "female": 702,
+      "swing_voters": 209,
+      "first_time": 54,
+      "top_community": {
+        "राई": 271,
+        "तामाङ्ग": 141,
+        "पुरी": 92
+      }
+    },
+    {
+      "name": "धुलावारी मा.वि., धुलावारी",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "10",
+      "total": 3681,
+      "male": 1957,
+      "female": 1724,
+      "swing_voters": 746,
+      "first_time": 227,
+      "top_community": {
+        "शाह": 219,
+        "राजवंशी": 161,
+        "अग्रवाल": 106
+      }
+    },
+    {
+      "name": "महानन्द आधारभूत विद्यालय, लालपानी",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "10",
+      "total": 2306,
+      "male": 1171,
+      "female": 1135,
+      "swing_voters": 318,
+      "first_time": 89,
+      "top_community": {
+        "राजवंशी": 435,
+        "खनाल": 145,
+        "दाहाल": 67
+      }
+    },
+    {
+      "name": "शिशु साक्षर नि. मा. वि., खयरडांगी",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "10",
+      "total": 1617,
+      "male": 828,
+      "female": 789,
+      "swing_voters": 330,
+      "first_time": 107,
+      "top_community": {
+        "दनुवार": 137,
+        "राजवंशी": 89,
+        "राई": 57
+      }
+    },
+    {
+      "name": "१० नं. वडा कार्यालय, धुलाबारी मोड",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "10",
+      "total": 3171,
+      "male": 1639,
+      "female": 1532,
+      "swing_voters": 384,
+      "first_time": 107,
+      "top_community": {
+        "खड्का": 146,
+        "राई": 108,
+        "श्रेष्ठ": 98
+      }
+    },
+    {
+      "name": "बलभद्र जनता मा.वि., धाईजन",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "11",
+      "total": 2919,
+      "male": 1446,
+      "female": 1473,
+      "swing_voters": 490,
+      "first_time": 153,
+      "top_community": {
+        "मेचे": 201,
+        "राई": 176,
+        "कार्की": 149
+      }
+    },
+    {
+      "name": "भानु नि. मा. वासवारी",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "11",
+      "total": 1694,
+      "male": 867,
+      "female": 827,
+      "swing_voters": 302,
+      "first_time": 81,
+      "top_community": {
+        "राजवंशी": 127,
+        "किसान": 83,
+        "कवर": 73
+      }
+    },
+    {
+      "name": "अमर आधारभूत विद्यालय, चुहानडांगी",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "12",
+      "total": 1736,
+      "male": 819,
+      "female": 917,
+      "swing_voters": 233,
+      "first_time": 71,
+      "top_community": {
+        "मेचे": 387,
+        "धिमाल": 133,
+        "प्रसाई": 45
+      }
+    },
+    {
+      "name": "सरस्वती बालकल्याण मा.वि., सहरेडांगी",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "12",
+      "total": 3377,
+      "male": 1644,
+      "female": 1733,
+      "swing_voters": 575,
+      "first_time": 174,
+      "top_community": {
+        "राई": 265,
+        "लिम्बु": 233,
+        "राजवंशी": 126
+      }
+    },
+    {
+      "name": "शहिद दशरथचन्द मा.वि., चारआली",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "13",
+      "total": 3838,
+      "male": 1896,
+      "female": 1942,
+      "swing_voters": 668,
+      "first_time": 217,
+      "top_community": {
+        "राजवंशी": 420,
+        "कार्की": 145,
+        "लिम्बु": 135
+      }
+    },
+    {
+      "name": "शान्ति आधारभूत विद्यालय, बमवाढी ‍‍",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "13",
+      "total": 922,
+      "male": 456,
+      "female": 466,
+      "swing_voters": 114,
+      "first_time": 26,
+      "top_community": {
+        "राजवंशी": 106,
+        "न्यौपाने": 50,
+        "राई": 38
+      }
+    },
+    {
+      "name": "कृष्ण आधारभूत विद्यालय, प्रणामीनगर",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "14",
+      "total": 1951,
+      "male": 1011,
+      "female": 940,
+      "swing_voters": 289,
+      "first_time": 75,
+      "top_community": {
+        "राजवंशी": 215,
+        "भुजेल": 80,
+        "घिमिरे": 46
+      }
+    },
+    {
+      "name": "बालसुवोधनी माध्यामिक विद्यालय, दुवागढी",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "14",
+      "total": 2936,
+      "male": 1477,
+      "female": 1459,
+      "swing_voters": 511,
+      "first_time": 161,
+      "top_community": {
+        "राजवंशी": 561,
+        "राजबंशी": 143,
+        "चौधरी": 74
+      }
+    },
+    {
+      "name": "कालिका आधारभूत विद्यालय, कालिकाझार",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "15",
+      "total": 1160,
+      "male": 651,
+      "female": 509,
+      "swing_voters": 162,
+      "first_time": 39,
+      "top_community": {
+        "राजवंशी": 178,
+        "पाहान": 120,
+        "राई": 113
+      }
+    },
+    {
+      "name": "ज्ञानदिप आधारभूत विद्यालय, विचारनी",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "15",
+      "total": 2295,
+      "male": 1151,
+      "female": 1144,
+      "swing_voters": 316,
+      "first_time": 92,
+      "top_community": {
+        "राजवंशी": 597,
+        "चौधरी": 97,
+        "श्रेष्ठ": 88
+      }
+    },
+    {
+      "name": "ज्यामिरगढी मा.वि., लालझोडा",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "15",
+      "total": 2538,
+      "male": 1279,
+      "female": 1259,
+      "swing_voters": 461,
+      "first_time": 136,
+      "top_community": {
+        "राजवंशी": 691,
+        "मेचे": 181,
+        "राजबंशी": 157
+      }
+    },
+    {
+      "name": "भानु मा.वि., भृकुटी",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "2",
+      "total": 3945,
+      "male": 1978,
+      "female": 1967,
+      "swing_voters": 631,
+      "first_time": 207,
+      "top_community": {
+        "राई": 285,
+        "मगर": 189,
+        "विश्वकर्मा": 174
+      }
+    },
+    {
+      "name": "मेची जनसाधारण मा.वि., बहादुरगञ्ज",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "2",
+      "total": 1914,
+      "male": 981,
+      "female": 933,
+      "swing_voters": 291,
+      "first_time": 80,
+      "top_community": {
+        "राई": 149,
+        "मगर": 103,
+        "प्रधान": 96
+      }
+    },
+    {
+      "name": "जनता मा.वि., तेलपानी",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "3",
+      "total": 2510,
+      "male": 1264,
+      "female": 1246,
+      "swing_voters": 410,
+      "first_time": 113,
+      "top_community": {
+        "राई": 402,
+        "दाहाल": 133,
+        "गिरी": 104
+      }
+    },
+    {
+      "name": "नवज्योति माध्यामिक विद्यालय, बडाखाल",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "3",
+      "total": 3692,
+      "male": 1874,
+      "female": 1818,
+      "swing_voters": 548,
+      "first_time": 144,
+      "top_community": {
+        "राई": 390,
+        "मगर": 315,
+        "मेचे": 232
+      }
+    },
+    {
+      "name": "सरस्वती मा.‍‍वी.वाहुनडागी",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "4",
+      "total": 4792,
+      "male": 2341,
+      "female": 2451,
+      "swing_voters": 726,
+      "first_time": 185,
+      "top_community": {
+        "राई": 314,
+        "कार्की": 275,
+        "मगर": 232
+      }
+    },
+    {
+      "name": "बाल कल्याण मा.वि., सुरेन्द्रनगर",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "5",
+      "total": 3242,
+      "male": 1619,
+      "female": 1623,
+      "swing_voters": 447,
+      "first_time": 113,
+      "top_community": {
+        "गिरी": 223,
+        "लिम्बु": 194,
+        "मगर": 181
+      }
+    },
+    {
+      "name": "मेची माध्यामिक विद्यालय, नकलवन्दा",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "5",
+      "total": 1095,
+      "male": 529,
+      "female": 566,
+      "swing_voters": 151,
+      "first_time": 39,
+      "top_community": {
+        "राजवंशी": 195,
+        "धिमाल": 148,
+        "मगर": 53
+      }
+    },
+    {
+      "name": "काकरभिट्टा क्याम्पस, काकरभिट्टा",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "6",
+      "total": 5711,
+      "male": 2757,
+      "female": 2954,
+      "swing_voters": 762,
+      "first_time": 182,
+      "top_community": {
+        "राई": 528,
+        "तामाङ्ग": 228,
+        "कार्की": 216
+      }
+    },
+    {
+      "name": "काकरभिट्टा मा.वि., काकरभिट्टा",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "6",
+      "total": 5418,
+      "male": 2692,
+      "female": 2726,
+      "swing_voters": 783,
+      "first_time": 227,
+      "top_community": {
+        "राई": 309,
+        "तामाङ्ग": 233,
+        "श्रेष्ठ": 205
+      }
+    },
+    {
+      "name": "संयुक्त वडा कार्यालय, काकरभिट्टा",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "6",
+      "total": 1681,
+      "male": 839,
+      "female": 842,
+      "swing_voters": 256,
+      "first_time": 84,
+      "top_community": {
+        "तामाङ्ग": 124,
+        "राई": 93,
+        "शेर्पा": 81
+      }
+    },
+    {
+      "name": "अरनिको आधारभूत विद्यालय, गोमनसरी",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "7",
+      "total": 2094,
+      "male": 1091,
+      "female": 1003,
+      "swing_voters": 351,
+      "first_time": 107,
+      "top_community": {
+        "राजवंशी": 291,
+        "करुवा": 103,
+        "भुजेल": 82
+      }
+    },
+    {
+      "name": "लक्ष्मी आधारभूत विद्यालय, कालीखोला",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "7",
+      "total": 3653,
+      "male": 1879,
+      "female": 1774,
+      "swing_voters": 524,
+      "first_time": 138,
+      "top_community": {
+        "राजवंशी": 741,
+        "राई": 184,
+        "तामाङ्ग": 114
+      }
+    },
+    {
+      "name": "सरस्वती आधारभूत विद्यालय, ईटाभट्टा",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "7",
+      "total": 3845,
+      "male": 1909,
+      "female": 1936,
+      "swing_voters": 770,
+      "first_time": 278,
+      "top_community": {
+        "राजवंशी": 679,
+        "मेचे": 183,
+        "खड्का": 105
+      }
+    },
+    {
+      "name": "आदर्श मा.वि., ईटाभट्टा",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "8",
+      "total": 4268,
+      "male": 2132,
+      "female": 2136,
+      "swing_voters": 720,
+      "first_time": 198,
+      "top_community": {
+        "मेचे": 290,
+        "राजवंशी": 286,
+        "धिमाल": 197
+      }
+    },
+    {
+      "name": "मेची विद्योदय आधारभूत विद्यालय, आयावारी",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "8",
+      "total": 2461,
+      "male": 1210,
+      "female": 1251,
+      "swing_voters": 329,
+      "first_time": 105,
+      "top_community": {
+        "गिरी": 338,
+        "मेचे": 333,
+        "मगर": 82
+      }
+    },
+    {
+      "name": "कवि शिरोमणी मा.वि., खुट्टेडांगी",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "9",
+      "total": 6659,
+      "male": 3354,
+      "female": 3305,
+      "swing_voters": 1080,
+      "first_time": 347,
+      "top_community": {
+        "श्रेष्ठ": 473,
+        "मगर": 211,
+        "राई": 210
+      }
+    },
+    {
+      "name": "हरि नि.मा. वि., मागुरमाडी",
+      "municipality": "मेचीनगर नगरपालिका",
+      "ward": "9",
+      "total": 2633,
+      "male": 1332,
+      "female": 1301,
+      "swing_voters": 348,
+      "first_time": 89,
+      "top_community": {
+        "राई": 172,
+        "तामाङ्ग": 165,
+        "लिम्बु": 132
+      }
+    }
+  ],
+  "swing_voters": 20242,
+  "female_ratio": 49.8,
+  "first_time_voters": 5906,
+  "top_communities": {
+    "राजवंशी": 7713,
+    "राई": 6213,
+    "लिम्बु": 2356,
+    "मेचे": 1807,
+    "तामाङ्ग": 1736,
+    "मगर": 1720,
+    "कार्की": 932,
+    "श्रेष्ठ": 864,
+    "धिमाल": 722,
+    "गिरी": 665,
+    "राजबंशी": 525,
+    "चौधरी": 336,
+    "दाहाल": 310,
+    "भट्टराई": 301,
+    "अधिकारी": 253,
+    "खड्का": 251,
+    "भुजेल": 249,
+    "दनुवार": 241,
+    "शाह": 219,
+    "विश्वकर्मा": 174
+  },
+  "age_distribution": {
+    "36-50": 43866,
+    "51-65": 28883,
+    "26-35": 26849,
+    "65+": 20193,
+    "18-25": 11277
+  },
+  "average_age": 46.4,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Brahman - Hill": 231192,
+      "Kshetri": 166702,
+      "Rajbansi": 78299,
+      "Yakthung/Limbu": 72134,
+      "Rai": 42596,
+      "Bishwokarma": 32910,
+      "Santhal": 31447,
+      "Tamang": 30258,
+      "Newa: (Newar)": 29963,
+      "Musalman": 24555,
+      "Pariyar": 14241,
+      "Magar": 12975,
+      "Tajpuriya": 12616,
+      "Gangai": 8996,
+      "Dhimal": 6160,
+      "Sanyasi/Dasnami": 4393,
+      "Yadav": 3181,
+      "Nuniya": 1817,
+      "Majhi": 1490,
+      "Meche": 1192,
+      "Teli": 557
+    },
+    "religion": {
+      "hindu": 784964,
+      "kirat": 93364,
+      "bouddha": 49093,
+      "islam": 33000,
+      "christian": 25826,
+      "prakriti": 6292,
+      "jain": 150,
+      "bon": 75,
+      "sikha": 32,
+      "bahai": 0
+    },
+    "mother_tongue": {
+      "Nepali": 610819,
+      "Rajbanshi": 83730,
+      "Yakthung/Limbu": 54028,
+      "Maithili": 41059,
+      "Santhali": 29524,
+      "Tamang": 19465,
+      "Rai": 17138,
+      "Ganagai": 16761,
+      "Tajpuriya": 12518,
+      "Magar Dhut": 6969,
+      "Urdu": 6280,
+      "Dhimal": 5732,
+      "Nepalbhasha (Newari)": 5348,
+      "Meche": 3450,
+      "Bangla": 3322,
+      "Tharu": 3133,
+      "Musalman": 2895,
+      "Bantawa": 2578,
+      "Marwadi": 1512,
+      "Danuwar": 829,
+      "Majhi": 739
+    },
+    "literacy": {
+      "read_write": 761465,
+      "read_only": 2446,
+      "cannot_read_write": 155813,
+      "total": 919771
+    },
+    "marital_status": {
+      "never_married": 263621,
+      "married": 513975,
+      "widow": 44152,
+      "divorced": 2605,
+      "separated": 7189
+    },
+    "total_ethnic_groups": 21,
+    "census_population": 998054,
+    "census_pop_male": 478509,
+    "census_pop_female": 519545
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 77779,
+    "total_parties": 47,
+    "winner_party": "NC",
+    "winner_party_np": "नेपाली काँग्रेस",
+    "winner_votes": 25420,
+    "rsp_votes": 13750,
+    "rsp_vote_share": 17.68,
+    "rsp_rank": 3,
+    "rsp_gap_to_winner": 11670,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 25420,
+        "vote_share": 32.68
+      },
+      {
+        "rank": 2,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 22547,
+        "vote_share": 28.99
+      },
+      {
+        "rank": 3,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 13750,
+        "vote_share": 17.68
+      },
+      {
+        "rank": 4,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 5058,
+        "vote_share": 6.5
+      },
+      {
+        "rank": 5,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 5057,
+        "vote_share": 6.5
+      },
+      {
+        "rank": 6,
+        "party": "मंगोल नेशनल अर्गनाइजेशन",
+        "party_abbrev": "MNO",
+        "votes": 2038,
+        "vote_share": 2.62
+      },
+      {
+        "rank": 7,
+        "party": "संघीय लोकतान्त्रिक राष्ट्रिय मञ्च",
+        "party_abbrev": "SLRM",
+        "votes": 643,
+        "vote_share": 0.83
+      },
+      {
+        "rank": 8,
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 612,
+        "vote_share": 0.79
+      },
+      {
+        "rank": 9,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 529,
+        "vote_share": 0.68
+      },
+      {
+        "rank": 10,
+        "party": "लोकतान्त्रिक समाजवादी पार्टी नेपाल",
+        "party_abbrev": "LSP",
+        "votes": 485,
+        "vote_share": 0.62
+      }
+    ]
+  }
+}

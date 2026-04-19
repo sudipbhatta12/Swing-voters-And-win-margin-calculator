@@ -1,0 +1,949 @@
+{
+  "province": "Sudurpashchim Province",
+  "district": "Kanchanpur",
+  "constituency": 2,
+  "local_levels": [
+    "कृष्णपुर नगरपालिका",
+    "बेदकोट नगरपालिका",
+    "शुक्लाफाँटा नगरपालिका"
+  ],
+  "rsp_members": {
+    "total": 2893,
+    "members": []
+  },
+  "election_2079": {
+    "margin_absolute": 6454,
+    "margin_pct": 10.77,
+    "winner_party": "NC",
+    "runner_up_party": "UML",
+    "winner_party_np": "नेपाली काँग्रेस",
+    "runner_up_party_np": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+    "rsp_candidate": "झंकर राज जोशी",
+    "rsp_votes": 4937,
+    "rsp_vote_share": 8.24,
+    "rsp_rank": 3,
+    "gap_to_winner_abs": 23199,
+    "gap_to_winner_pct": 38.72,
+    "winner_votes": 28136,
+    "winner_name": "नारायण प्रकाश साउद",
+    "total_valid_votes": 59916,
+    "total_candidates": 10,
+    "runner_up_name": "नर बहादुर धामी",
+    "runner_up_votes": 21682,
+    "candidates": [
+      {
+        "name": "नारायण प्रकाश साउद",
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 28136,
+        "rank": 1
+      },
+      {
+        "name": "नर बहादुर धामी",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "party_abbrev": "UML",
+        "votes": 21682,
+        "rank": 2
+      },
+      {
+        "name": "झंकर राज जोशी",
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 4937,
+        "rank": 3
+      },
+      {
+        "name": "अशोक बहादुर सिह",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 3515,
+        "rank": 4
+      },
+      {
+        "name": "जगदिश अवस्थि",
+        "party": "हाम्रो नेपाली पार्टी",
+        "party_abbrev": "HNP",
+        "votes": 598,
+        "rank": 5
+      },
+      {
+        "name": "बीर वहादुर बोहरा",
+        "party": "नेपाली कांग्रेस (बी.पी.)",
+        "party_abbrev": "NC-BP",
+        "votes": 423,
+        "rank": 6
+      },
+      {
+        "name": "लोक राज भट्ट",
+        "party": "लोकतान्त्रिक समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "LSP",
+        "votes": 254,
+        "rank": 7
+      },
+      {
+        "name": "सिता राम राना",
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "NMKP",
+        "votes": 181,
+        "rank": 8
+      },
+      {
+        "name": "विद्या देव जोशी",
+        "party": "जनता प्रगतिशिल पार्टी, नेपाल",
+        "party_abbrev": "जनता प्रगतिशिल पार्टी, नेपाल",
+        "votes": 103,
+        "rank": 9
+      },
+      {
+        "name": "प्रेम सिह बडाल",
+        "party": "जनमत पार्टी",
+        "party_abbrev": "Janmat",
+        "votes": 87,
+        "rank": 10
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 109573,
+    "estimated_turnout": 69032,
+    "turnout_rate": 0.63,
+    "win_target": 23916,
+    "rsp_base_votes": 4937,
+    "swing_pool": 104636,
+    "votes_needed": 18979,
+    "required_capture_rate": 92.3,
+    "difficulty": "uphill",
+    "enp": 2.8,
+    "rsp_2079_votes": 4937,
+    "rsp_2079_share": 8.24
+  },
+  "total_voters": 109573,
+  "total_male": 53445,
+  "total_female": 56128,
+  "polling_stations": [
+    {
+      "name": "राष्ट्रिय मा.वि. पहरिया",
+      "municipality": "कृष्णपुर नगरपालिका",
+      "ward": "1",
+      "total": 5537,
+      "male": 2680,
+      "female": 2857,
+      "swing_voters": 820,
+      "first_time": 183,
+      "top_community": {
+        "चौधरी": 587,
+        "बुढा": 383,
+        "बोहरा": 360
+      }
+    },
+    {
+      "name": "उदय मा.वि. वंक",
+      "municipality": "कृष्णपुर नगरपालिका",
+      "ward": "2",
+      "total": 7184,
+      "male": 3472,
+      "female": 3712,
+      "swing_voters": 1140,
+      "first_time": 249,
+      "top_community": {
+        "चौधरी": 763,
+        "डगौरा": 434,
+        "राना": 417
+      }
+    },
+    {
+      "name": "नन्द मा.वि. देखतभुली",
+      "municipality": "कृष्णपुर नगरपालिका",
+      "ward": "3",
+      "total": 2299,
+      "male": 1123,
+      "female": 1176,
+      "swing_voters": 350,
+      "first_time": 73,
+      "top_community": {
+        "राना": 595,
+        "चौधरी": 511,
+        "डगौरा": 187
+      }
+    },
+    {
+      "name": "कृष्ण मा.वि. कृष्णपुर",
+      "municipality": "कृष्णपुर नगरपालिका",
+      "ward": "4",
+      "total": 4122,
+      "male": 1992,
+      "female": 2130,
+      "swing_voters": 555,
+      "first_time": 71,
+      "top_community": {
+        "चौधरी": 694,
+        "राना": 349,
+        "डगौरा": 175
+      }
+    },
+    {
+      "name": "समैजी मा.वि.किचाइ",
+      "municipality": "कृष्णपुर नगरपालिका",
+      "ward": "4",
+      "total": 2170,
+      "male": 1065,
+      "female": 1105,
+      "swing_voters": 374,
+      "first_time": 93,
+      "top_community": {
+        "राना": 279,
+        "भट्ट": 199,
+        "चौधरी": 162
+      }
+    },
+    {
+      "name": "कञ्चन बहुमुखी क्याम्पस, गुलरिया",
+      "municipality": "कृष्णपुर नगरपालिका",
+      "ward": "5",
+      "total": 2156,
+      "male": 1126,
+      "female": 1030,
+      "swing_voters": 430,
+      "first_time": 97,
+      "top_community": {
+        "चौधरी": 353,
+        "भट्ट": 232,
+        "जोशी": 218
+      }
+    },
+    {
+      "name": "सयपत्री आधारभुत विद्यालय मौरीफाँटाँ",
+      "municipality": "कृष्णपुर नगरपालिका",
+      "ward": "5",
+      "total": 2981,
+      "male": 1358,
+      "female": 1623,
+      "swing_voters": 478,
+      "first_time": 87,
+      "top_community": {
+        "चौधरी": 641,
+        "डगौरा": 216,
+        "भट्ट": 179
+      }
+    },
+    {
+      "name": "महाकाली मा.वि. बसन्तपुर",
+      "municipality": "कृष्णपुर नगरपालिका",
+      "ward": "6",
+      "total": 2073,
+      "male": 1027,
+      "female": 1046,
+      "swing_voters": 401,
+      "first_time": 75,
+      "top_community": {
+        "चौधरी": 920,
+        "डगौरा": 235,
+        "राना": 159
+      }
+    },
+    {
+      "name": "सरस्वती मा.वि. कल्याणपुर",
+      "municipality": "कृष्णपुर नगरपालिका",
+      "ward": "6",
+      "total": 1980,
+      "male": 886,
+      "female": 1094,
+      "swing_voters": 363,
+      "first_time": 89,
+      "top_community": {
+        "भट्ट": 264,
+        "रोकाया": 166,
+        "भट्टराई": 107
+      }
+    },
+    {
+      "name": "कन्चन मा.वि. शान्तिपुर",
+      "municipality": "कृष्णपुर नगरपालिका",
+      "ward": "7",
+      "total": 2195,
+      "male": 1048,
+      "female": 1147,
+      "swing_voters": 324,
+      "first_time": 43,
+      "top_community": {
+        "राना": 661,
+        "चौधरी": 238,
+        "डगौरा": 112
+      }
+    },
+    {
+      "name": "राष्ट्रिय मा.वि. कलुवापुर",
+      "municipality": "कृष्णपुर नगरपालिका",
+      "ward": "7",
+      "total": 2929,
+      "male": 1446,
+      "female": 1483,
+      "swing_voters": 536,
+      "first_time": 99,
+      "top_community": {
+        "राना": 975,
+        "भट्ट": 168,
+        "खडका": 101
+      }
+    },
+    {
+      "name": "नवज्योती आधारभुत विद्यालय राजघाट",
+      "municipality": "कृष्णपुर नगरपालिका",
+      "ward": "8",
+      "total": 1126,
+      "male": 547,
+      "female": 579,
+      "swing_voters": 198,
+      "first_time": 30,
+      "top_community": {
+        "चौधरी": 461,
+        "राना": 97,
+        "डगौरा": 67
+      }
+    },
+    {
+      "name": "बिणा मा.वि., बिचवाटोल",
+      "municipality": "कृष्णपुर नगरपालिका",
+      "ward": "8",
+      "total": 1756,
+      "male": 883,
+      "female": 873,
+      "swing_voters": 337,
+      "first_time": 79,
+      "top_community": {
+        "राना": 672,
+        "भट्ट": 159,
+        "चौधरी": 153
+      }
+    },
+    {
+      "name": "पंचाधिन मा.वि. राजघाट",
+      "municipality": "कृष्णपुर नगरपालिका",
+      "ward": "9",
+      "total": 2736,
+      "male": 1336,
+      "female": 1400,
+      "swing_voters": 427,
+      "first_time": 67,
+      "top_community": {
+        "चौधरी": 441,
+        "महरा": 286,
+        "राना": 202
+      }
+    },
+    {
+      "name": "सरस्वती आ.वी., पिपरीया",
+      "municipality": "कृष्णपुर नगरपालिका",
+      "ward": "9",
+      "total": 1552,
+      "male": 762,
+      "female": 790,
+      "swing_voters": 249,
+      "first_time": 44,
+      "top_community": {
+        "राना": 859,
+        "चौधरी": 107,
+        "भट्ट": 63
+      }
+    },
+    {
+      "name": "गणेश आधारभुत विद्यालय रडाहा पिपलथला",
+      "municipality": "बेदकोट नगरपालिका",
+      "ward": "1",
+      "total": 2726,
+      "male": 1317,
+      "female": 1409,
+      "swing_voters": 374,
+      "first_time": 86,
+      "top_community": {
+        "बोहरा": 317,
+        "भट्ट": 200,
+        "धामी": 142
+      }
+    },
+    {
+      "name": "नवदुर्गा माध्यामिक विद्यालय नयाँगाउ",
+      "municipality": "बेदकोट नगरपालिका",
+      "ward": "10",
+      "total": 2416,
+      "male": 1179,
+      "female": 1237,
+      "swing_voters": 324,
+      "first_time": 48,
+      "top_community": {
+        "डगौरा": 181,
+        "कठायत": 151,
+        "भट्ट": 147
+      }
+    },
+    {
+      "name": "रत्न माध्यामिक विद्यालय चतहरी",
+      "municipality": "बेदकोट नगरपालिका",
+      "ward": "10",
+      "total": 2080,
+      "male": 1031,
+      "female": 1049,
+      "swing_voters": 286,
+      "first_time": 60,
+      "top_community": {
+        "राना": 543,
+        "सार्की": 165,
+        "डगौरा": 107
+      }
+    },
+    {
+      "name": "वैजनाथ मा.वि. जडेपानी",
+      "municipality": "बेदकोट नगरपालिका",
+      "ward": "2",
+      "total": 2617,
+      "male": 1315,
+      "female": 1302,
+      "swing_voters": 359,
+      "first_time": 55,
+      "top_community": {
+        "राना": 280,
+        "डगौरा": 173,
+        "जोशी": 139
+      }
+    },
+    {
+      "name": "अरनिको इ. स्कुल, भम्काचौराहा",
+      "municipality": "बेदकोट नगरपालिका",
+      "ward": "3",
+      "total": 1937,
+      "male": 916,
+      "female": 1021,
+      "swing_voters": 281,
+      "first_time": 43,
+      "top_community": {
+        "पातली": 123,
+        "भट्ट": 103,
+        "बोहरा": 92
+      }
+    },
+    {
+      "name": "शारदा मा.वि. दैजी",
+      "municipality": "बेदकोट नगरपालिका",
+      "ward": "3",
+      "total": 2660,
+      "male": 1294,
+      "female": 1366,
+      "swing_voters": 501,
+      "first_time": 133,
+      "top_community": {
+        "राना": 210,
+        "जोशी": 189,
+        "डगौरा": 180
+      }
+    },
+    {
+      "name": "वालज्योती मा.वि. बैतडा",
+      "municipality": "बेदकोट नगरपालिका",
+      "ward": "4",
+      "total": 3178,
+      "male": 1584,
+      "female": 1593,
+      "swing_voters": 481,
+      "first_time": 76,
+      "top_community": {
+        "भट्ट": 613,
+        "चन्द": 182,
+        "बोहरा": 166
+      }
+    },
+    {
+      "name": "घटाल माध्यामिक विद्यालय बैतडा पोलखरी",
+      "municipality": "बेदकोट नगरपालिका",
+      "ward": "5",
+      "total": 3620,
+      "male": 1809,
+      "female": 1811,
+      "swing_voters": 510,
+      "first_time": 97,
+      "top_community": {
+        "डगौरा": 438,
+        "पन्त": 274,
+        "जोशी": 244
+      }
+    },
+    {
+      "name": "भुवनेश्वरी मा.वि. सिसैया",
+      "municipality": "बेदकोट नगरपालिका",
+      "ward": "6",
+      "total": 1143,
+      "male": 561,
+      "female": 582,
+      "swing_voters": 193,
+      "first_time": 25,
+      "top_community": {
+        "राना": 444,
+        "भट्ट": 77,
+        "चौधरी": 47
+      }
+    },
+    {
+      "name": "सिद्धनाथ मा.वि. मुसेपानी",
+      "municipality": "बेदकोट नगरपालिका",
+      "ward": "6",
+      "total": 1752,
+      "male": 876,
+      "female": 876,
+      "swing_voters": 237,
+      "first_time": 40,
+      "top_community": {
+        "डगौरा": 289,
+        "भट्ट": 107,
+        "साउद": 98
+      }
+    },
+    {
+      "name": "घटाल मा.वि. सुडा",
+      "municipality": "बेदकोट नगरपालिका",
+      "ward": "7",
+      "total": 1844,
+      "male": 895,
+      "female": 949,
+      "swing_voters": 337,
+      "first_time": 65,
+      "top_community": {
+        "डगौरा": 238,
+        "भट्ट": 192,
+        "राना": 152
+      }
+    },
+    {
+      "name": "जनता मा.वि. गाउजी",
+      "municipality": "बेदकोट नगरपालिका",
+      "ward": "7",
+      "total": 2043,
+      "male": 1029,
+      "female": 1014,
+      "swing_voters": 242,
+      "first_time": 55,
+      "top_community": {
+        "भट्ट": 435,
+        "धामी": 231,
+        "जोशी": 135
+      }
+    },
+    {
+      "name": "पशुपति आधारभुत विद्यालय वसन्तपुर",
+      "municipality": "बेदकोट नगरपालिका",
+      "ward": "7",
+      "total": 1026,
+      "male": 488,
+      "female": 538,
+      "swing_voters": 123,
+      "first_time": 22,
+      "top_community": {
+        "डगौरा": 160,
+        "भट्ट": 130,
+        "पाण्डेय": 88
+      }
+    },
+    {
+      "name": "उदयदेव मा.वि. सुन्दरपुर",
+      "municipality": "बेदकोट नगरपालिका",
+      "ward": "9",
+      "total": 3296,
+      "male": 1568,
+      "female": 1728,
+      "swing_voters": 547,
+      "first_time": 97,
+      "top_community": {
+        "राना": 413,
+        "भट्ट": 341,
+        "जोशी": 162
+      }
+    },
+    {
+      "name": "कृष्ण माध्यामिक विद्यालय बन्साहा",
+      "municipality": "शुक्लाफाँटा नगरपालिका",
+      "ward": "1",
+      "total": 3831,
+      "male": 1927,
+      "female": 1904,
+      "swing_voters": 677,
+      "first_time": 137,
+      "top_community": {
+        "राना": 395,
+        "भट्ट": 262,
+        "जोशी": 222
+      }
+    },
+    {
+      "name": "कृष्ण मा.वि. झलारी",
+      "municipality": "शुक्लाफाँटा नगरपालिका",
+      "ward": "10",
+      "total": 2884,
+      "male": 1425,
+      "female": 1459,
+      "swing_voters": 452,
+      "first_time": 101,
+      "top_community": {
+        "भट्ट": 285,
+        "जोशी": 244,
+        "डगौरा": 197
+      }
+    },
+    {
+      "name": "सरस्वती मा.वि. अमरपुर",
+      "municipality": "शुक्लाफाँटा नगरपालिका",
+      "ward": "11",
+      "total": 4410,
+      "male": 2120,
+      "female": 2290,
+      "swing_voters": 668,
+      "first_time": 124,
+      "top_community": {
+        "ऐर": 471,
+        "राना": 369,
+        "कामी": 237
+      }
+    },
+    {
+      "name": "शिवशक्ति प्र.मा.वि. रामपुर कालागौडी",
+      "municipality": "शुक्लाफाँटा नगरपालिका",
+      "ward": "12",
+      "total": 1740,
+      "male": 873,
+      "female": 867,
+      "swing_voters": 286,
+      "first_time": 62,
+      "top_community": {
+        "राना": 605,
+        "बोहरा": 173,
+        "महरा": 113
+      }
+    },
+    {
+      "name": "सिद्दनाथ आधारभुत विद्यालय, डुवाहा",
+      "municipality": "शुक्लाफाँटा नगरपालिका",
+      "ward": "12",
+      "total": 1349,
+      "male": 675,
+      "female": 674,
+      "swing_voters": 180,
+      "first_time": 36,
+      "top_community": {
+        "राना": 566,
+        "चौधरी": 167,
+        "महरा": 60
+      }
+    },
+    {
+      "name": "वैजनाथ आधारभूत विद्यालय लक्ष्मीपुर",
+      "municipality": "शुक्लाफाँटा नगरपालिका",
+      "ward": "2",
+      "total": 1533,
+      "male": 726,
+      "female": 807,
+      "swing_voters": 242,
+      "first_time": 46,
+      "top_community": {
+        "डगौरा": 368,
+        "भट्ट": 165,
+        "चौधरी": 150
+      }
+    },
+    {
+      "name": "सिद्ध वालविकास केन्द्र, भवन पिपलाडी",
+      "municipality": "शुक्लाफाँटा नगरपालिका",
+      "ward": "3",
+      "total": 1464,
+      "male": 703,
+      "female": 761,
+      "swing_voters": 213,
+      "first_time": 37,
+      "top_community": {
+        "डगौरा": 713,
+        "चौधरी": 220,
+        "डगौंरा": 52
+      }
+    },
+    {
+      "name": "कालिका मा.वि. असैना",
+      "municipality": "शुक्लाफाँटा नगरपालिका",
+      "ward": "4",
+      "total": 1646,
+      "male": 785,
+      "female": 861,
+      "swing_voters": 286,
+      "first_time": 49,
+      "top_community": {
+        "राना": 505,
+        "डगौरा": 99,
+        "लुहार": 82
+      }
+    },
+    {
+      "name": "राष्ट्रिय मा.वि. पिपलाडी",
+      "municipality": "शुक्लाफाँटा नगरपालिका",
+      "ward": "4",
+      "total": 1001,
+      "male": 514,
+      "female": 487,
+      "swing_voters": 173,
+      "first_time": 34,
+      "top_community": {
+        "राना": 175,
+        "जोशी": 67,
+        "भट्ट": 63
+      }
+    },
+    {
+      "name": "शिवशंकर मा.वि. गर्जमुनी",
+      "municipality": "शुक्लाफाँटा नगरपालिका",
+      "ward": "5",
+      "total": 3732,
+      "male": 1792,
+      "female": 1940,
+      "swing_voters": 645,
+      "first_time": 134,
+      "top_community": {
+        "जोशी": 529,
+        "भट्ट": 407,
+        "साउद": 244
+      }
+    },
+    {
+      "name": "वैजनाथ माध्यामिक विद्यालय कसरौल",
+      "municipality": "शुक्लाफाँटा नगरपालिका",
+      "ward": "6",
+      "total": 1515,
+      "male": 748,
+      "female": 767,
+      "swing_voters": 271,
+      "first_time": 70,
+      "top_community": {
+        "राना": 356,
+        "भट्ट": 160,
+        "ऐर": 144
+      }
+    },
+    {
+      "name": "भवानी आधारभुत विद्यालय, जुडा",
+      "municipality": "शुक्लाफाँटा नगरपालिका",
+      "ward": "7",
+      "total": 3975,
+      "male": 1954,
+      "female": 2021,
+      "swing_voters": 599,
+      "first_time": 133,
+      "top_community": {
+        "भट्ट": 638,
+        "धामी": 375,
+        "जोशी": 360
+      }
+    },
+    {
+      "name": "वैजनाथ आधारभुत विद्यालय पारीफाँटा",
+      "municipality": "शुक्लाफाँटा नगरपालिका",
+      "ward": "8",
+      "total": 3464,
+      "male": 1705,
+      "female": 1759,
+      "swing_voters": 453,
+      "first_time": 88,
+      "top_community": {
+        "डगौरा": 463,
+        "धामी": 403,
+        "चौधरी": 371
+      }
+    },
+    {
+      "name": "असिग्राम मा.वि. सिसैया",
+      "municipality": "शुक्लाफाँटा नगरपालिका",
+      "ward": "9",
+      "total": 1896,
+      "male": 885,
+      "female": 1011,
+      "swing_voters": 259,
+      "first_time": 58,
+      "top_community": {
+        "ऐर": 358,
+        "डगौरा": 327,
+        "चौधरी": 159
+      }
+    }
+  ],
+  "swing_voters": 17181,
+  "female_ratio": 51.2,
+  "first_time_voters": 3390,
+  "top_communities": {
+    "राना": 10278,
+    "चौधरी": 7145,
+    "भट्ट": 5589,
+    "डगौरा": 5359,
+    "जोशी": 2509,
+    "धामी": 1151,
+    "बोहरा": 1108,
+    "ऐर": 973,
+    "महरा": 459,
+    "बुढा": 383,
+    "साउद": 342,
+    "पन्त": 274,
+    "कामी": 237,
+    "चन्द": 182,
+    "रोकाया": 166,
+    "सार्की": 165,
+    "कठायत": 151,
+    "पातली": 123,
+    "भट्टराई": 107,
+    "खडका": 101
+  },
+  "age_distribution": {
+    "36-50": 37047,
+    "26-35": 27510,
+    "51-65": 22497,
+    "65+": 14828,
+    "18-25": 7691
+  },
+  "average_age": 45.4,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Kshetri": 157427,
+      "Brahman - Hill": 82746,
+      "Tharu": 70639,
+      "Ranatharu": 60188,
+      "Bishwokarma": 39986,
+      "Thakuri": 27861,
+      "Pariyar": 16224,
+      "Lohar": 12273,
+      "Mijar": 11973,
+      "Sanyasi/Dasnami": 7347,
+      "Tamang": 6620,
+      "Magar": 4035,
+      "Gurung": 695
+    },
+    "religion": {
+      "hindu": 488157,
+      "christian": 17434,
+      "bouddha": 4097,
+      "islam": 528,
+      "prakriti": 465,
+      "bon": 184,
+      "bahai": 134,
+      "kirat": 26,
+      "sikha": 1,
+      "jain": 0
+    },
+    "mother_tongue": {
+      "Nepali": 221793,
+      "Tharu": 72903,
+      "Doteli": 65427,
+      "Ranatharu": 57116,
+      "Baitadeli": 41725,
+      "Bajhangi": 14286,
+      "Darchuleli": 6796,
+      "Tamang": 5915,
+      "Dadeldhuri": 5245,
+      "Achhami": 4750,
+      "Bajureli": 2600,
+      "Hindi": 909,
+      "Magar Dhut": 670,
+      "Dailekhi": 530,
+      "Khash": 161
+    },
+    "literacy": {
+      "read_write": 373560,
+      "read_only": 2947,
+      "cannot_read_write": 93035,
+      "total": 469665
+    },
+    "marital_status": {
+      "never_married": 144355,
+      "married": 257023,
+      "widow": 20791,
+      "divorced": 301,
+      "separated": 1014
+    },
+    "total_ethnic_groups": 13,
+    "census_population": 513757,
+    "census_pop_male": 240686,
+    "census_pop_female": 273071
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 60208,
+    "total_parties": 47,
+    "winner_party": "NC",
+    "winner_party_np": "नेपाली काँग्रेस",
+    "winner_votes": 17703,
+    "rsp_votes": 5288,
+    "rsp_vote_share": 8.78,
+    "rsp_rank": 4,
+    "rsp_gap_to_winner": 12415,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 17703,
+        "vote_share": 29.4
+      },
+      {
+        "rank": 2,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 15709,
+        "vote_share": 26.09
+      },
+      {
+        "rank": 3,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 7740,
+        "vote_share": 12.86
+      },
+      {
+        "rank": 4,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 5288,
+        "vote_share": 8.78
+      },
+      {
+        "rank": 5,
+        "party": "नागरिक उन्मुक्ति पार्टी",
+        "party_abbrev": "NUP",
+        "votes": 4880,
+        "vote_share": 8.11
+      },
+      {
+        "rank": 6,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 3534,
+        "vote_share": 5.87
+      },
+      {
+        "rank": 7,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 2542,
+        "vote_share": 4.22
+      },
+      {
+        "rank": 8,
+        "party": "लोकतान्त्रिक समाजवादी पार्टी नेपाल",
+        "party_abbrev": "LSP",
+        "votes": 599,
+        "vote_share": 0.99
+      },
+      {
+        "rank": 9,
+        "party": "नेपाली काँग्रेस (बी.पी.)",
+        "party_abbrev": "नेपाली काँग्रेस (बी.पी.)",
+        "votes": 390,
+        "vote_share": 0.65
+      },
+      {
+        "rank": 10,
+        "party": "हाम्रो नेपाली पार्टी",
+        "party_abbrev": "HNP",
+        "votes": 288,
+        "vote_share": 0.48
+      }
+    ]
+  }
+}

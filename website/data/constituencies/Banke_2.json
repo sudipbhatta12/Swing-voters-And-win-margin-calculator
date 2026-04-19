@@ -1,0 +1,1005 @@
+{
+  "province": "Lumbini Province",
+  "district": "Banke",
+  "constituency": 2,
+  "local_levels": [
+    "डुडुवा गाउँपालिका",
+    "नेपालगञ्ज उपमहानगरपालिका"
+  ],
+  "rsp_members": {
+    "total": 1138,
+    "members": []
+  },
+  "election_2079": {
+    "margin_absolute": 6057,
+    "margin_pct": 9.68,
+    "winner_party": "RPP",
+    "runner_up_party": "JSP",
+    "winner_party_np": "राष्ट्रिय प्रजातन्त्र पार्टी",
+    "runner_up_party_np": "जनता समाजवादी पार्टी, नेपाल",
+    "rsp_candidate": "बिनोद कुमार अग्रहरी",
+    "rsp_votes": 1333,
+    "rsp_vote_share": 2.13,
+    "rsp_rank": 4,
+    "winner_votes": 29577,
+    "winner_name": "धवलशम्मशेर जगंबहादुर राणा",
+    "total_valid_votes": 62601,
+    "total_candidates": 16,
+    "runner_up_name": "मोहम्मद इश्तियाक राई",
+    "runner_up_votes": 23520,
+    "gap_to_winner_abs": 28244,
+    "gap_to_winner_pct": 45.12,
+    "candidates": [
+      {
+        "name": "धवलशम्मशेर जगंबहादुर राणा",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 29577,
+        "rank": 1
+      },
+      {
+        "name": "मोहम्मद इश्तियाक राई",
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 23520,
+        "rank": 2
+      },
+      {
+        "name": "सुदीप नरसिंह राणा",
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 4403,
+        "rank": 3
+      },
+      {
+        "name": "बिनोद कुमार अग्रहरी",
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 1333,
+        "rank": 4
+      },
+      {
+        "name": "इरफान अहमद शेख",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 1289,
+        "rank": 5
+      },
+      {
+        "name": "खलु प्रसाद थारु",
+        "party": "नेपाल कम्युनिष्ट पार्टी मार्क्सवादी (पुष्पलाल)",
+        "party_abbrev": "नेपाल कम्युनिष्ट पार्टी मार्क्",
+        "votes": 596,
+        "rank": 6
+      },
+      {
+        "name": "दिवाकर खनाल",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 528,
+        "rank": 7
+      },
+      {
+        "name": "अव्दुल हन्नान जसगढ",
+        "party": "लोकतान्त्रिक समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "LSP",
+        "votes": 512,
+        "rank": 8
+      },
+      {
+        "name": "बाबु खाँ",
+        "party": "जनमत पार्टी",
+        "party_abbrev": "Janmat",
+        "votes": 223,
+        "rank": 9
+      },
+      {
+        "name": "रमेश शर्मा अर्याल",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी नेपाल",
+        "party_abbrev": "RPP-N",
+        "votes": 207,
+        "rank": 10
+      },
+      {
+        "name": "लिलौ दर्जी",
+        "party": "जनसमाजवादी पार्टी नेपाल",
+        "party_abbrev": "JanaSam",
+        "votes": 141,
+        "rank": 11
+      },
+      {
+        "name": "समसुल हक राई",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 133,
+        "rank": 12
+      },
+      {
+        "name": "वखत बहादुर थापा",
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "नेपाल मजदुर किसान पार्टी",
+        "votes": 76,
+        "rank": 13
+      },
+      {
+        "name": "बागेश्‍वर चौलागाई",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 26,
+        "rank": 14
+      },
+      {
+        "name": "बिधा शर्मा",
+        "party": "राष्ट्रिय जनमुक्ति पार्टी",
+        "party_abbrev": "RJP",
+        "votes": 22,
+        "rank": 15
+      },
+      {
+        "name": "राहुल जयसवाल",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 15,
+        "rank": 16
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 108284,
+    "estimated_turnout": 68223,
+    "turnout_rate": 0.63,
+    "win_target": 25140,
+    "rsp_base_votes": 1333,
+    "swing_pool": 106951,
+    "votes_needed": 23807,
+    "required_capture_rate": 103.8,
+    "difficulty": "uphill",
+    "enp": 2.7,
+    "rsp_2079_votes": 1333,
+    "rsp_2079_share": 2.13
+  },
+  "total_voters": 108284,
+  "total_male": 57117,
+  "total_female": 51167,
+  "polling_stations": [
+    {
+      "name": "जनता मा.वि. पिप्रहवा",
+      "municipality": "डुडुवा गाउँपालिका",
+      "ward": "1",
+      "total": 2661,
+      "male": 1555,
+      "female": 1106,
+      "swing_voters": 337,
+      "first_time": 60,
+      "top_community": {
+        "दर्जी": 196,
+        "अहिर": 188,
+        "लोनिया": 176
+      }
+    },
+    {
+      "name": "ने.रा.आ.वि. चौफेरी",
+      "municipality": "डुडुवा गाउँपालिका",
+      "ward": "1",
+      "total": 1053,
+      "male": 710,
+      "female": 343,
+      "swing_voters": 87,
+      "first_time": 16,
+      "top_community": {
+        "अहिर": 292,
+        "यादव": 154,
+        "कुर्मी": 54
+      }
+    },
+    {
+      "name": "ने.रा.आ.वि. शिवपुरी",
+      "municipality": "डुडुवा गाउँपालिका",
+      "ward": "2",
+      "total": 1492,
+      "male": 871,
+      "female": 621,
+      "swing_voters": 192,
+      "first_time": 30,
+      "top_community": {
+        "कुर्मी": 228,
+        "अहिर": 199,
+        "यादव": 126
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि. सन्तलिया",
+      "municipality": "डुडुवा गाउँपालिका",
+      "ward": "2",
+      "total": 1408,
+      "male": 819,
+      "female": 589,
+      "swing_voters": 150,
+      "first_time": 21,
+      "top_community": {
+        "गोडिया": 204,
+        "कुर्मी": 188,
+        "तेली": 80
+      }
+    },
+    {
+      "name": "२ नं वडा कार्यालय",
+      "municipality": "डुडुवा गाउँपालिका",
+      "ward": "2",
+      "total": 2345,
+      "male": 1341,
+      "female": 1004,
+      "swing_voters": 375,
+      "first_time": 108,
+      "top_community": {
+        "खाँ": 471,
+        "केवट": 237,
+        "कुर्मी": 122
+      }
+    },
+    {
+      "name": "श्री ने.रा. आ.वि. छोटी हलबलडोली",
+      "municipality": "डुडुवा गाउँपालिका",
+      "ward": "3",
+      "total": 1482,
+      "male": 844,
+      "female": 638,
+      "swing_voters": 246,
+      "first_time": 56,
+      "top_community": {
+        "खाँ": 677,
+        "खां": 172,
+        "बेगम": 74
+      }
+    },
+    {
+      "name": "श्री मा.बि.बनकट्टी",
+      "municipality": "डुडुवा गाउँपालिका",
+      "ward": "3",
+      "total": 2175,
+      "male": 1270,
+      "female": 905,
+      "swing_voters": 312,
+      "first_time": 61,
+      "top_community": {
+        "अहिर": 170,
+        "यादव": 162,
+        "कुर्मी": 155
+      }
+    },
+    {
+      "name": "श्री मा.वि. साहापुर्वा, कम्दी",
+      "municipality": "डुडुवा गाउँपालिका",
+      "ward": "4",
+      "total": 2813,
+      "male": 1570,
+      "female": 1243,
+      "swing_voters": 421,
+      "first_time": 80,
+      "top_community": {
+        "खाँ": 354,
+        "खटिक": 154,
+        "अंसारी": 117
+      }
+    },
+    {
+      "name": "ज्ञानदिप मा.बि. डलैपुर",
+      "municipality": "डुडुवा गाउँपालिका",
+      "ward": "5",
+      "total": 2141,
+      "male": 1010,
+      "female": 1131,
+      "swing_voters": 350,
+      "first_time": 45,
+      "top_community": {
+        "थारु": 244,
+        "बोहरा": 149,
+        "सुनार": 132
+      }
+    },
+    {
+      "name": "नवदुर्गा युवा क्लव भवन, छग्रहवा",
+      "municipality": "डुडुवा गाउँपालिका",
+      "ward": "5",
+      "total": 914,
+      "male": 427,
+      "female": 487,
+      "swing_voters": 134,
+      "first_time": 19,
+      "top_community": {
+        "बुढाथोकी": 113,
+        "बोहरा": 74,
+        "गिरी": 65
+      }
+    },
+    {
+      "name": "सहिद मा.वि. मिलनचोक",
+      "municipality": "डुडुवा गाउँपालिका",
+      "ward": "5",
+      "total": 1091,
+      "male": 584,
+      "female": 507,
+      "swing_voters": 161,
+      "first_time": 37,
+      "top_community": {
+        "यादव": 249,
+        "अहिर": 105,
+        "बुढाथोकी": 55
+      }
+    },
+    {
+      "name": "ने.रा.आ.वि. बकौली",
+      "municipality": "डुडुवा गाउँपालिका",
+      "ward": "6",
+      "total": 1644,
+      "male": 951,
+      "female": 693,
+      "swing_voters": 255,
+      "first_time": 79,
+      "top_community": {
+        "शेष": 414,
+        "कोरी": 156,
+        "सिख": 115
+      }
+    },
+    {
+      "name": "सरस्वती मा.बि. भंगोटना",
+      "municipality": "डुडुवा गाउँपालिका",
+      "ward": "6",
+      "total": 2502,
+      "male": 1450,
+      "female": 1052,
+      "swing_voters": 346,
+      "first_time": 84,
+      "top_community": {
+        "मुराउ": 192,
+        "शेष": 187,
+        "महाउत": 177
+      }
+    },
+    {
+      "name": "धम्बोजी मा.वि., धम्बोजी",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "1",
+      "total": 4901,
+      "male": 2449,
+      "female": 2452,
+      "swing_voters": 743,
+      "first_time": 219,
+      "top_community": {
+        "हलवाई": 278,
+        "थापा": 153,
+        "गुप्ता": 138
+      }
+    },
+    {
+      "name": "जिल्ला वन कार्यालय सुर्खेतरोड",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "10",
+      "total": 3942,
+      "male": 1962,
+      "female": 1979,
+      "swing_voters": 572,
+      "first_time": 133,
+      "top_community": {
+        "श्रेष्ठ": 342,
+        "शर्मा": 188,
+        "श्रेष्‍ठ": 134
+      }
+    },
+    {
+      "name": "नारायण मा.वि. सदरलाईन",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "11",
+      "total": 2540,
+      "male": 1298,
+      "female": 1242,
+      "swing_voters": 502,
+      "first_time": 169,
+      "top_community": {
+        "जसगढ": 202,
+        "कबडिया": 140,
+        "कवडिया": 111
+      }
+    },
+    {
+      "name": "नेपाल खानेपानी स‌ंस्थान, शाखा कार्यालय नेपालगंज",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "11",
+      "total": 2073,
+      "male": 1158,
+      "female": 915,
+      "swing_voters": 357,
+      "first_time": 89,
+      "top_community": {
+        "जसगढ": 140,
+        "लखेर": 122,
+        "हलवाई": 113
+      }
+    },
+    {
+      "name": "नेपालगंज उप महानगरपालिका, कोरियनपुर्वा",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "12",
+      "total": 4336,
+      "male": 2121,
+      "female": 2215,
+      "swing_voters": 719,
+      "first_time": 179,
+      "top_community": {
+        "चिडिमार": 433,
+        "चिडीमार": 149,
+        "शर्मा": 139
+      }
+    },
+    {
+      "name": "अरुण ने.रा. मा.बि. उमारावसिंह",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "13",
+      "total": 2440,
+      "male": 1332,
+      "female": 1108,
+      "swing_voters": 353,
+      "first_time": 138,
+      "top_community": {
+        "लोनिया": 443,
+        "खटिक": 376,
+        "कवडिया": 129
+      }
+    },
+    {
+      "name": "रंगशाला कबडहल, बुलबुलिया",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "13",
+      "total": 1825,
+      "male": 928,
+      "female": 897,
+      "swing_voters": 306,
+      "first_time": 85,
+      "top_community": {
+        "खाँ": 125,
+        "केवट": 120,
+        "शाह": 91
+      }
+    },
+    {
+      "name": "मा.वि. महेन्द्रनगर, भवानीयापुर",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "14",
+      "total": 3303,
+      "male": 1775,
+      "female": 1528,
+      "swing_voters": 726,
+      "first_time": 239,
+      "top_community": {
+        "कवडिया": 360,
+        "कोरी": 274,
+        "शेष": 240
+      }
+    },
+    {
+      "name": "हनुमान आ.वि. पिप्रहवा",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "15",
+      "total": 3209,
+      "male": 1834,
+      "female": 1375,
+      "swing_voters": 613,
+      "first_time": 203,
+      "top_community": {
+        "कवडिया": 606,
+        "राई": 205,
+        "कोरी": 141
+      }
+    },
+    {
+      "name": "पाटेश्वरी आ.वि.",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "18",
+      "total": 1493,
+      "male": 805,
+      "female": 688,
+      "swing_voters": 281,
+      "first_time": 55,
+      "top_community": {
+        "कुर्मी": 89,
+        "तेली": 70,
+        "मनिहार": 66
+      }
+    },
+    {
+      "name": "श्री देउतादिन मा.बि. लग्दहवा",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "18",
+      "total": 4622,
+      "male": 2304,
+      "female": 2318,
+      "swing_voters": 758,
+      "first_time": 191,
+      "top_community": {
+        "चमार": 199,
+        "कुर्मी": 199,
+        "थापा": 142
+      }
+    },
+    {
+      "name": "जगतज्योति मा. वि. बसुदेबपुर",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "19",
+      "total": 2349,
+      "male": 1214,
+      "female": 1135,
+      "swing_voters": 430,
+      "first_time": 105,
+      "top_community": {
+        "कुर्मी": 191,
+        "बेहना": 157,
+        "कोरी": 102
+      }
+    },
+    {
+      "name": "ने.रा. मा.वि कण्ठीपुर",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "19",
+      "total": 2118,
+      "male": 1063,
+      "female": 1055,
+      "swing_voters": 335,
+      "first_time": 77,
+      "top_community": {
+        "साई": 158,
+        "मगर": 155,
+        "खाँ": 88
+      }
+    },
+    {
+      "name": "ने.रा.आ.बि, घरवारीटोल",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "2",
+      "total": 2494,
+      "male": 1254,
+      "female": 1239,
+      "swing_voters": 434,
+      "first_time": 126,
+      "top_community": {
+        "श्रेष्ठ": 218,
+        "हलवाई": 95,
+        "शर्मा": 74
+      }
+    },
+    {
+      "name": "पानीट्याङ्की, बागेश्वरी टोल",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "2",
+      "total": 1410,
+      "male": 731,
+      "female": 679,
+      "swing_voters": 198,
+      "first_time": 52,
+      "top_community": {
+        "बाल्मिकी": 100,
+        "मनिहार": 68,
+        "सिद्दिकी": 63
+      }
+    },
+    {
+      "name": "आदर्श मा.वि. राँझा",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "20",
+      "total": 3877,
+      "male": 1927,
+      "female": 1950,
+      "swing_voters": 660,
+      "first_time": 194,
+      "top_community": {
+        "कुर्मी": 138,
+        "मगर": 138,
+        "मनिहार": 133
+      }
+    },
+    {
+      "name": "जय जनता मा.बि. थपुवा",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "20",
+      "total": 2469,
+      "male": 1262,
+      "female": 1207,
+      "swing_voters": 354,
+      "first_time": 70,
+      "top_community": {
+        "अहिर": 190,
+        "यादव": 147,
+        "मगर": 123
+      }
+    },
+    {
+      "name": "२० नं वडाकार्यालय भवन मनिकापुर",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "20",
+      "total": 1317,
+      "male": 703,
+      "female": 614,
+      "swing_voters": 289,
+      "first_time": 90,
+      "top_community": {
+        "यादव": 163,
+        "अहिर": 145,
+        "दर्जी": 68
+      }
+    },
+    {
+      "name": "महाराजा मा.बि. पुरैना",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "21",
+      "total": 4104,
+      "male": 2243,
+      "female": 1861,
+      "swing_voters": 618,
+      "first_time": 162,
+      "top_community": {
+        "खाँ": 403,
+        "कोरी": 349,
+        "शेष": 180
+      }
+    },
+    {
+      "name": "हुक्कादास बाबाको कुटी",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "22",
+      "total": 2971,
+      "male": 1589,
+      "female": 1379,
+      "swing_voters": 472,
+      "first_time": 164,
+      "top_community": {
+        "किंगरिया": 529,
+        "गोडिया": 152,
+        "पासी": 135
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि. जंगलीसिंहपुर्वा",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "23",
+      "total": 1089,
+      "male": 585,
+      "female": 504,
+      "swing_voters": 261,
+      "first_time": 69,
+      "top_community": {
+        "शेष": 304,
+        "बेहना": 177,
+        "खाँ": 77
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि. को साबिक भवन रानीतलाउ",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "3",
+      "total": 1882,
+      "male": 1002,
+      "female": 880,
+      "swing_voters": 320,
+      "first_time": 83,
+      "top_community": {
+        "अन्सारी": 404,
+        "हलवाई": 163,
+        "अंसारी": 94
+      }
+    },
+    {
+      "name": "फत्तेह मुसाफिर खाना",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "3",
+      "total": 1719,
+      "male": 931,
+      "female": 788,
+      "swing_voters": 343,
+      "first_time": 88,
+      "top_community": {
+        "हलवाई": 250,
+        "हल्वाई": 143,
+        "गुप्ता": 122
+      }
+    },
+    {
+      "name": "नेपालगञ्ज कन्या मा.वि. सल्यानीबाग",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "4",
+      "total": 6246,
+      "male": 3107,
+      "female": 3138,
+      "swing_voters": 1174,
+      "first_time": 307,
+      "top_community": {
+        "हलवाई": 409,
+        "थापा": 187,
+        "श्रेष्ठ": 147
+      }
+    },
+    {
+      "name": "पशुपति शिक्षा मन्दिर",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "5",
+      "total": 3245,
+      "male": 1692,
+      "female": 1553,
+      "swing_voters": 648,
+      "first_time": 234,
+      "top_community": {
+        "हलवाई": 406,
+        "अन्सारी": 271,
+        "खाँ": 242
+      }
+    },
+    {
+      "name": "हडिया बाबाको मठ, रामनगर",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "6",
+      "total": 3223,
+      "male": 1668,
+      "female": 1555,
+      "swing_voters": 573,
+      "first_time": 173,
+      "top_community": {
+        "थापा": 116,
+        "शाह": 96,
+        "खाँ": 92
+      }
+    },
+    {
+      "name": "महेन्द्र मा.वि., रानीतलाउ",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "7",
+      "total": 2594,
+      "male": 1354,
+      "female": 1240,
+      "swing_voters": 503,
+      "first_time": 160,
+      "top_community": {
+        "खाँ": 138,
+        "हलवाई": 101,
+        "श्रेष्ठ": 88
+      }
+    },
+    {
+      "name": "मंगल प्रसाद मा.वि., डि.एस.पि. रोड",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "8",
+      "total": 1958,
+      "male": 1027,
+      "female": 931,
+      "swing_voters": 325,
+      "first_time": 96,
+      "top_community": {
+        "गुप्ता": 125,
+        "लखेर": 97,
+        "कसगर": 84
+      }
+    },
+    {
+      "name": "महेन्द्र पार्क भित्र",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "8",
+      "total": 1934,
+      "male": 976,
+      "female": 958,
+      "swing_voters": 352,
+      "first_time": 93,
+      "top_community": {
+        "अन्सारी": 178,
+        "जोलाह": 128,
+        "खाँ": 74
+      }
+    },
+    {
+      "name": "बालमन्दिर प्रा.वि. बाँकेबगिया",
+      "municipality": "नेपालगञ्ज उपमहानगरपालिका",
+      "ward": "9",
+      "total": 2886,
+      "male": 1421,
+      "female": 1465,
+      "swing_voters": 482,
+      "first_time": 131,
+      "top_community": {
+        "ढपाली": 174,
+        "शेष": 98,
+        "गोडिया": 96
+      }
+    }
+  ],
+  "swing_voters": 18067,
+  "female_ratio": 47.2,
+  "first_time_voters": 4870,
+  "top_communities": {
+    "खाँ": 2741,
+    "हलवाई": 1815,
+    "शेष": 1423,
+    "कुर्मी": 1364,
+    "अहिर": 1289,
+    "कवडिया": 1206,
+    "कोरी": 1022,
+    "यादव": 1001,
+    "अन्सारी": 853,
+    "श्रेष्ठ": 795,
+    "लोनिया": 619,
+    "थापा": 598,
+    "खटिक": 530,
+    "किंगरिया": 529,
+    "गोडिया": 452,
+    "चिडिमार": 433,
+    "मगर": 416,
+    "शर्मा": 401,
+    "गुप्ता": 385,
+    "केवट": 357
+  },
+  "age_distribution": {
+    "36-50": 36129,
+    "26-35": 27236,
+    "51-65": 21458,
+    "65+": 14501,
+    "18-25": 8966
+  },
+  "average_age": 44.9,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Musalman": 110004,
+      "Kshetri": 95389,
+      "Tharu": 80776,
+      "Magar": 33197,
+      "Brahman - Hill": 31133,
+      "Yadav": 26143,
+      "Bishwokarma": 25092,
+      "Thakuri": 23801,
+      "Kurmi": 14047,
+      "Brahman - Tarai": 7322,
+      "Chamar/Harijan/Ram": 6930,
+      "Pariyar": 5784,
+      "Baniyan": 4990,
+      "Koiri/Kushwaha": 4767,
+      "Dhobi": 3488,
+      "Dusadh/Pasawan/Pasi": 3381,
+      "Kanu": 2212,
+      "Sanyasi/Dasnami": 2073,
+      "Gurung": 1934,
+      "Khatik": 1603,
+      "Kori": 1440,
+      "Kumal": 1315,
+      "Gaderi/Bhediyar": 1175,
+      "Nuniya": 1112
+    },
+    "religion": {
+      "hindu": 470681,
+      "islam": 112160,
+      "christian": 9507,
+      "bouddha": 4007,
+      "sikha": 717,
+      "kirat": 103,
+      "prakriti": 52,
+      "bon": 33,
+      "jain": 21,
+      "bahai": 18
+    },
+    "mother_tongue": {
+      "Nepali": 248225,
+      "Avadhi": 223859,
+      "Tharu": 80134,
+      "Urdu": 18809,
+      "Hindi": 12343,
+      "Magar Dhut": 6052,
+      "Nepalbhasha (Newari)": 1754,
+      "Khash": 1100,
+      "Maithili": 925,
+      "Gurung": 297,
+      "Bhojpuri": 193,
+      "Rajbanshi": 166,
+      "Mugali": 129,
+      "Magar Kham": 90,
+      "Others": 73,
+      "Tamang": 61,
+      "Kumal": 40,
+      "Kagate": 22,
+      "Sadhani": 15
+    },
+    "literacy": {
+      "read_write": 397236,
+      "read_only": 2874,
+      "cannot_read_write": 142552,
+      "total": 542958
+    },
+    "marital_status": {
+      "never_married": 163057,
+      "married": 294802,
+      "widow": 19457,
+      "divorced": 737,
+      "separated": 1621
+    },
+    "total_ethnic_groups": 24,
+    "census_population": 603194,
+    "census_pop_male": 296745,
+    "census_pop_female": 306449
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 62553,
+    "total_parties": 47,
+    "winner_party": "JSP",
+    "winner_party_np": "जनता समाजवादी पार्टी, नेपाल",
+    "winner_votes": 20251,
+    "rsp_votes": 4103,
+    "rsp_vote_share": 6.56,
+    "rsp_rank": 5,
+    "rsp_gap_to_winner": 16148,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 20251,
+        "vote_share": 32.37
+      },
+      {
+        "rank": 2,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 11380,
+        "vote_share": 18.19
+      },
+      {
+        "rank": 3,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 10198,
+        "vote_share": 16.3
+      },
+      {
+        "rank": 4,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 9345,
+        "vote_share": 14.94
+      },
+      {
+        "rank": 5,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 4103,
+        "vote_share": 6.56
+      },
+      {
+        "rank": 6,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 3044,
+        "vote_share": 4.87
+      },
+      {
+        "rank": 7,
+        "party": "लोकतान्त्रिक समाजवादी पार्टी नेपाल",
+        "party_abbrev": "LSP",
+        "votes": 756,
+        "vote_share": 1.21
+      },
+      {
+        "rank": 8,
+        "party": "जनमत पार्टी",
+        "party_abbrev": "Janmat",
+        "votes": 555,
+        "vote_share": 0.89
+      },
+      {
+        "rank": 9,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी नेपाल",
+        "party_abbrev": "RPP-N",
+        "votes": 537,
+        "vote_share": 0.86
+      },
+      {
+        "rank": 10,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 507,
+        "vote_share": 0.81
+      }
+    ]
+  }
+}

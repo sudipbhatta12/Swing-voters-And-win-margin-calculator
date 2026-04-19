@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Election Analytics Dashboard | निर्वाचन विश्लेषण</title>
+    <meta name="description"
+        content="Comprehensive voter data analysis dashboard for all 165 federal constituencies of Nepal">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+    <!-- Leaflet Map -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Background Elements -->
+    <div class="bg-gradient"></div>
+    <div class="bg-grid"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <div class="brand-icon">
+                <i data-lucide="vote"></i>
+            </div>
+            <div class="brand-text">
+                <span class="brand-title" id="brand-title">Election Analytics</span>
+                <span class="brand-subtitle" id="brand-subtitle">निर्वाचन विश्लेषण</span>
+            </div>
+            <div class="constituency-selector">
+                <select id="province-select" class="selector-dropdown">
+                    <option value="">Province</option>
+                </select>
+                <span class="selector-arrow">›</span>
+                <select id="district-select" class="selector-dropdown" disabled>
+                    <option value="">District</option>
+                </select>
+                <span class="selector-arrow">›</span>
+                <select id="constituency-select" class="selector-dropdown" disabled>
+                    <option value="">Constituency</option>
+                </select>
+                <button id="load-constituency-btn" class="load-btn" disabled>
+                    <i data-lucide="arrow-right"></i>
+                </button>
+            </div>
+        </div>
+        <div class="nav-links">
+            <a href="#dashboard" class="nav-link active" data-section="dashboard">
+                <i data-lucide="layout-dashboard"></i>
+                <span>Dashboard</span>
+            </a>
+            <a href="#demographics" class="nav-link" data-section="demographics">
+                <i data-lucide="users"></i>
+                <span>Demographics</span>
+            </a>
+            <a href="#communities" class="nav-link" data-section="communities">
+                <i data-lucide="home"></i>
+                <span>Communities</span>
+            </a>
+            <a href="#swing-voters" class="nav-link" data-section="swing-voters">
+                <i data-lucide="target"></i>
+                <span>Swing Voters</span>
+            </a>
+            <a href="#stations" class="nav-link" data-section="stations">
+                <i data-lucide="map-pin"></i>
+                <span>Stations</span>
+            </a>
+            <a href="#zones" class="nav-link" data-section="zones">
+                <i data-lucide="map"></i>
+                <span>Zones</span>
+            </a>
+            <a href="#swot" class="nav-link" data-section="swot">
+                <i data-lucide="sword"></i>
+                <span>SWOT</span>
+            </a>
+            <a href="#search" class="nav-link" data-section="search" style="opacity:0.45;"
+                title="Not available in static mode">
+                <i data-lucide="search"></i>
+                <span>Search</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Dashboard Section -->
+        <section id="dashboard" class="section active">
+            <div class="section-header">
+                <h1 id="dashboard-title">Election Dashboard</h1>
+                <p class="section-subtitle" id="dashboard-subtitle">Select a constituency to begin analysis</p>
+            </div>
+
+            <!-- Global Filters -->
+            <div class="filter-bar global-filter">
+                <select id="global-region-filter" class="filter-select">
+                    <option value="">All Local Levels</option>
+                </select>
+                <select id="global-ward-filter" class="filter-select">
+                    <option value="">All Wards</option>
+                </select>
+                <button id="reset-filters" class="reset-btn">
+                    <i data-lucide="rotate-ccw"></i>
+                    Reset
+                </button>
+                <div class="filter-info" id="filter-info"></div>
+            </div>
+
+            <!-- Winner Prediction Overview (New Impactful Section) -->
+            <div class="prediction-hero">
+                <div class="prediction-header">
+                    <h2><i data-lucide="crown"></i> Winner Prediction Model</h2>
+                    <p>Based on current trends, incumbency, and youth sentiment (Balen/Rabi factor)</p>
+                </div>
+                <div id="winner-prediction-grid" class="prediction-grid">
+                    <!-- Dynamic winner cards will be rendered here -->
+                </div>
+            </div>
+
+            <!-- KPI Cards -->
+            <div class="kpi-grid">
+                <div class="kpi-card accent-blue">
+                    <div class="kpi-icon">
+                        <i data-lucide="users"></i>
+                    </div>
+                    <div class="kpi-content">
+                        <span class="kpi-value" data-counter="total-voters">0</span>
+                        <span class="kpi-label">Total Voters</span>
+                    </div>
+                    <div class="kpi-sparkline"></div>
+                </div>
+
+                <div class="kpi-card accent-purple">
+                    <div class="kpi-icon">
+                        <i data-lucide="user"></i>
+                    </div>
+                    <div class="kpi-content">
+                        <span class="kpi-value" data-counter="male-voters">0</span>
+                        <span class="kpi-label">Male Voters</span>
+                    </div>
+                </div>
+
+                <div class="kpi-card accent-pink">
+                    <div class="kpi-icon">
+                        <i data-lucide="user"></i>
+                    </div>
+                    <div class="kpi-content">
+                        <span class="kpi-value" data-counter="female-voters">0</span>
+                        <span class="kpi-label">Female Voters</span>
+                    </div>
+                </div>
+
+                <div class="kpi-card accent-orange">
+                    <div class="kpi-icon">
+                        <i data-lucide="target"></i>
+                    </div>
+                    <div class="kpi-content">
+                        <span class="kpi-value" data-counter="swing-voters">0</span>
+                        <span class="kpi-label">Swing Voters</span>
+                    </div>
+                    <div class="kpi-badge">Strategic</div>
+                </div>
+
+                <div class="kpi-card accent-green">
+                    <div class="kpi-icon">
+                        <i data-lucide="sparkles"></i>
+                    </div>
+                    <div class="kpi-content">
+                        <span class="kpi-value" data-counter="first-time-voters">0</span>
+                        <span class="kpi-label">First-Time Voters</span>
+                    </div>
+                    <div class="kpi-badge">18-22 Age</div>
+                </div>
+
+                <div class="kpi-card accent-teal">
+                    <div class="kpi-icon">
+                        <i data-lucide="map-pin"></i>
+                    </div>
+                    <div class="kpi-content">
+                        <span class="kpi-value" data-counter="polling-stations">0</span>
+                        <span class="kpi-label">Polling Stations</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts Row -->
+            <div class="charts-grid">
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h3>Gender Distribution</h3>
+                        <div class="chart-legend" id="gender-legend"></div>
+                    </div>
+                    <div class="chart-body">
+                        <canvas id="gender-chart"></canvas>
+                    </div>
+                </div>
+
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h3>Age Distribution</h3>
+                        <div class="chart-legend" id="age-legend"></div>
+                    </div>
+                    <div class="chart-body">
+                        <canvas id="age-chart"></canvas>
+                    </div>
+                </div>
+
+                <div class="chart-card wide">
+                    <div class="chart-header">
+                        <h3>Top 15 Communities</h3>
+                        <span class="chart-subtitle">By voter count</span>
+                    </div>
+                    <div class="chart-body">
+                        <canvas id="community-chart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Regional Breakdown -->
+            <div class="section-block">
+                <h2>Regional Breakdown</h2>
+                <div class="region-cards" id="region-cards"></div>
+            </div>
+
+            <!-- Ward Breakdown (shows when filtered) -->
+            <div class="section-block" id="ward-breakdown-section" style="display: none;">
+                <h2>Ward Details</h2>
+                <div class="ward-cards" id="ward-cards"></div>
+            </div>
+
+            <!-- Stations in Selected Ward -->
+            <div class="section-block" id="ward-stations-section" style="display: none;">
+                <h2>Polling Stations <span id="ward-stations-title"></span></h2>
+                <div class="station-grid compact" id="ward-stations-grid"></div>
+            </div>
+        </section>
+
+        <!-- Demographics Section -->
+        <section id="demographics" class="section">
+            <div class="section-header">
+                <h1>Voter Demographics</h1>
+                <p class="section-subtitle">Detailed age and gender analysis</p>
+            </div>
+
+            <div class="charts-grid">
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h3>Age Group Breakdown</h3>
+                    </div>
+                    <div class="chart-body tall">
+                        <canvas id="age-breakdown-chart"></canvas>
+                    </div>
+                </div>
+
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h3>Strategic Age Analysis</h3>
+                    </div>
+                    <div class="info-grid" id="age-insights"></div>
+                </div>
+            </div>
+
+            <div class="data-table-container">
+                <h3>Age Group Details</h3>
+                <table class="data-table" id="age-table">
+                    <thead>
+                        <tr>
+                            <th>Age Group</th>
+                            <th>Count</th>
+                            <th>Percentage</th>
+                            <th>Strategy</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Communities Section -->
+        <section id="communities" class="section">
+            <div class="section-header">
+                <h1>Community Analysis</h1>
+                <p class="section-subtitle">Voting blocs by surname/caste</p>
+            </div>
+
+            <div class="chart-card wide">
+                <div class="chart-header">
+                    <h3>Top 30 Communities</h3>
+                </div>
+                <div class="chart-body extra-tall">
+                    <canvas id="community-full-chart"></canvas>
+                </div>
+            </div>
+
+            <div class="community-grid" id="community-grid"></div>
+        </section>
+
+        <!-- Swing Voters Section -->
+        <section id="swing-voters" class="section">
+            <div class="section-header">
+                <h1>Swing Voter Analysis</h1>
+                <p class="section-subtitle">8-factor deep analysis of voter persuadability</p>
+            </div>
+
+            <!-- Swing Score Hero -->
+            <div class="swing-hero" id="swing-hero">
+                <div class="swing-gauge-container">
+                    <div class="swing-gauge" id="swing-gauge">
+                        <svg viewBox="0 0 200 120" class="gauge-svg">
+                            <path d="M 20 100 A 80 80 0 0 1 180 100" fill="none" stroke="rgba(255,255,255,0.08)"
+                                stroke-width="14" stroke-linecap="round" />
+                            <path d="M 20 100 A 80 80 0 0 1 180 100" fill="none" stroke="url(#gaugeGrad)"
+                                stroke-width="14" stroke-linecap="round" id="gauge-arc" stroke-dasharray="0 251" />
+                            <defs>
+                                <linearGradient id="gaugeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" stop-color="#10b981" />
+                                    <stop offset="50%" stop-color="#f59e0b" />
+                                    <stop offset="100%" stop-color="#ef4444" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="gauge-value" id="gauge-value">0</div>
+                        <div class="gauge-label" id="gauge-label">Loading...</div>
+                    </div>
+                </div>
+                <div class="swing-summary">
+                    <div class="swing-stat-row">
+                        <div class="swing-stat-item">
+                            <span class="swing-stat-num" id="swing-voter-count">0</span>
+                            <span class="swing-stat-desc">Swing Voters</span>
+                        </div>
+                        <div class="swing-stat-item">
+                            <span class="swing-stat-num" id="swing-percentage">0%</span>
+                            <span class="swing-stat-desc">of Total</span>
+                        </div>
+                        <div class="swing-stat-item">
+                            <span class="swing-stat-num" id="first-time-count">0</span>
+                            <span class="swing-stat-desc">First-Time</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Factor Cards -->
+            <h3 class="factors-title">Swing Factor Breakdown</h3>
+            <div class="swing-factors-grid" id="swing-factors-grid"></div>
+
+            <!-- National Comparison -->
+            <div class="national-comparison-card" id="national-comparison-card">
+                <h3>vs National Average</h3>
+                <div id="national-comparison-bars"></div>
+            </div>
+
+            <!-- Station Chart (existing) -->
+            <div class="chart-card wide">
+                <div class="chart-header">
+                    <h3>Voters by Polling Station</h3>
+                </div>
+                <div class="chart-body tall">
+                    <canvas id="swing-station-chart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Polling Stations Section -->
+        <section id="stations" class="section">
+            <div class="section-header">
+                <h1>Polling Station Analysis</h1>
+                <p class="section-subtitle">Detailed breakdown by voting location</p>
+            </div>
+
+            <div class="filter-bar">
+                <select id="region-filter" class="filter-select">
+                    <option value="">All Regions</option>
+                </select>
+                <div class="search-box">
+                    <i data-lucide="search"></i>
+                    <input type="text" id="station-search" placeholder="Search stations...">
+                </div>
+            </div>
+
+            <div class="station-grid" id="station-grid"></div>
+        </section>
+
+        <!-- Zones Analysis Section -->
+        <section id="zones" class="section">
+            <div class="section-header">
+                <h1>Electoral Zones</h1>
+                <p class="section-subtitle">Strategic ward classification based on RSP winning probability</p>
+            </div>
+
+            <!-- Election Winner Banner (dynamic) -->
+            <div class="rsp-victory-banner" id="winner-banner">
+                <div class="victory-content">
+                    <div class="victory-icon"><i data-lucide="trophy"></i></div>
+                    <div class="victory-text">
+                        <h2 id="winner-banner-title">2079 Election Winner</h2>
+                        <p id="winner-banner-detail">Select a constituency to see results</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Zone Legend -->
+            <div class="zone-legend">
+                <div class="legend-item green">
+                    <span class="legend-dot"></span>
+                    <span>Green Zone - High Win Probability</span>
+                </div>
+                <div class="legend-item yellow">
+                    <span class="legend-dot"></span>
+                    <span>Yellow Zone - Competitive</span>
+                </div>
+                <div class="legend-item red">
+                    <span class="legend-dot"></span>
+                    <span>Red Zone - Difficult</span>
+                </div>
+            </div>
+
+            <!-- Zone Map and Cards Container -->
+            <div class="zones-container">
+                <!-- Interactive Zone Map -->
+                <div class="zone-map-container">
+                    <h3 id="zone-map-title">Constituency Map</h3>
+                    <div class="zone-map" id="zone-map">
+                        <!-- SVG Map will be rendered by JS -->
+                    </div>
+                    <button id="fullscreen-map-btn" onclick="openFullscreenMap()"
+                        style="margin-top:10px;width:100%;padding:10px 16px;background:linear-gradient(135deg,#6366f1,#8b5cf6);color:#fff;border:none;border-radius:8px;cursor:pointer;font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px;transition:all 0.2s">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="15 3 21 3 21 9"></polyline>
+                            <polyline points="9 21 3 21 3 15"></polyline>
+                            <line x1="21" y1="3" x2="14" y2="10"></line>
+                            <line x1="3" y1="21" x2="10" y2="14"></line>
+                        </svg>
+                        Open Fullscreen Map
+                    </button>
+                </div>
+
+                <!-- Fullscreen map overlay -->
+                <div id="fullscreen-map-overlay"
+                    style="display:none;position:fixed;top:0;left:0;width:100vw;height:100vh;z-index:9999;background:#0f172a">
+                    <div id="fullscreen-map" style="width:100%;height:100%"></div>
+                    <button id="close-fullscreen-btn" onclick="closeFullscreenMap()"
+                        style="position:fixed;top:16px;right:16px;z-index:10000;padding:10px 20px;background:rgba(15,23,42,0.9);color:#fff;border:1px solid rgba(255,255,255,0.2);border-radius:8px;cursor:pointer;font-size:14px;font-weight:600;backdrop-filter:blur(8px);display:flex;align-items:center;gap:6px">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                        </svg>
+                        Close
+                    </button>
+                </div>
+
+
+                <!-- Zone Summary Cards -->
+                <div class="zone-summary">
+                    <div class="zone-card green-zone">
+                        <div class="zone-header">
+                            <h3><i data-lucide="shield-check"
+                                    style="color:#10b981; width:20px; height:20px; vertical-align:middle;"></i> Green
+                                Zone</h3>
+                            <span class="zone-count" id="green-count">0 wards</span>
+                        </div>
+                        <div class="zone-wards" id="green-wards"></div>
+                    </div>
+                    <div class="zone-card yellow-zone">
+                        <div class="zone-header">
+                            <h3><i data-lucide="alert-triangle"
+                                    style="color:#f59e0b; width:20px; height:20px; vertical-align:middle;"></i> Yellow
+                                Zone</h3>
+                            <span class="zone-count" id="yellow-count">0 wards</span>
+                        </div>
+                        <div class="zone-wards" id="yellow-wards"></div>
+                    </div>
+                    <div class="zone-card red-zone">
+                        <div class="zone-header">
+                            <h3><i data-lucide="shield-alert"
+                                    style="color:#ef4444; width:20px; height:20px; vertical-align:middle;"></i> Red Zone
+                            </h3>
+                            <span class="zone-count" id="red-count">0 wards</span>
+                        </div>
+                        <div class="zone-wards" id="red-wards"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Detailed Ward Analysis -->
+            <div class="zone-details">
+                <h3>Ward-by-Ward Analysis</h3>
+                <div class="ward-analysis-grid" id="ward-analysis-grid">
+                    <!-- Ward cards will be rendered by JS -->
+                </div>
+            </div>
+
+            <!-- Vote Projection Calculator -->
+            <div class="section-block animate-in" id="vote-projection-section">
+                <h3 class="section-title-icon"><i data-lucide="bar-chart-3"></i> RSP Vote Projection — Constituency 7
+                </h3>
+                <p class="section-subtitle" style="margin-bottom: 1.5rem;">Estimated votes if RSP captures all swing
+                    voters, young generation voters, first-time voters, plus existing RSP base</p>
+
+                <!-- BIG projected total hero -->
+                <div class="projection-hero">
+                    <div class="projection-hero-inner">
+                        <div class="projection-hero-icon"><i data-lucide="vote"></i></div>
+                        <div class="projection-hero-number" id="proj-total">0</div>
+                        <div class="projection-hero-label">Projected Total Votes</div>
+                        <div class="projection-hero-sub">Out of <span id="proj-total-voters">0</span> total voters
+                            across 10 wards &bull; <span id="proj-percentage" class="projection-pct">0</span>% capture
+                            rate</div>
+                    </div>
+                </div>
+
+                <div class="kpi-grid small" style="margin-top: 1.5rem;">
+                    <div class="kpi-card accent-purple animate-in">
+                        <div class="kpi-icon"><i data-lucide="users"></i></div>
+                        <div class="kpi-content">
+                            <span class="kpi-value" id="proj-rsp-base">0</span>
+                            <span class="kpi-label">RSP Base Members</span>
+                        </div>
+                    </div>
+                    <div class="kpi-card accent-orange animate-in">
+                        <div class="kpi-icon"><i data-lucide="target"></i></div>
+                        <div class="kpi-content">
+                            <span class="kpi-value" id="proj-swing">0</span>
+                            <span class="kpi-label">Swing Voters</span>
+                        </div>
+                    </div>
+                    <div class="kpi-card accent-green animate-in">
+                        <div class="kpi-icon"><i data-lucide="sparkles"></i></div>
+                        <div class="kpi-content">
+                            <span class="kpi-value" id="proj-firsttime">0</span>
+                            <span class="kpi-label">First-Time Voters</span>
+                        </div>
+                    </div>
+                    <div class="kpi-card accent-teal animate-in">
+                        <div class="kpi-icon"><i data-lucide="zap"></i></div>
+                        <div class="kpi-content">
+                            <span class="kpi-value" id="proj-young">0</span>
+                            <span class="kpi-label">Young Gen (18–35)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ward-by-Ward Projection Table -->
+                <div class="data-table-container animate-in" style="margin-top: 1.5rem;">
+                    <h4 class="section-title-icon"><i data-lucide="table-2"></i> Ward-by-Ward Breakdown</h4>
+                    <table class="data-table" id="projection-table">
+                        <thead>
+                            <tr>
+                                <th>Ward</th>
+                                <th>Zone</th>
+                                <th>Total Voters</th>
+                                <th>RSP Base</th>
+                                <th>Swing</th>
+                                <th>First-Time</th>
+                                <th>Young</th>
+                                <th>Projected</th>
+                            </tr>
+                        </thead>
+                        <tbody id="projection-tbody"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Scoring Methodology -->
+            <div class="scoring-methodology animate-in">
+                <h3 class="section-title-icon"><i data-lucide="calculator"></i> Zone Scoring Methodology</h3>
+                <div class="methodology-grid">
+                    <div class="method-item">
+                        <span class="method-icon"><i data-lucide="users"></i></span>
+                        <span class="method-label">RSP Members</span>
+                        <span class="method-weight">30%</span>
+                    </div>
+                    <div class="method-item">
+                        <span class="method-icon"><i data-lucide="swords"></i></span>
+                        <span class="method-label">Opposition Weakness</span>
+                        <span class="method-weight">25%</span>
+                    </div>
+                    <div class="method-item">
+                        <span class="method-icon"><i data-lucide="repeat"></i></span>
+                        <span class="method-label">Swing Voters</span>
+                        <span class="method-weight">20%</span>
+                    </div>
+                    <div class="method-item">
+                        <span class="method-icon"><i data-lucide="sparkles"></i></span>
+                        <span class="method-label">First-Time Voters</span>
+                        <span class="method-weight">15%</span>
+                    </div>
+                    <div class="method-item">
+                        <span class="method-icon"><i data-lucide="baby"></i></span>
+                        <span class="method-label">Young Voters</span>
+                        <span class="method-weight">10%</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SWOT Analysis Section -->
+        <section id="swot" class="section">
+            <div class="section-header">
+                <h1>SWOT Analysis</h1>
+                <p class="section-subtitle" id="swot-subtitle">Strategic analysis of candidates</p>
+            </div>
+
+            <!-- Ward Filter for SWOT -->
+            <div class="swot-controls">
+                <div class="swot-ward-filter">
+                    <label>Filter by Ward:</label>
+                    <select id="swot-ward-select">
+                        <option value="all">All Wards (Overview)</option>
+                        <!-- Dynamically populated by JS -->
+                    </select>
+                </div>
+                <div class="swot-legend">
+                    <span class="legend-item strength"><i data-lucide="shield-check"></i> Strengths</span>
+                    <span class="legend-item weakness"><i data-lucide="shield-alert"></i> Weaknesses</span>
+                    <span class="legend-item opportunity"><i data-lucide="trending-up"></i> Opportunities</span>
+                    <span class="legend-item threat"><i data-lucide="alert-triangle"></i> Threats</span>
+                </div>
+            </div>
+
+            <!-- SWOT Candidates Container -->
+            <div id="swot-candidates" class="swot-candidates-grid"></div>
+
+            <!-- All Candidates List -->
+            <div class="swot-all-candidates">
+                <h3 id="swot-all-title">All Registered Candidates</h3>
+                <div id="swot-all-list" class="swot-all-list"></div>
+            </div>
+        </section>
+
+        <!-- Search Section -->
+        <section id="search" class="section">
+            <div class="section-header">
+                <h1>Voter Search</h1>
+                <p class="section-subtitle">Find voters by name or ID</p>
+            </div>
+
+            <div style="text-align:center; padding:3rem; color:var(--text-muted);">
+                <i data-lucide="info" style="width:48px;height:48px;margin-bottom:1rem;display:inline-block;"></i>
+                <p>Voter search is not available in the static version of this dashboard.</p>
+                <p>Use the constituency selector and station analysis instead.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loading">
+        <div class="loader">
+            <div class="loader-ring"></div>
+            <span>Loading data...</span>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

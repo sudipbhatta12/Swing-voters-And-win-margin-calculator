@@ -1,0 +1,963 @@
+{
+  "province": "Bagmati Province",
+  "district": "Lalitpur",
+  "constituency": 3,
+  "local_levels": [
+    "गोदावरी नगरपालिका",
+    "ललितपुर महानगरपालिका"
+  ],
+  "rsp_members": {
+    "total": 1409,
+    "members": []
+  },
+  "election_2079": {
+    "margin_absolute": 18173,
+    "margin_pct": 31.25,
+    "winner_party": "RSP",
+    "runner_up_party": "UML",
+    "winner_party_np": "राष्ट्रिय स्वतन्त्र पार्टी",
+    "runner_up_party_np": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+    "rsp_candidate": "तोसीमा कार्की",
+    "rsp_votes": 31136,
+    "rsp_vote_share": 53.55,
+    "rsp_rank": 1,
+    "winner_votes": 31136,
+    "winner_name": "तोसीमा कार्की",
+    "total_valid_votes": 58145,
+    "total_candidates": 20,
+    "runner_up_name": "अमृत खड्का",
+    "runner_up_votes": 12963,
+    "gap_to_winner_abs": 0,
+    "gap_to_winner_pct": 0,
+    "candidates": [
+      {
+        "name": "तोसीमा कार्की",
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 31136,
+        "rank": 1
+      },
+      {
+        "name": "अमृत खड्का",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "party_abbrev": "UML",
+        "votes": 12963,
+        "rank": 2
+      },
+      {
+        "name": "पम्फा भुसाल",
+        "party": "नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)(एकल चुनाव चिन्ह)",
+        "party_abbrev": "Maoist",
+        "votes": 8769,
+        "rank": 3
+      },
+      {
+        "name": "निरन्जन थापा",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 2130,
+        "rank": 4
+      },
+      {
+        "name": "राजा राम तण्डुकार",
+        "party": "हाम्रो नेपाली पार्टी",
+        "party_abbrev": "HNP",
+        "votes": 1554,
+        "rank": 5
+      },
+      {
+        "name": "निरज लवजू",
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "नेपाल मजदुर किसान पार्टी",
+        "votes": 503,
+        "rank": 6
+      },
+      {
+        "name": "जेसन देज वैध्य",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 360,
+        "rank": 7
+      },
+      {
+        "name": "कृष्ण भक्त ब्रम्हचार्य",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 144,
+        "rank": 8
+      },
+      {
+        "name": "राजेन्द्र प्रसाद ओझा",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी नेपाल",
+        "party_abbrev": "RPP-N",
+        "votes": 91,
+        "rank": 9
+      },
+      {
+        "name": "सपना महर्जन",
+        "party": "आमूल परिवर्तन मसिहा पार्टी नेपाल",
+        "party_abbrev": "आमूल परिवर्तन मसिहा पार्टी नेप",
+        "votes": 81,
+        "rank": 10
+      },
+      {
+        "name": "बिष्‍णु कुमार लिम्‍बु",
+        "party": "संघीय लोकतान्त्रिक राष्ट्रिय मञ्च",
+        "party_abbrev": "SLRM",
+        "votes": 70,
+        "rank": 11
+      },
+      {
+        "name": "राधे श्याम खड्का",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 63,
+        "rank": 12
+      },
+      {
+        "name": "कविता राई",
+        "party": "नेपाल आमा पार्टी(एकल चुनाव चिन्ह)",
+        "party_abbrev": "नेपाल आमा पार्टी(एकल चुनाव चिन",
+        "votes": 54,
+        "rank": 13
+      },
+      {
+        "name": "चिरन थापा",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 46,
+        "rank": 14
+      },
+      {
+        "name": "धिरेन्द्र सोडारी",
+        "party": "मौलिक जरोकिलो पार्टी",
+        "party_abbrev": "मौलिक जरोकिलो पार्टी",
+        "votes": 43,
+        "rank": 15
+      },
+      {
+        "name": "किरण शाही",
+        "party": "लोकतान्त्रिक समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "LSP",
+        "votes": 39,
+        "rank": 16
+      },
+      {
+        "name": "विष्‍णु महर्जन",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 34,
+        "rank": 17
+      },
+      {
+        "name": "रघुनाथ के सी",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 29,
+        "rank": 18
+      },
+      {
+        "name": "चिरञ्जीवि सापकोटा",
+        "party": "नेश्नलिष्ट पिपल्स पार्टी",
+        "party_abbrev": "नेश्नलिष्ट पिपल्स पार्टी",
+        "votes": 27,
+        "rank": 19
+      },
+      {
+        "name": "संजय महर्जन",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 9,
+        "rank": 20
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 102437,
+    "estimated_turnout": 66584,
+    "turnout_rate": 0.65,
+    "win_target": 26466,
+    "rsp_base_votes": 31136,
+    "swing_pool": 15540,
+    "votes_needed": 0,
+    "required_capture_rate": 0.0,
+    "difficulty": "leaning_rsp",
+    "enp": 2.8,
+    "rsp_2079_votes": 31136,
+    "rsp_2079_share": 53.55
+  },
+  "total_voters": 102437,
+  "total_male": 49411,
+  "total_female": 53026,
+  "polling_stations": [
+    {
+      "name": "कोयलाटी ब्रम्हायणी पाटी, ठेचो",
+      "municipality": "गोदावरी नगरपालिका",
+      "ward": "12",
+      "total": 1909,
+      "male": 896,
+      "female": 1013,
+      "swing_voters": 236,
+      "first_time": 41,
+      "top_community": {
+        "महर्जन": 1166,
+        "माली": 582,
+        "डंगोल": 48
+      }
+    },
+    {
+      "name": "पमागल हवाई टावर, ठेचो",
+      "municipality": "गोदावरी नगरपालिका",
+      "ward": "12",
+      "total": 1228,
+      "male": 593,
+      "female": 635,
+      "swing_voters": 155,
+      "first_time": 27,
+      "top_community": {
+        "महर्जन": 1074,
+        "डंगोल": 51,
+        "नापित": 27
+      }
+    },
+    {
+      "name": "वडा नं. १२ को कार्यालय भवन, ठेचो",
+      "municipality": "गोदावरी नगरपालिका",
+      "ward": "12",
+      "total": 1562,
+      "male": 755,
+      "female": 807,
+      "swing_voters": 237,
+      "first_time": 60,
+      "top_community": {
+        "महर्जन": 310,
+        "कार्की": 123,
+        "मगर": 108
+      }
+    },
+    {
+      "name": "श्री ब्रमायणी आ.वि., ठेचो",
+      "municipality": "गोदावरी नगरपालिका",
+      "ward": "12",
+      "total": 1940,
+      "male": 940,
+      "female": 1000,
+      "swing_voters": 214,
+      "first_time": 32,
+      "top_community": {
+        "महर्जन": 1712,
+        "शाही": 65,
+        "कपाली": 31
+      }
+    },
+    {
+      "name": "सरस्वती मा.वि., ठेचो",
+      "municipality": "गोदावरी नगरपालिका",
+      "ward": "12",
+      "total": 725,
+      "male": 348,
+      "female": 377,
+      "swing_voters": 154,
+      "first_time": 48,
+      "top_community": {
+        "महर्जन": 130,
+        "के.सी.": 49,
+        "राई": 42
+      }
+    },
+    {
+      "name": "प्राथमिक स्वास्थ्य केन्द्र भवन बाडेगाँउ",
+      "municipality": "गोदावरी नगरपालिका",
+      "ward": "14",
+      "total": 1725,
+      "male": 827,
+      "female": 898,
+      "swing_voters": 156,
+      "first_time": 26,
+      "top_community": {
+        "महर्जन": 1269,
+        "श्रेष्ठ": 99,
+        "बज्राचार्य": 48
+      }
+    },
+    {
+      "name": "फुलचोकी मा.वि. ठैव",
+      "municipality": "गोदावरी नगरपालिका",
+      "ward": "14",
+      "total": 1604,
+      "male": 772,
+      "female": 832,
+      "swing_voters": 271,
+      "first_time": 82,
+      "top_community": {
+        "श्रेष्ठ": 399,
+        "महर्जन": 322,
+        "महत": 97
+      }
+    },
+    {
+      "name": "बुद्ध मा.वि. बाडेगाँउ",
+      "municipality": "गोदावरी नगरपालिका",
+      "ward": "14",
+      "total": 1500,
+      "male": 746,
+      "female": 754,
+      "swing_voters": 221,
+      "first_time": 41,
+      "top_community": {
+        "महर्जन": 542,
+        "श्रेष्ठ": 419,
+        "देशार": 66
+      }
+    },
+    {
+      "name": "वडा नं. १ को कार्यालय भवन, कुपण्‍डोल",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "1",
+      "total": 2918,
+      "male": 1382,
+      "female": 1536,
+      "swing_voters": 299,
+      "first_time": 77,
+      "top_community": {
+        "तण्डुकार": 358,
+        "श्रेष्‍ठ": 312,
+        "श्रेष्ठ": 135
+      }
+    },
+    {
+      "name": "प्रसुतीगृह क्वाटर भवन, कुपण्‍डोल",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "10",
+      "total": 2965,
+      "male": 1444,
+      "female": 1521,
+      "swing_voters": 297,
+      "first_time": 62,
+      "top_community": {
+        "श्रेष्‍ठ": 344,
+        "श्रेष्ठ": 167,
+        "महर्जन": 166
+      }
+    },
+    {
+      "name": "यातायात कार्यालय, एकान्‍तकुना",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "13",
+      "total": 5110,
+      "male": 2432,
+      "female": 2678,
+      "swing_voters": 647,
+      "first_time": 161,
+      "top_community": {
+        "श्रेष्ठ": 224,
+        "खड्का": 178,
+        "मगर": 172
+      }
+    },
+    {
+      "name": "श्री महालक्ष्मी माध्यामिक बिद्यालय, नखिपोट",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "14",
+      "total": 3410,
+      "male": 1588,
+      "female": 1822,
+      "swing_voters": 356,
+      "first_time": 103,
+      "top_community": {
+        "राई": 439,
+        "श्रेष्ठ": 284,
+        "थापा": 194
+      }
+    },
+    {
+      "name": "सामुदायिक विकास केन्द्र भवन, तिखिदेवल",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "14",
+      "total": 4322,
+      "male": 2044,
+      "female": 2278,
+      "swing_voters": 474,
+      "first_time": 135,
+      "top_community": {
+        "थापा": 297,
+        "श्रेष्ठ": 295,
+        "राई": 292
+      }
+    },
+    {
+      "name": "महेन्द्र आदर्श मा.वि., सातदोबाटो",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "15",
+      "total": 5972,
+      "male": 2849,
+      "female": 3123,
+      "swing_voters": 660,
+      "first_time": 185,
+      "top_community": {
+        "श्रेष्ठ": 507,
+        "महर्जन": 300,
+        "राई": 281
+      }
+    },
+    {
+      "name": "रत्नज्योती परिवार महिला भवन, भैसेपाटी",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "18",
+      "total": 4014,
+      "male": 1936,
+      "female": 2078,
+      "swing_voters": 488,
+      "first_time": 135,
+      "top_community": {
+        "थापा": 554,
+        "महर्जन": 257,
+        "मगर": 227
+      }
+    },
+    {
+      "name": "टिका विद्याश्रम मा.वि. भवन, सानेपा",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "2",
+      "total": 3347,
+      "male": 1628,
+      "female": 1719,
+      "swing_voters": 378,
+      "first_time": 85,
+      "top_community": {
+        "श्रेष्ठ": 348,
+        "थापा": 163,
+        "बिष्ट": 123
+      }
+    },
+    {
+      "name": "राजतिर्थ, कालोपुल",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "2",
+      "total": 2808,
+      "male": 1365,
+      "female": 1443,
+      "swing_voters": 241,
+      "first_time": 73,
+      "top_community": {
+        "श्रेष्ठ": 433,
+        "महर्जन": 330,
+        "तण्डुकार": 206
+      }
+    },
+    {
+      "name": "त्रि-पद्म विद्याश्रम मा.वि., पुल्‍चोक",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "20",
+      "total": 3360,
+      "male": 1624,
+      "female": 1736,
+      "swing_voters": 400,
+      "first_time": 94,
+      "top_community": {
+        "शाक्य": 845,
+        "महर्जन": 809,
+        "श्रेष्ठ": 218
+      }
+    },
+    {
+      "name": "वडा नं. २० को कार्यालय भवन, पूर्णचण्‍डी",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "20",
+      "total": 2864,
+      "male": 1350,
+      "female": 1514,
+      "swing_voters": 353,
+      "first_time": 107,
+      "top_community": {
+        "महर्जन": 1220,
+        "शाक्य": 430,
+        "श्रेष्ठ": 349
+      }
+    },
+    {
+      "name": "कोइलाक्षी गुठी भवन, खोकना",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "21",
+      "total": 1441,
+      "male": 718,
+      "female": 723,
+      "swing_voters": 264,
+      "first_time": 45,
+      "top_community": {
+        "महर्जन": 816,
+        "डंगोल": 427,
+        "ठकुरी": 36
+      }
+    },
+    {
+      "name": "वडा नं. २१ को कार्यालय भवन, खोकना",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "21",
+      "total": 2815,
+      "male": 1405,
+      "female": 1410,
+      "swing_voters": 354,
+      "first_time": 68,
+      "top_community": {
+        "महर्जन": 1513,
+        "डंगोल": 907,
+        "श्रेष्ठ": 63
+      }
+    },
+    {
+      "name": "आदर्श सौलः युवक मा.वि. बुङमति",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "22",
+      "total": 1826,
+      "male": 896,
+      "female": 930,
+      "swing_voters": 254,
+      "first_time": 47,
+      "top_community": {
+        "शाक्य": 587,
+        "तुलाधर": 393,
+        "माली": 236
+      }
+    },
+    {
+      "name": "चुनिदेवी शिक्षा मन्दिर आ.वि., चुनिखेल",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "22",
+      "total": 1718,
+      "male": 855,
+      "female": 863,
+      "swing_voters": 210,
+      "first_time": 50,
+      "top_community": {
+        "थापा": 256,
+        "तामाङ्ग": 129,
+        "लामा": 124
+      }
+    },
+    {
+      "name": "वडा नं. २२ को कार्यालय भवन, बुङमती",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "22",
+      "total": 1576,
+      "male": 774,
+      "female": 802,
+      "swing_voters": 225,
+      "first_time": 46,
+      "top_community": {
+        "महर्जन": 722,
+        "तुलाधर": 155,
+        "श्रेष्ठ": 108
+      }
+    },
+    {
+      "name": "श्री कृष्ण मा.वि., धापाखेल",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "23",
+      "total": 3429,
+      "male": 1677,
+      "female": 1752,
+      "swing_voters": 509,
+      "first_time": 152,
+      "top_community": {
+        "महर्जन": 554,
+        "श्रेष्ठ": 198,
+        "बस्नेत": 153
+      }
+    },
+    {
+      "name": "जलपा मा.वि धापाखेल",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "24",
+      "total": 1404,
+      "male": 698,
+      "female": 706,
+      "swing_voters": 142,
+      "first_time": 34,
+      "top_community": {
+        "माली": 206,
+        "गिरी": 169,
+        "थापा": 158
+      }
+    },
+    {
+      "name": "तिनकुने पोखरी वडा भवन, धापाखेल",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "24",
+      "total": 832,
+      "male": 432,
+      "female": 400,
+      "swing_voters": 158,
+      "first_time": 59,
+      "top_community": {
+        "खड्का": 119,
+        "महर्जन": 76,
+        "श्रेष्ठ": 69
+      }
+    },
+    {
+      "name": "स्वास्‍थ्‍य चौकी भवन, धापाखेल",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "24",
+      "total": 2064,
+      "male": 996,
+      "female": 1068,
+      "swing_voters": 273,
+      "first_time": 51,
+      "top_community": {
+        "महर्जन": 180,
+        "मगर": 135,
+        "थापा": 132
+      }
+    },
+    {
+      "name": "जनउदय मा. वि., खारीडोल भैंसेपाटी",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "25",
+      "total": 4734,
+      "male": 2297,
+      "female": 2437,
+      "swing_voters": 584,
+      "first_time": 156,
+      "top_community": {
+        "थापा": 306,
+        "श्रेष्ठ": 206,
+        "खत्री": 178
+      }
+    },
+    {
+      "name": "मोती विनायक माध्यामिक विद्यालय ढोलाहिटी",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "26",
+      "total": 2940,
+      "male": 1434,
+      "female": 1506,
+      "swing_voters": 376,
+      "first_time": 102,
+      "top_community": {
+        "महर्जन": 1301,
+        "थापा": 314,
+        "राई": 187
+      }
+    },
+    {
+      "name": "चापाफल महादेव स्थान, चापाफल",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "27",
+      "total": 1011,
+      "male": 501,
+      "female": 510,
+      "swing_voters": 93,
+      "first_time": 27,
+      "top_community": {
+        "महर्जन": 934,
+        "डंगोल": 44,
+        "शर्मा": 8
+      }
+    },
+    {
+      "name": "वडा नं. २७ को कार्यालय भवन, सुनाकोठी",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "27",
+      "total": 2179,
+      "male": 1086,
+      "female": 1093,
+      "swing_voters": 286,
+      "first_time": 73,
+      "top_community": {
+        "महर्जन": 1002,
+        "थापा": 171,
+        "मगर": 148
+      }
+    },
+    {
+      "name": "भूकम्प तालिम हल, हरिसिद्धि",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "28",
+      "total": 410,
+      "male": 205,
+      "female": 205,
+      "swing_voters": 31,
+      "first_time": 6,
+      "top_community": {
+        "महर्जन": 379,
+        "श्रेष्ठ": 6,
+        "पन्त": 3
+      }
+    },
+    {
+      "name": "वडा नं. २८ को कार्यालय भवन, हरिसिद्धि",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "28",
+      "total": 2006,
+      "male": 986,
+      "female": 1020,
+      "swing_voters": 202,
+      "first_time": 37,
+      "top_community": {
+        "महर्जन": 1341,
+        "श्रेष्ठ": 43,
+        "कपाली": 32
+      }
+    },
+    {
+      "name": "हरिसिद्धि मा.वि., हरिसिद्धि",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "28",
+      "total": 1234,
+      "male": 588,
+      "female": 646,
+      "swing_voters": 197,
+      "first_time": 57,
+      "top_community": {
+        "महर्जन": 898,
+        "श्रेष्ठ": 43,
+        "राई": 13
+      }
+    },
+    {
+      "name": "वडा कार्यालय अगाडिको सार्वजनिक स्थान, लाखापुखु, हरिसिद्धि",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "29",
+      "total": 2018,
+      "male": 987,
+      "female": 1031,
+      "swing_voters": 224,
+      "first_time": 60,
+      "top_community": {
+        "महर्जन": 1366,
+        "राई": 55,
+        "घिमिरे": 47
+      }
+    },
+    {
+      "name": "आईडेल मोडेल बोडिङ्ग स्‍कुल, ठाडोढुङ्गा",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "3",
+      "total": 5898,
+      "male": 2811,
+      "female": 3087,
+      "swing_voters": 664,
+      "first_time": 157,
+      "top_community": {
+        "महर्जन": 1018,
+        "श्रेष्ठ": 642,
+        "शाक्य": 304
+      }
+    },
+    {
+      "name": "वडा समितिको भवन चार वडा, जावलाखेल",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "4",
+      "total": 6371,
+      "male": 3031,
+      "female": 3340,
+      "swing_voters": 746,
+      "first_time": 185,
+      "top_community": {
+        "थापा": 426,
+        "महर्जन": 391,
+        "श्रेष्ठ": 373
+      }
+    },
+    {
+      "name": "महालक्ष्मी स्थान",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "5",
+      "total": 3248,
+      "male": 1515,
+      "female": 1733,
+      "swing_voters": 414,
+      "first_time": 111,
+      "top_community": {
+        "श्रेष्ठ": 279,
+        "महर्जन": 204,
+        "शाक्य": 200
+      }
+    }
+  ],
+  "swing_voters": 13197,
+  "female_ratio": 51.8,
+  "first_time_voters": 3234,
+  "top_communities": {
+    "महर्जन": 22302,
+    "श्रेष्ठ": 5907,
+    "थापा": 2971,
+    "शाक्य": 2366,
+    "डंगोल": 1477,
+    "राई": 1309,
+    "माली": 1024,
+    "मगर": 790,
+    "कामी": 713,
+    "श्रेष्‍ठ": 656,
+    "तण्डुकार": 564,
+    "तुलाधर": 548,
+    "दमाई": 301,
+    "खड्का": 297,
+    "खत्री": 252,
+    "कार्की": 172,
+    "गिरी": 169,
+    "बस्नेत": 153,
+    "तामाङ्ग": 129,
+    "लामा": 124
+  },
+  "age_distribution": {
+    "36-50": 33845,
+    "51-65": 27140,
+    "26-35": 20097,
+    "65+": 18244,
+    "18-25": 7215
+  },
+  "average_age": 48.0,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Newa: (Newar)": 162573,
+      "Kshetri": 100322,
+      "Brahman - Hill": 71180,
+      "Tamang": 70984,
+      "Magar": 27555,
+      "Rai": 18298,
+      "Tharu": 7574,
+      "Yakthung/Limbu": 5966,
+      "Bishwokarma": 5058,
+      "Foreigner": 4825,
+      "Gurung": 4613,
+      "Pahari": 4106,
+      "Pariyar": 1617,
+      "Mijar": 1555,
+      "Yadav": 1474,
+      "Ghale": 221,
+      "Baram / Baramu": 130,
+      "Others": 100,
+      "Sunuwar": 70
+    },
+    "religion": {
+      "hindu": 405652,
+      "bouddha": 93966,
+      "christian": 25643,
+      "kirat": 13459,
+      "islam": 3861,
+      "prakriti": 320,
+      "bon": 244,
+      "sikha": 91,
+      "jain": 64,
+      "bahai": 11
+    },
+    "mother_tongue": {
+      "Nepali": 246197,
+      "Nepalbhasha (Newari)": 148287,
+      "Tamang": 66319,
+      "Maithili": 15598,
+      "Magar Dhut": 14510,
+      "Rai": 8960,
+      "Tharu": 5865,
+      "Bhojpuri": 5613,
+      "Yakthung/Limbu": 5242,
+      "Pahari": 3373,
+      "Danuwar": 914,
+      "Others": 75,
+      "Ghale": 44,
+      "Sunuwar": 36
+    },
+    "literacy": {
+      "read_write": 451157,
+      "read_only": 935,
+      "cannot_read_write": 60862,
+      "total": 512967
+    },
+    "marital_status": {
+      "never_married": 162900,
+      "married": 291812,
+      "widow": 19493,
+      "divorced": 968,
+      "separated": 2016
+    },
+    "total_ethnic_groups": 19,
+    "census_population": 551667,
+    "census_pop_male": 277131,
+    "census_pop_female": 274536
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 60148,
+    "total_parties": 47,
+    "winner_party": "RSP",
+    "winner_party_np": "राष्ट्रिय स्वतन्त्र पार्टी",
+    "winner_votes": 16650,
+    "rsp_votes": 16650,
+    "rsp_vote_share": 27.68,
+    "rsp_rank": 1,
+    "rsp_gap_to_winner": 0,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 16650,
+        "vote_share": 27.68
+      },
+      {
+        "rank": 2,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 12297,
+        "vote_share": 20.44
+      },
+      {
+        "rank": 3,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 8789,
+        "vote_share": 14.61
+      },
+      {
+        "rank": 4,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 8247,
+        "vote_share": 13.71
+      },
+      {
+        "rank": 5,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 6531,
+        "vote_share": 10.86
+      },
+      {
+        "rank": 6,
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "NMKP",
+        "votes": 1658,
+        "vote_share": 2.76
+      },
+      {
+        "rank": 7,
+        "party": "हाम्रो नेपाली पार्टी",
+        "party_abbrev": "HNP",
+        "votes": 1575,
+        "vote_share": 2.62
+      },
+      {
+        "rank": 8,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 1229,
+        "vote_share": 2.04
+      },
+      {
+        "rank": 9,
+        "party": "राष्ट्रिय जनमोर्चा",
+        "party_abbrev": "RJM",
+        "votes": 371,
+        "vote_share": 0.62
+      },
+      {
+        "rank": 10,
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 362,
+        "vote_share": 0.6
+      }
+    ]
+  }
+}

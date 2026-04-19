@@ -1,0 +1,1325 @@
+{
+  "province": "Karnali Province",
+  "district": "Surkhet",
+  "constituency": 2,
+  "local_levels": [
+    "चौकुने गाउँपालिका",
+    "पञ्चपुरी नगरपालिका",
+    "बराहताल गाउँपालिका",
+    "बीरेन्द्रनगर नगरपालिका"
+  ],
+  "rsp_members": {
+    "total": 2280,
+    "members": []
+  },
+  "election_2079": {
+    "margin_absolute": 5067,
+    "margin_pct": 7.0,
+    "winner_party": "NC",
+    "runner_up_party": "UML",
+    "winner_party_np": "नेपाली काँग्रेस",
+    "runner_up_party_np": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+    "rsp_candidate": "टेक बहादुर चुनारा",
+    "rsp_votes": 4601,
+    "rsp_vote_share": 6.35,
+    "rsp_rank": 3,
+    "gap_to_winner_abs": 30024,
+    "gap_to_winner_pct": 41.45,
+    "winner_votes": 34625,
+    "winner_name": "हृदयराम थानी",
+    "total_valid_votes": 72426,
+    "total_candidates": 9,
+    "runner_up_name": "अमृत बहादुर बुढा क्षेत्री",
+    "runner_up_votes": 29558,
+    "candidates": [
+      {
+        "name": "हृदयराम थानी",
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 34625,
+        "rank": 1
+      },
+      {
+        "name": "अमृत बहादुर बुढा क्षेत्री",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "party_abbrev": "UML",
+        "votes": 29558,
+        "rank": 2
+      },
+      {
+        "name": "टेक बहादुर चुनारा",
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 4601,
+        "rank": 3
+      },
+      {
+        "name": "भिम बहादुर शाही",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 2632,
+        "rank": 4
+      },
+      {
+        "name": "दिप बहादुर नेपाली",
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 313,
+        "rank": 5
+      },
+      {
+        "name": "तुल्छी खडका",
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "नेपाल मजदुर किसान पार्टी",
+        "votes": 278,
+        "rank": 6
+      },
+      {
+        "name": "वीरेन्द्रा कुमारी चन्द",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी नेपाल",
+        "party_abbrev": "RPP-N",
+        "votes": 264,
+        "rank": 7
+      },
+      {
+        "name": "टेक्मल दमाई",
+        "party": "नेपाल कम्युनिष्ट पार्टी माओवादी समाजवादी",
+        "party_abbrev": "Maoist",
+        "votes": 105,
+        "rank": 8
+      },
+      {
+        "name": "कुमारी राई",
+        "party": "नेश्नलिष्ट पिपल्स पार्टी",
+        "party_abbrev": "नेश्नलिष्ट पिपल्स पार्टी",
+        "votes": 50,
+        "rank": 9
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 126041,
+    "estimated_turnout": 83187,
+    "turnout_rate": 0.66,
+    "win_target": 29431,
+    "rsp_base_votes": 4601,
+    "swing_pool": 26412,
+    "votes_needed": 24830,
+    "required_capture_rate": 94.0,
+    "difficulty": "uphill",
+    "enp": 2.5,
+    "rsp_2079_votes": 4601,
+    "rsp_2079_share": 6.35
+  },
+  "total_voters": 126041,
+  "total_male": 61493,
+  "total_female": 64548,
+  "polling_stations": [
+    {
+      "name": "नेपाल राष्ट्रिय आ.वि., छिनिगैरा",
+      "municipality": "चौकुने गाउँपालिका",
+      "ward": "1",
+      "total": 431,
+      "male": 223,
+      "female": 208,
+      "swing_voters": 53,
+      "first_time": 10,
+      "top_community": {
+        "मगर": 147,
+        "सावद": 60,
+        "बुढा": 43
+      }
+    },
+    {
+      "name": "नेपाल राष्ट्रिय मा.वि., धनराश",
+      "municipality": "चौकुने गाउँपालिका",
+      "ward": "1",
+      "total": 755,
+      "male": 428,
+      "female": 327,
+      "swing_voters": 125,
+      "first_time": 41,
+      "top_community": {
+        "कठायत": 76,
+        "कामी": 62,
+        "सावद": 43
+      }
+    },
+    {
+      "name": "देवस्थान मा.बि. कुमाला",
+      "municipality": "चौकुने गाउँपालिका",
+      "ward": "10",
+      "total": 635,
+      "male": 326,
+      "female": 309,
+      "swing_voters": 65,
+      "first_time": 17,
+      "top_community": {
+        "कामी": 195,
+        "शाही": 77,
+        "वि.क.": 60
+      }
+    },
+    {
+      "name": "सरस्वति मा.वि. घाटगाउ",
+      "municipality": "चौकुने गाउँपालिका",
+      "ward": "10",
+      "total": 1256,
+      "male": 644,
+      "female": 612,
+      "swing_voters": 251,
+      "first_time": 50,
+      "top_community": {
+        "कामी": 201,
+        "शाही": 131,
+        "खनाल": 129
+      }
+    },
+    {
+      "name": "ने.रा.मा.वि. लगाम",
+      "municipality": "चौकुने गाउँपालिका",
+      "ward": "2",
+      "total": 354,
+      "male": 181,
+      "female": 173,
+      "swing_voters": 69,
+      "first_time": 15,
+      "top_community": {
+        "बान्तोला": 47,
+        "कामी": 31,
+        "जैसी": 29
+      }
+    },
+    {
+      "name": "महाकाली आ.वि. बोला",
+      "municipality": "चौकुने गाउँपालिका",
+      "ward": "2",
+      "total": 471,
+      "male": 256,
+      "female": 215,
+      "swing_voters": 56,
+      "first_time": 8,
+      "top_community": {
+        "शाही": 78,
+        "कामी": 41,
+        "धामी": 29
+      }
+    },
+    {
+      "name": "ने.रा. मा.वि. शोभानचौर",
+      "municipality": "चौकुने गाउँपालिका",
+      "ward": "3",
+      "total": 535,
+      "male": 286,
+      "female": 249,
+      "swing_voters": 77,
+      "first_time": 11,
+      "top_community": {
+        "मगर": 210,
+        "सलामी": 41,
+        "बुढा": 29
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.वि, भैरवस्थान",
+      "municipality": "चौकुने गाउँपालिका",
+      "ward": "3",
+      "total": 389,
+      "male": 223,
+      "female": 166,
+      "swing_voters": 45,
+      "first_time": 10,
+      "top_community": {
+        "मगर": 188,
+        "थापा": 43,
+        "राना": 23
+      }
+    },
+    {
+      "name": "ने.रा.मा.वि. बेतान",
+      "municipality": "चौकुने गाउँपालिका",
+      "ward": "3",
+      "total": 925,
+      "male": 468,
+      "female": 457,
+      "swing_voters": 152,
+      "first_time": 42,
+      "top_community": {
+        "मगर": 235,
+        "बुढा": 82,
+        "क्षेत्री": 67
+      }
+    },
+    {
+      "name": "जगन्नाथ मा.वि. बिजौरा",
+      "municipality": "चौकुने गाउँपालिका",
+      "ward": "4",
+      "total": 1288,
+      "male": 656,
+      "female": 632,
+      "swing_voters": 212,
+      "first_time": 37,
+      "top_community": {
+        "कामी": 156,
+        "वि.सी.": 132,
+        "वि.क.": 75
+      }
+    },
+    {
+      "name": "नेपाल राष्ट्रिय आ.वि., भेडीचौर",
+      "municipality": "चौकुने गाउँपालिका",
+      "ward": "4",
+      "total": 498,
+      "male": 278,
+      "female": 220,
+      "swing_voters": 73,
+      "first_time": 7,
+      "top_community": {
+        "मगर": 169,
+        "बुढा": 56,
+        "सारुमगर": 16
+      }
+    },
+    {
+      "name": "जनकल्याण आ.वि., रेक्चा",
+      "municipality": "चौकुने गाउँपालिका",
+      "ward": "5",
+      "total": 250,
+      "male": 138,
+      "female": 112,
+      "swing_voters": 39,
+      "first_time": 4,
+      "top_community": {
+        "क्षेत्री": 36,
+        "बुढा": 36,
+        "जैसी": 30
+      }
+    },
+    {
+      "name": "सरस्वती प्रा.वि. मायाताल",
+      "municipality": "चौकुने गाउँपालिका",
+      "ward": "5",
+      "total": 1343,
+      "male": 677,
+      "female": 666,
+      "swing_voters": 224,
+      "first_time": 36,
+      "top_community": {
+        "मगर": 276,
+        "वि.क.": 123,
+        "थापा": 120
+      }
+    },
+    {
+      "name": "जीवनज्योति मा.वि. गुटु",
+      "municipality": "चौकुने गाउँपालिका",
+      "ward": "6",
+      "total": 1311,
+      "male": 651,
+      "female": 660,
+      "swing_voters": 220,
+      "first_time": 47,
+      "top_community": {
+        "मगर": 180,
+        "थापा": 130,
+        "बयक": 86
+      }
+    },
+    {
+      "name": "पिपल चौतारा प्रा.वि. खोप्री",
+      "municipality": "चौकुने गाउँपालिका",
+      "ward": "6",
+      "total": 241,
+      "male": 136,
+      "female": 105,
+      "swing_voters": 30,
+      "first_time": 0,
+      "top_community": {
+        "मगर": 62,
+        "थापा": 24,
+        "दानी": 18
+      }
+    },
+    {
+      "name": "मालिका आ.वि., ज्यूनारीताल",
+      "municipality": "चौकुने गाउँपालिका",
+      "ward": "7",
+      "total": 2164,
+      "male": 1088,
+      "female": 1076,
+      "swing_voters": 356,
+      "first_time": 75,
+      "top_community": {
+        "कामी": 262,
+        "जैसी": 227,
+        "धमाला": 162
+      }
+    },
+    {
+      "name": "नेपाल राष्ट्रिय आ.वि., मोतीसेरा",
+      "municipality": "चौकुने गाउँपालिका",
+      "ward": "8",
+      "total": 1649,
+      "male": 810,
+      "female": 839,
+      "swing_voters": 305,
+      "first_time": 73,
+      "top_community": {
+        "कामी": 189,
+        "मगर": 119,
+        "वि.क.": 117
+      }
+    },
+    {
+      "name": "नेपाल राष्ट्रिय प्रा.वि. बसन्ती",
+      "municipality": "चौकुने गाउँपालिका",
+      "ward": "9",
+      "total": 474,
+      "male": 248,
+      "female": 226,
+      "swing_voters": 73,
+      "first_time": 10,
+      "top_community": {
+        "मगर": 109,
+        "शाही": 64,
+        "कामी": 35
+      }
+    },
+    {
+      "name": "विरगौंडा मा.वि. विरगौंडा",
+      "municipality": "चौकुने गाउँपालिका",
+      "ward": "9",
+      "total": 989,
+      "male": 498,
+      "female": 491,
+      "swing_voters": 165,
+      "first_time": 34,
+      "top_community": {
+        "कामी": 209,
+        "राजी": 136,
+        "वि.क.": 98
+      }
+    },
+    {
+      "name": "ने.रा.आ.वि. हाँसेगाउ",
+      "municipality": "पञ्चपुरी नगरपालिका",
+      "ward": "1",
+      "total": 1312,
+      "male": 676,
+      "female": 636,
+      "swing_voters": 188,
+      "first_time": 44,
+      "top_community": {
+        "मगर": 140,
+        "बुढा": 123,
+        "सिजापती": 60
+      }
+    },
+    {
+      "name": "जनज्योती मा.वि., जामु",
+      "municipality": "पञ्चपुरी नगरपालिका",
+      "ward": "10",
+      "total": 2020,
+      "male": 1034,
+      "female": 986,
+      "swing_voters": 328,
+      "first_time": 69,
+      "top_community": {
+        "वि.क.": 261,
+        "ढकाल": 193,
+        "कामी": 188
+      }
+    },
+    {
+      "name": "विद्याज्योति आ.वि., राजिदरा",
+      "municipality": "पञ्चपुरी नगरपालिका",
+      "ward": "11",
+      "total": 1789,
+      "male": 886,
+      "female": 903,
+      "swing_voters": 272,
+      "first_time": 61,
+      "top_community": {
+        "जैसी": 246,
+        "वि.क.": 179,
+        "कामी": 165
+      }
+    },
+    {
+      "name": "सूर्य प्रकाश मा.वि. पलैंटे",
+      "municipality": "पञ्चपुरी नगरपालिका",
+      "ward": "2",
+      "total": 2090,
+      "male": 991,
+      "female": 1099,
+      "swing_voters": 383,
+      "first_time": 84,
+      "top_community": {
+        "मगर": 149,
+        "नेपाली": 125,
+        "कामी": 113
+      }
+    },
+    {
+      "name": "पौरखी प्रा.वि. लगम",
+      "municipality": "पञ्चपुरी नगरपालिका",
+      "ward": "3",
+      "total": 2528,
+      "male": 1223,
+      "female": 1305,
+      "swing_voters": 456,
+      "first_time": 102,
+      "top_community": {
+        "बुढा": 196,
+        "मगर": 175,
+        "कामी": 146
+      }
+    },
+    {
+      "name": "युवाज्योति आ.वि., बरैंचे",
+      "municipality": "पञ्चपुरी नगरपालिका",
+      "ward": "4",
+      "total": 1992,
+      "male": 992,
+      "female": 1000,
+      "swing_voters": 416,
+      "first_time": 100,
+      "top_community": {
+        "शाही": 180,
+        "कामी": 146,
+        "भण्डारी": 81
+      }
+    },
+    {
+      "name": "शान्ति प्रा.वि. वावियाचौर",
+      "municipality": "पञ्चपुरी नगरपालिका",
+      "ward": "5",
+      "total": 2285,
+      "male": 1118,
+      "female": 1167,
+      "swing_voters": 446,
+      "first_time": 134,
+      "top_community": {
+        "शाही": 321,
+        "थापा": 146,
+        "मगर": 123
+      }
+    },
+    {
+      "name": "गौरीश‌कर आ.वि., चतुरे",
+      "municipality": "पञ्चपुरी नगरपालिका",
+      "ward": "6",
+      "total": 2342,
+      "male": 1158,
+      "female": 1184,
+      "swing_voters": 380,
+      "first_time": 82,
+      "top_community": {
+        "सार्की": 293,
+        "कामी": 181,
+        "मगर": 142
+      }
+    },
+    {
+      "name": "ने.रा.आ.वि. धनवोट",
+      "municipality": "पञ्चपुरी नगरपालिका",
+      "ward": "7",
+      "total": 805,
+      "male": 419,
+      "female": 386,
+      "swing_voters": 173,
+      "first_time": 39,
+      "top_community": {
+        "बयक": 150,
+        "बुढा": 143,
+        "वयक": 64
+      }
+    },
+    {
+      "name": "ने.रा.आ.वि., लेखकोट च्युरी",
+      "municipality": "पञ्चपुरी नगरपालिका",
+      "ward": "7",
+      "total": 1133,
+      "male": 599,
+      "female": 534,
+      "swing_voters": 222,
+      "first_time": 52,
+      "top_community": {
+        "बुढा": 181,
+        "मगर": 120,
+        "क्षेत्री": 81
+      }
+    },
+    {
+      "name": "जनजागृत आ.वि., दुलालथाइ",
+      "municipality": "पञ्चपुरी नगरपालिका",
+      "ward": "8",
+      "total": 2398,
+      "male": 1197,
+      "female": 1201,
+      "swing_voters": 420,
+      "first_time": 97,
+      "top_community": {
+        "मगर": 349,
+        "गिरी": 185,
+        "कामी": 115
+      }
+    },
+    {
+      "name": "जनता मा.बि. बिद्यापुर",
+      "municipality": "पञ्चपुरी नगरपालिका",
+      "ward": "9",
+      "total": 2511,
+      "male": 1259,
+      "female": 1252,
+      "swing_voters": 489,
+      "first_time": 123,
+      "top_community": {
+        "सापकोटा": 291,
+        "मगर": 203,
+        "थापा": 177
+      }
+    },
+    {
+      "name": "भैरव आ.वि., गाँडापानी",
+      "municipality": "बराहताल गाउँपालिका",
+      "ward": "1",
+      "total": 1249,
+      "male": 684,
+      "female": 565,
+      "swing_voters": 184,
+      "first_time": 37,
+      "top_community": {
+        "मगर": 179,
+        "सुनार": 89,
+        "कामी": 83
+      }
+    },
+    {
+      "name": "नेपाल राष्ट्रिय आ.बि., सलैना",
+      "municipality": "बराहताल गाउँपालिका",
+      "ward": "10",
+      "total": 1805,
+      "male": 924,
+      "female": 881,
+      "swing_voters": 257,
+      "first_time": 43,
+      "top_community": {
+        "मगर": 487,
+        "सुनार": 238,
+        "सलामी": 84
+      }
+    },
+    {
+      "name": "भेरी मा.वि., रानीघाट",
+      "municipality": "बराहताल गाउँपालिका",
+      "ward": "2",
+      "total": 2054,
+      "male": 1009,
+      "female": 1045,
+      "swing_voters": 314,
+      "first_time": 55,
+      "top_community": {
+        "मगर": 193,
+        "थापा": 130,
+        "खत्री": 129
+      }
+    },
+    {
+      "name": "बराह आ.वि.नरसिंकाँडा",
+      "municipality": "बराहताल गाउँपालिका",
+      "ward": "3",
+      "total": 913,
+      "male": 538,
+      "female": 375,
+      "swing_voters": 168,
+      "first_time": 37,
+      "top_community": {
+        "मगर": 85,
+        "कामी": 78,
+        "विष्ट": 72
+      }
+    },
+    {
+      "name": "वडा कार्यालय भवन, तरङ्गा",
+      "municipality": "बराहताल गाउँपालिका",
+      "ward": "4",
+      "total": 1919,
+      "male": 1008,
+      "female": 911,
+      "swing_voters": 336,
+      "first_time": 75,
+      "top_community": {
+        "शाही": 163,
+        "राजी": 145,
+        "गुरुङ्ग": 133
+      }
+    },
+    {
+      "name": "जनज्योति मा.वि. , बड्डीचौर",
+      "municipality": "बराहताल गाउँपालिका",
+      "ward": "5",
+      "total": 1921,
+      "male": 923,
+      "female": 998,
+      "swing_voters": 324,
+      "first_time": 59,
+      "top_community": {
+        "मगर": 343,
+        "थापा": 83,
+        "वि.क.": 61
+      }
+    },
+    {
+      "name": "सरस्वती मा.बि. , चेपाङ्ग",
+      "municipality": "बराहताल गाउँपालिका",
+      "ward": "5",
+      "total": 1255,
+      "male": 641,
+      "female": 614,
+      "swing_voters": 165,
+      "first_time": 26,
+      "top_community": {
+        "सुनार": 179,
+        "मगर": 157,
+        "थापा": 81
+      }
+    },
+    {
+      "name": "बिष्णु आ.वि., बिउरेनी",
+      "municipality": "बराहताल गाउँपालिका",
+      "ward": "6",
+      "total": 1358,
+      "male": 710,
+      "female": 648,
+      "swing_voters": 211,
+      "first_time": 38,
+      "top_community": {
+        "बुढा": 150,
+        "गिरी": 129,
+        "कामी": 126
+      }
+    },
+    {
+      "name": "ने.रा.मा.बि. नयाँवन",
+      "municipality": "बराहताल गाउँपालिका",
+      "ward": "7",
+      "total": 475,
+      "male": 249,
+      "female": 226,
+      "swing_voters": 67,
+      "first_time": 15,
+      "top_community": {
+        "बुढा": 57,
+        "मगर": 47,
+        "सिजापती": 35
+      }
+    },
+    {
+      "name": "सूर्यज्योती मा.बि. लामाखाली",
+      "municipality": "बराहताल गाउँपालिका",
+      "ward": "7",
+      "total": 1120,
+      "male": 590,
+      "female": 530,
+      "swing_voters": 178,
+      "first_time": 25,
+      "top_community": {
+        "मगर": 214,
+        "कामी": 143,
+        "वि.क.": 121
+      }
+    },
+    {
+      "name": "सरस्वती आ.वि. कुनाथरी",
+      "municipality": "बराहताल गाउँपालिका",
+      "ward": "8",
+      "total": 2423,
+      "male": 1201,
+      "female": 1222,
+      "swing_voters": 413,
+      "first_time": 70,
+      "top_community": {
+        "गौतम": 242,
+        "मगर": 225,
+        "शाही": 222
+      }
+    },
+    {
+      "name": "बालभैरव आ.वि. थारी",
+      "municipality": "बराहताल गाउँपालिका",
+      "ward": "9",
+      "total": 503,
+      "male": 259,
+      "female": 244,
+      "swing_voters": 85,
+      "first_time": 13,
+      "top_community": {
+        "मगर": 112,
+        "गुरुङ्ग": 69,
+        "कामी": 68
+      }
+    },
+    {
+      "name": "सरस्वती मा.वि. सिरुपाटा",
+      "municipality": "बराहताल गाउँपालिका",
+      "ward": "9",
+      "total": 821,
+      "male": 425,
+      "female": 396,
+      "swing_voters": 121,
+      "first_time": 24,
+      "top_community": {
+        "मगर": 218,
+        "सुनार": 109,
+        "पुलामी": 106
+      }
+    },
+    {
+      "name": "दीपमाला प्रा.वि. आँपडाली",
+      "municipality": "बीरेन्द्रनगर नगरपालिका",
+      "ward": "1",
+      "total": 2580,
+      "male": 1211,
+      "female": 1369,
+      "swing_voters": 406,
+      "first_time": 89,
+      "top_community": {
+        "मगर": 203,
+        "गिरी": 167,
+        "गुरुङ्ग": 141
+      }
+    },
+    {
+      "name": "सरस्वती प्रा.वि. बाङ्गेसिमल",
+      "municipality": "बीरेन्द्रनगर नगरपालिका",
+      "ward": "1",
+      "total": 3039,
+      "male": 1457,
+      "female": 1582,
+      "swing_voters": 554,
+      "first_time": 140,
+      "top_community": {
+        "नेपाली": 242,
+        "सुनार": 234,
+        "वि.क.": 168
+      }
+    },
+    {
+      "name": "जनसेवा मा.वि. घुस्रा",
+      "municipality": "बीरेन्द्रनगर नगरपालिका",
+      "ward": "10",
+      "total": 3366,
+      "male": 1626,
+      "female": 1740,
+      "swing_voters": 570,
+      "first_time": 122,
+      "top_community": {
+        "चौधरी": 564,
+        "थारु": 147,
+        "मगर": 145
+      }
+    },
+    {
+      "name": "मंगलगढी प्रा.वि. दीपनगर",
+      "municipality": "बीरेन्द्रनगर नगरपालिका",
+      "ward": "10",
+      "total": 3111,
+      "male": 1425,
+      "female": 1686,
+      "swing_voters": 506,
+      "first_time": 106,
+      "top_community": {
+        "चौधरी": 353,
+        "मगर": 126,
+        "थापा": 125
+      }
+    },
+    {
+      "name": "काँक्रेविहार प्रा.वि. चारकुने",
+      "municipality": "बीरेन्द्रनगर नगरपालिका",
+      "ward": "11",
+      "total": 2946,
+      "male": 1384,
+      "female": 1562,
+      "swing_voters": 509,
+      "first_time": 118,
+      "top_community": {
+        "सुनार": 230,
+        "खत्री": 148,
+        "खड्का": 139
+      }
+    },
+    {
+      "name": "नेपाल राष्ट्रिय चन्द्रगंगा मा.वि.गाग्रेताल",
+      "municipality": "बीरेन्द्रनगर नगरपालिका",
+      "ward": "11",
+      "total": 3221,
+      "male": 1560,
+      "female": 1661,
+      "swing_voters": 642,
+      "first_time": 196,
+      "top_community": {
+        "ढकाल": 240,
+        "आचार्य": 177,
+        "लामिछाने": 125
+      }
+    },
+    {
+      "name": "अमरज्योति मा.वि. नेवारे",
+      "municipality": "बीरेन्द्रनगर नगरपालिका",
+      "ward": "12",
+      "total": 2048,
+      "male": 967,
+      "female": 1081,
+      "swing_voters": 446,
+      "first_time": 116,
+      "top_community": {
+        "आचार्य": 136,
+        "सुवेदी": 97,
+        "मगर": 89
+      }
+    },
+    {
+      "name": "हस्तबीर आ.वि. चनौटे",
+      "municipality": "बीरेन्द्रनगर नगरपालिका",
+      "ward": "12",
+      "total": 4555,
+      "male": 2035,
+      "female": 2520,
+      "swing_voters": 785,
+      "first_time": 175,
+      "top_community": {
+        "मगर": 460,
+        "नेपाली": 197,
+        "शाही": 183
+      }
+    },
+    {
+      "name": "ने.रा. मा.वि. करेखोला",
+      "municipality": "बीरेन्द्रनगर नगरपालिका",
+      "ward": "13",
+      "total": 3243,
+      "male": 1604,
+      "female": 1639,
+      "swing_voters": 531,
+      "first_time": 90,
+      "top_community": {
+        "मगर": 366,
+        "कामी": 147,
+        "सार्की": 141
+      }
+    },
+    {
+      "name": "ने.रा. मा.वि. नलखोला",
+      "municipality": "बीरेन्द्रनगर नगरपालिका",
+      "ward": "13",
+      "total": 729,
+      "male": 382,
+      "female": 347,
+      "swing_voters": 121,
+      "first_time": 21,
+      "top_community": {
+        "मगर": 51,
+        "रावत": 46,
+        "कामी": 33
+      }
+    },
+    {
+      "name": "सिद्ध मा.वि. गोठीकाँडा",
+      "municipality": "बीरेन्द्रनगर नगरपालिका",
+      "ward": "14",
+      "total": 2254,
+      "male": 1157,
+      "female": 1097,
+      "swing_voters": 404,
+      "first_time": 81,
+      "top_community": {
+        "मगर": 364,
+        "सुनार": 94,
+        "भण्डारी": 90
+      }
+    },
+    {
+      "name": "आनन्द मा.बि., कृष्णगन्ज",
+      "municipality": "बीरेन्द्रनगर नगरपालिका",
+      "ward": "2",
+      "total": 2566,
+      "male": 1226,
+      "female": 1340,
+      "swing_voters": 403,
+      "first_time": 75,
+      "top_community": {
+        "चौधरी": 455,
+        "सार्की": 172,
+        "थारु": 156
+      }
+    },
+    {
+      "name": "श्री प्रभात मा.वि. कोलडाँडा",
+      "municipality": "बीरेन्द्रनगर नगरपालिका",
+      "ward": "2",
+      "total": 4213,
+      "male": 1971,
+      "female": 2242,
+      "swing_voters": 688,
+      "first_time": 150,
+      "top_community": {
+        "चौधरी": 359,
+        "सुनार": 280,
+        "बुढा": 246
+      }
+    },
+    {
+      "name": "हरिडिलभूभी मा.वि., तातापानी",
+      "municipality": "बीरेन्द्रनगर नगरपालिका",
+      "ward": "3",
+      "total": 5584,
+      "male": 2591,
+      "female": 2993,
+      "swing_voters": 1089,
+      "first_time": 255,
+      "top_community": {
+        "थापा": 488,
+        "चौधरी": 298,
+        "शाही": 293
+      }
+    },
+    {
+      "name": "भैरव मा.वि. भैरवस्थान",
+      "municipality": "बीरेन्द्रनगर नगरपालिका",
+      "ward": "4",
+      "total": 3426,
+      "male": 1581,
+      "female": 1845,
+      "swing_voters": 709,
+      "first_time": 140,
+      "top_community": {
+        "सार्की": 195,
+        "मगर": 172,
+        "नेपाली": 167
+      }
+    },
+    {
+      "name": "हेल्थपोष्ट भवन कालागाउ",
+      "municipality": "बीरेन्द्रनगर नगरपालिका",
+      "ward": "4",
+      "total": 1682,
+      "male": 778,
+      "female": 904,
+      "swing_voters": 258,
+      "first_time": 43,
+      "top_community": {
+        "गिरी": 138,
+        "गौतम": 130,
+        "सुनार": 107
+      }
+    },
+    {
+      "name": "ने.रा.मा.वि., चिसापानी",
+      "municipality": "बीरेन्द्रनगर नगरपालिका",
+      "ward": "5",
+      "total": 3899,
+      "male": 1812,
+      "female": 2087,
+      "swing_voters": 633,
+      "first_time": 123,
+      "top_community": {
+        "मगर": 363,
+        "शाही": 232,
+        "सुनार": 206
+      }
+    },
+    {
+      "name": "जन मावि, वीरेन्द्रनगर",
+      "municipality": "बीरेन्द्रनगर नगरपालिका",
+      "ward": "6",
+      "total": 3662,
+      "male": 1777,
+      "female": 1885,
+      "swing_voters": 651,
+      "first_time": 113,
+      "top_community": {
+        "सुनार": 225,
+        "नेपाली": 181,
+        "श्रेष्ठ": 171
+      }
+    },
+    {
+      "name": "कृष्ण संस्कृत तथा साधारण मा.वि. ईत्राम",
+      "municipality": "बीरेन्द्रनगर नगरपालिका",
+      "ward": "7",
+      "total": 2892,
+      "male": 1369,
+      "female": 1523,
+      "swing_voters": 461,
+      "first_time": 121,
+      "top_community": {
+        "मगर": 163,
+        "शाही": 130,
+        "थापा": 116
+      }
+    },
+    {
+      "name": "नेपाल पुलिस स्कूल ईत्राम",
+      "municipality": "बीरेन्द्रनगर नगरपालिका",
+      "ward": "7",
+      "total": 1132,
+      "male": 521,
+      "female": 611,
+      "swing_voters": 213,
+      "first_time": 58,
+      "top_community": {
+        "थापा": 71,
+        "शाही": 51,
+        "मगर": 50
+      }
+    },
+    {
+      "name": "बालमन्दिर प्रा.बि. आवास क्षेत्र",
+      "municipality": "बीरेन्द्रनगर नगरपालिका",
+      "ward": "8",
+      "total": 1047,
+      "male": 479,
+      "female": 568,
+      "swing_voters": 197,
+      "first_time": 43,
+      "top_community": {
+        "थापा": 60,
+        "सुनार": 49,
+        "शाही": 48
+      }
+    },
+    {
+      "name": "सिद्ध बहिरा बालकको स्कुल खजुरा",
+      "municipality": "बीरेन्द्रनगर नगरपालिका",
+      "ward": "8",
+      "total": 2329,
+      "male": 1045,
+      "female": 1284,
+      "swing_voters": 384,
+      "first_time": 88,
+      "top_community": {
+        "थापा": 118,
+        "मगर": 92,
+        "गौतम": 90
+      }
+    },
+    {
+      "name": "कोपिला मा.बि. पर्सेनी",
+      "municipality": "बीरेन्द्रनगर नगरपालिका",
+      "ward": "9",
+      "total": 2040,
+      "male": 958,
+      "female": 1082,
+      "swing_voters": 328,
+      "first_time": 62,
+      "top_community": {
+        "चौधरी": 250,
+        "शाही": 119,
+        "वि.सी.": 97
+      }
+    },
+    {
+      "name": "शिव मा.वि. लाटीकोईली",
+      "municipality": "बीरेन्द्रनगर नगरपालिका",
+      "ward": "9",
+      "total": 3498,
+      "male": 1649,
+      "female": 1849,
+      "swing_voters": 649,
+      "first_time": 133,
+      "top_community": {
+        "चौधरी": 424,
+        "थापा": 251,
+        "श्रेष्ठ": 173
+      }
+    }
+  ],
+  "swing_voters": 21723,
+  "female_ratio": 51.2,
+  "first_time_voters": 4689,
+  "top_communities": {
+    "मगर": 8000,
+    "कामी": 3113,
+    "चौधरी": 2703,
+    "शाही": 2292,
+    "थापा": 2163,
+    "सुनार": 2040,
+    "बुढा": 1342,
+    "वि.क.": 1263,
+    "नेपाली": 912,
+    "सार्की": 801,
+    "गिरी": 619,
+    "जैसी": 532,
+    "गौतम": 462,
+    "ढकाल": 433,
+    "श्रेष्ठ": 344,
+    "गुरुङ्ग": 343,
+    "आचार्य": 313,
+    "थारु": 303,
+    "सापकोटा": 291,
+    "राजी": 281
+  },
+  "age_distribution": {
+    "36-50": 41419,
+    "26-35": 32307,
+    "51-65": 24387,
+    "65+": 15929,
+    "18-25": 11999
+  },
+  "average_age": 44.3,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Kshetri": 130147,
+      "Bishwokarma": 74885,
+      "Magar": 71232,
+      "Brahman - Hill": 50247,
+      "Thakuri": 26360,
+      "Pariyar": 17712,
+      "Mijar": 9195,
+      "Tharu": 7051,
+      "Gurung": 5199,
+      "Sanyasi/Dasnami": 4366,
+      "Raji": 1257,
+      "Badi": 1238,
+      "Sunuwar": 331,
+      "Newa: (Newar)": 315,
+      "Sonar": 131,
+      "Gharti/Bhujel": 129
+    },
+    "religion": {
+      "hindu": 375726,
+      "bouddha": 16851,
+      "christian": 14576,
+      "islam": 2468,
+      "prakriti": 703,
+      "bon": 62,
+      "kirat": 13,
+      "bahai": 7,
+      "jain": 1,
+      "sikha": 0
+    },
+    "mother_tongue": {
+      "Nepali": 379007,
+      "Magar Dhut": 16590,
+      "Tharu": 6550,
+      "Achhami": 1172,
+      "Gurung": 944,
+      "Raji": 941,
+      "Hindi": 886,
+      "Khash": 542,
+      "Magar Kham": 541,
+      "Doteli": 397,
+      "Nepalbhasha (Newari)": 332,
+      "Maithili": 295,
+      "Others": 252,
+      "Jumli": 245,
+      "Dailekhi": 232,
+      "Bhojpuri": 79,
+      "Ghale": 40,
+      "Tamang": 19,
+      "Avadhi": 11
+    },
+    "literacy": {
+      "read_write": 308406,
+      "read_only": 2134,
+      "cannot_read_write": 62799,
+      "total": 373642
+    },
+    "marital_status": {
+      "never_married": 108605,
+      "married": 209092,
+      "widow": 12874,
+      "divorced": 648,
+      "separated": 1477
+    },
+    "total_ethnic_groups": 16,
+    "census_population": 415126,
+    "census_pop_male": 199740,
+    "census_pop_female": 215386
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 72878,
+    "total_parties": 47,
+    "winner_party": "CPN-ML",
+    "winner_party_np": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+    "winner_votes": 25086,
+    "rsp_votes": 6146,
+    "rsp_vote_share": 8.43,
+    "rsp_rank": 4,
+    "rsp_gap_to_winner": 18940,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 25086,
+        "vote_share": 34.42
+      },
+      {
+        "rank": 2,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 23010,
+        "vote_share": 31.57
+      },
+      {
+        "rank": 3,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 10059,
+        "vote_share": 13.8
+      },
+      {
+        "rank": 4,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 6146,
+        "vote_share": 8.43
+      },
+      {
+        "rank": 5,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 3975,
+        "vote_share": 5.45
+      },
+      {
+        "rank": 6,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 2507,
+        "vote_share": 3.44
+      },
+      {
+        "rank": 7,
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "NMKP",
+        "votes": 367,
+        "vote_share": 0.5
+      },
+      {
+        "rank": 8,
+        "party": "राष्ट्रिय जनमुक्ति पार्टी",
+        "party_abbrev": "RJP",
+        "votes": 252,
+        "vote_share": 0.35
+      },
+      {
+        "rank": 9,
+        "party": "राष्ट्रिय जनमोर्चा",
+        "party_abbrev": "RJM",
+        "votes": 237,
+        "vote_share": 0.33
+      },
+      {
+        "rank": 10,
+        "party": "नेपाल कम्युनिष्ट पार्टी(मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 173,
+        "vote_share": 0.24
+      }
+    ]
+  }
+}

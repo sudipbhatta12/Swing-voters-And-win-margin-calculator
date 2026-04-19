@@ -1,0 +1,1296 @@
+{
+  "province": "Karnali Province",
+  "district": "Dolpa",
+  "constituency": 1,
+  "local_levels": [
+    "काईके गाउँपालिका",
+    "छार्का ताङसोङ गाउँपालिका",
+    "जगदुल्ला गाउँपालिका",
+    "ठुली भेरी नगरपालिका",
+    "डोल्पो बुद्ध गाउँपालिका",
+    "त्रिपुरासुन्दरी नगरपालिका",
+    "मुड्केचुला गाउँपालिका",
+    "शे फोक्सुन्डो गाउँपालिका"
+  ],
+  "rsp_members": {
+    "total": 107,
+    "members": []
+  },
+  "election_2079": {
+    "margin_absolute": 5787,
+    "margin_pct": 33.03,
+    "winner_party": "CPN-US",
+    "runner_up_party": "UML",
+    "winner_party_np": "नेपाल कम्युनिष्ट पार्टी (एकिकृत समाजबादी)",
+    "runner_up_party_np": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+    "rsp_votes": 0,
+    "rsp_vote_share": 0,
+    "rsp_rank": 0,
+    "rsp_candidate": "",
+    "winner_votes": 11292,
+    "winner_name": "धन बहादुर बुढा",
+    "total_valid_votes": 17521,
+    "total_candidates": 5,
+    "runner_up_name": "गणेश बहादुर शाही",
+    "runner_up_votes": 5505,
+    "gap_to_winner_abs": 0,
+    "gap_to_winner_pct": 0,
+    "candidates": [
+      {
+        "name": "धन बहादुर बुढा",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकिकृत समाजबादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 11292,
+        "rank": 1
+      },
+      {
+        "name": "गणेश बहादुर शाही",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "party_abbrev": "UML",
+        "votes": 5505,
+        "rank": 2
+      },
+      {
+        "name": "अंगद कुमार बुढा",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 661,
+        "rank": 3
+      },
+      {
+        "name": "हर्क बहादुर ठकुल्ला",
+        "party": "नेपाल कम्युनिष्ट पार्टी मार्क्सवादी (पुष्पलाल)",
+        "party_abbrev": "नेपाल कम्युनिष्ट पार्टी मार्क्",
+        "votes": 53,
+        "rank": 4
+      },
+      {
+        "name": "विर बहादुर रोकाया",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 10,
+        "rank": 5
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 24115,
+    "estimated_turnout": 15916,
+    "turnout_rate": 0.66,
+    "win_target": 9598,
+    "rsp_base_votes": 0,
+    "swing_pool": 6527,
+    "votes_needed": 9598,
+    "required_capture_rate": 147.1,
+    "difficulty": "uphill",
+    "enp": 1.9,
+    "rsp_2079_votes": 0,
+    "rsp_2079_share": 0
+  },
+  "total_voters": 24115,
+  "total_male": 11928,
+  "total_female": 12187,
+  "polling_stations": [
+    {
+      "name": "सीता आ.वि. कोला",
+      "municipality": "काईके गाउँपालिका",
+      "ward": "1",
+      "total": 293,
+      "male": 131,
+      "female": 162,
+      "swing_voters": 62,
+      "first_time": 16,
+      "top_community": {
+        "बुढा": 96,
+        "रोकाया": 67,
+        "लामा": 38
+      }
+    },
+    {
+      "name": "अरनिको मा.वि. शहरतारा",
+      "municipality": "काईके गाउँपालिका",
+      "ward": "2",
+      "total": 323,
+      "male": 155,
+      "female": 168,
+      "swing_voters": 44,
+      "first_time": 5,
+      "top_community": {
+        "बुढा": 101,
+        "रोकाया": 60,
+        "लामा": 25
+      }
+    },
+    {
+      "name": "सगरमाथा आ.वि. ताराकोट",
+      "municipality": "काईके गाउँपालिका",
+      "ward": "3",
+      "total": 440,
+      "male": 211,
+      "female": 229,
+      "swing_voters": 57,
+      "first_time": 4,
+      "top_community": {
+        "बुढा": 227,
+        "रोकाया": 40,
+        "वुढा": 38
+      }
+    },
+    {
+      "name": "सुन्दरे शेर्पा आ.वि. टुप्पातारा",
+      "municipality": "काईके गाउँपालिका",
+      "ward": "4",
+      "total": 331,
+      "male": 150,
+      "female": 181,
+      "swing_voters": 41,
+      "first_time": 2,
+      "top_community": {
+        "झाँक्री": 86,
+        "बुढा": 57,
+        "झाक्री": 32
+      }
+    },
+    {
+      "name": "भेरी आ.वि. बैजीवारा",
+      "municipality": "काईके गाउँपालिका",
+      "ward": "5",
+      "total": 505,
+      "male": 239,
+      "female": 266,
+      "swing_voters": 65,
+      "first_time": 5,
+      "top_community": {
+        "रोकाया": 133,
+        "बुढा": 114,
+        "थापा": 63
+      }
+    },
+    {
+      "name": "भक्ति थापा आ.वि. बन्ठाडा",
+      "municipality": "काईके गाउँपालिका",
+      "ward": "6",
+      "total": 257,
+      "male": 113,
+      "female": 144,
+      "swing_voters": 33,
+      "first_time": 10,
+      "top_community": {
+        "रोकाया": 112,
+        "मिजार": 42,
+        "बुढा": 40
+      }
+    },
+    {
+      "name": "बालकल्याण आ.वि. धारापानी",
+      "municipality": "काईके गाउँपालिका",
+      "ward": "7",
+      "total": 251,
+      "male": 118,
+      "female": 133,
+      "swing_voters": 33,
+      "first_time": 1,
+      "top_community": {
+        "बुढा": 79,
+        "रोकाया": 45,
+        "बोहोरा": 28
+      }
+    },
+    {
+      "name": "छार्काभोट आ.वि. छार्का",
+      "municipality": "छार्का ताङसोङ गाउँपालिका",
+      "ward": "1",
+      "total": 269,
+      "male": 124,
+      "female": 145,
+      "swing_voters": 68,
+      "first_time": 11,
+      "top_community": {
+        "गुरुङ": 246,
+        "भोटे": 9,
+        "लामा": 7
+      }
+    },
+    {
+      "name": "आधारभूत स्वास्थ्य केन्द्र पुङगाबगर",
+      "municipality": "छार्का ताङसोङ गाउँपालिका",
+      "ward": "2",
+      "total": 83,
+      "male": 50,
+      "female": 33,
+      "swing_voters": 15,
+      "first_time": 1,
+      "top_community": {
+        "गुरुङ": 53,
+        "घले": 19,
+        "गुरुङ्ग": 6
+      }
+    },
+    {
+      "name": "सप्तकोशी आ.वि. ढाँडगाउँ",
+      "municipality": "छार्का ताङसोङ गाउँपालिका",
+      "ward": "3",
+      "total": 116,
+      "male": 50,
+      "female": 66,
+      "swing_voters": 21,
+      "first_time": 5,
+      "top_community": {
+        "गुरुङ": 79,
+        "गुरुङ्ग": 24,
+        "घले": 9
+      }
+    },
+    {
+      "name": "तेन्जिन नोर्गे आ.वि. कागकोट",
+      "municipality": "छार्का ताङसोङ गाउँपालिका",
+      "ward": "4",
+      "total": 182,
+      "male": 84,
+      "female": 98,
+      "swing_voters": 42,
+      "first_time": 13,
+      "top_community": {
+        "गुरुङ": 46,
+        "रोकाया": 29,
+        "रोकाय": 27
+      }
+    },
+    {
+      "name": "जनजागृती आ.वि. घेराङ",
+      "municipality": "छार्का ताङसोङ गाउँपालिका",
+      "ward": "5",
+      "total": 201,
+      "male": 101,
+      "female": 100,
+      "swing_voters": 28,
+      "first_time": 1,
+      "top_community": {
+        "गुरुङ": 181,
+        "गूरुङ्": 6,
+        "लामा": 4
+      }
+    },
+    {
+      "name": "सयपत्री आ.वि. मुकोट",
+      "municipality": "छार्का ताङसोङ गाउँपालिका",
+      "ward": "6",
+      "total": 132,
+      "male": 56,
+      "female": 76,
+      "swing_voters": 26,
+      "first_time": 6,
+      "top_community": {
+        "गुरुङ": 115,
+        "लामा": 12,
+        "गुरुङ्ग": 2
+      }
+    },
+    {
+      "name": "जगदुल्ला आ.वि. हुरिकोट",
+      "municipality": "जगदुल्ला गाउँपालिका",
+      "ward": "1",
+      "total": 211,
+      "male": 116,
+      "female": 95,
+      "swing_voters": 54,
+      "first_time": 25,
+      "top_community": {
+        "रोकाया": 55,
+        "लामा": 36,
+        "बैजी": 13
+      }
+    },
+    {
+      "name": "त्रिपुरा मा.वि. काईगाउँ",
+      "municipality": "जगदुल्ला गाउँपालिका",
+      "ward": "2",
+      "total": 239,
+      "male": 114,
+      "female": 125,
+      "swing_voters": 65,
+      "first_time": 17,
+      "top_community": {
+        "बुढा": 38,
+        "बुढाथोकी": 35,
+        "घर्ती": 26
+      }
+    },
+    {
+      "name": "महादेव आ.वि. थापागाउँ",
+      "municipality": "जगदुल्ला गाउँपालिका",
+      "ward": "3",
+      "total": 296,
+      "male": 146,
+      "female": 150,
+      "swing_voters": 75,
+      "first_time": 31,
+      "top_community": {
+        "थापा": 70,
+        "बोहोरा": 62,
+        "लामा": 43
+      }
+    },
+    {
+      "name": "मुनामदन आ.वि. छाँचु",
+      "municipality": "जगदुल्ला गाउँपालिका",
+      "ward": "4",
+      "total": 384,
+      "male": 197,
+      "female": 187,
+      "swing_voters": 101,
+      "first_time": 35,
+      "top_community": {
+        "बुढा": 80,
+        "रोकाया": 68,
+        "बस्नेत": 58
+      }
+    },
+    {
+      "name": "ज्ञानोदय आ.वि. लोहारवाडा",
+      "municipality": "जगदुल्ला गाउँपालिका",
+      "ward": "5",
+      "total": 321,
+      "male": 165,
+      "female": 156,
+      "swing_voters": 73,
+      "first_time": 28,
+      "top_community": {
+        "बोहोरा": 132,
+        "शाही": 34,
+        "कामी": 32
+      }
+    },
+    {
+      "name": "भगवती मा.वि. झ्याँकोट",
+      "municipality": "जगदुल्ला गाउँपालिका",
+      "ward": "6",
+      "total": 333,
+      "male": 173,
+      "female": 160,
+      "swing_voters": 65,
+      "first_time": 17,
+      "top_community": {
+        "बुढा": 73,
+        "ऐडी": 50,
+        "रोकाया": 44
+      }
+    },
+    {
+      "name": "भानुभक्त आ.वि. थाला",
+      "municipality": "ठुली भेरी नगरपालिका",
+      "ward": "1",
+      "total": 269,
+      "male": 134,
+      "female": 135,
+      "swing_voters": 58,
+      "first_time": 19,
+      "top_community": {
+        "रोकाया": 154,
+        "महतारा": 20,
+        "बुढा": 13
+      }
+    },
+    {
+      "name": "कर्णाली आ.वि. परिला",
+      "municipality": "ठुली भेरी नगरपालिका",
+      "ward": "10",
+      "total": 200,
+      "male": 105,
+      "female": 95,
+      "swing_voters": 54,
+      "first_time": 34,
+      "top_community": {
+        "कार्की": 70,
+        "महत": 50,
+        "बुढा": 16
+      }
+    },
+    {
+      "name": "शुभकामना आ.वि. रह",
+      "municipality": "ठुली भेरी नगरपालिका",
+      "ward": "11",
+      "total": 416,
+      "male": 215,
+      "female": 201,
+      "swing_voters": 91,
+      "first_time": 38,
+      "top_community": {
+        "कार्की": 316,
+        "बुढा": 31,
+        "बुढाथोकी": 21
+      }
+    },
+    {
+      "name": "मन्मा आ.वि. कुम्ली",
+      "municipality": "ठुली भेरी नगरपालिका",
+      "ward": "2",
+      "total": 257,
+      "male": 131,
+      "female": 126,
+      "swing_voters": 55,
+      "first_time": 17,
+      "top_community": {
+        "रोकाया": 93,
+        "भण्डारी": 26,
+        "कामी": 26
+      }
+    },
+    {
+      "name": "सरस्वती मा.वि. दुनै",
+      "municipality": "ठुली भेरी नगरपालिका",
+      "ward": "3",
+      "total": 696,
+      "male": 326,
+      "female": 370,
+      "swing_voters": 168,
+      "first_time": 65,
+      "top_community": {
+        "शाही": 207,
+        "हमाल": 29,
+        "थापा": 26
+      }
+    },
+    {
+      "name": "लालीगुराँस आ.वि. तिप्ला",
+      "municipality": "ठुली भेरी नगरपालिका",
+      "ward": "4",
+      "total": 389,
+      "male": 189,
+      "female": 200,
+      "swing_voters": 86,
+      "first_time": 30,
+      "top_community": {
+        "बुढा": 186,
+        "रोकाया": 99,
+        "वुढा": 32
+      }
+    },
+    {
+      "name": "बिद्यामन्दिर मा.वि. माझफाल",
+      "municipality": "ठुली भेरी नगरपालिका",
+      "ward": "5",
+      "total": 771,
+      "male": 386,
+      "female": 385,
+      "swing_voters": 138,
+      "first_time": 35,
+      "top_community": {
+        "रोकाया": 210,
+        "बुढा": 149,
+        "रोकाय": 119
+      }
+    },
+    {
+      "name": "लक्ष्मी मा.वि. थरगाउँ",
+      "municipality": "ठुली भेरी नगरपालिका",
+      "ward": "6",
+      "total": 938,
+      "male": 475,
+      "female": 463,
+      "swing_voters": 204,
+      "first_time": 71,
+      "top_community": {
+        "बुढा": 309,
+        "रोकाया": 254,
+        "रोकाय": 104
+      }
+    },
+    {
+      "name": "आदर्श मा.वि. जुफाल",
+      "municipality": "ठुली भेरी नगरपालिका",
+      "ward": "7",
+      "total": 520,
+      "male": 259,
+      "female": 261,
+      "swing_voters": 96,
+      "first_time": 38,
+      "top_community": {
+        "शाही": 201,
+        "कामी": 61,
+        "सार्की": 61
+      }
+    },
+    {
+      "name": "बिडिथान आ.वि. जुफाल",
+      "municipality": "ठुली भेरी नगरपालिका",
+      "ward": "8",
+      "total": 581,
+      "male": 286,
+      "female": 295,
+      "swing_voters": 144,
+      "first_time": 38,
+      "top_community": {
+        "शाही": 168,
+        "डाँगी": 128,
+        "बुढा": 114
+      }
+    },
+    {
+      "name": "गौरी आ.वि. डाँगीबाँडा",
+      "municipality": "ठुली भेरी नगरपालिका",
+      "ward": "9",
+      "total": 438,
+      "male": 206,
+      "female": 232,
+      "swing_voters": 105,
+      "first_time": 40,
+      "top_community": {
+        "डाँगी": 168,
+        "कठायत": 83,
+        "शाही": 27
+      }
+    },
+    {
+      "name": "१ नं. वडा कार्यालय भवन, धो",
+      "municipality": "डोल्पो बुद्ध गाउँपालिका",
+      "ward": "1",
+      "total": 249,
+      "male": 106,
+      "female": 143,
+      "swing_voters": 41,
+      "first_time": 8,
+      "top_community": {
+        "गुरुङ": 104,
+        "लामा": 55,
+        "भोटे": 29
+      }
+    },
+    {
+      "name": "२ नं. वडा कार्यालय कलाङ",
+      "municipality": "डोल्पो बुद्ध गाउँपालिका",
+      "ward": "2",
+      "total": 64,
+      "male": 37,
+      "female": 27,
+      "swing_voters": 17,
+      "first_time": 6,
+      "top_community": {
+        "भोटे": 53,
+        "गुरुङ": 8,
+        "थापा": 1
+      }
+    },
+    {
+      "name": "क्रिष्टल माउन्टेन मा.वि. ताक्सी",
+      "municipality": "डोल्पो बुद्ध गाउँपालिका",
+      "ward": "3",
+      "total": 294,
+      "male": 133,
+      "female": 161,
+      "swing_voters": 55,
+      "first_time": 13,
+      "top_community": {
+        "गुरुङ": 198,
+        "लामा": 56,
+        "बुढा": 12
+      }
+    },
+    {
+      "name": "4 नं. वडा कार्यालय भवन, पोल्दे",
+      "municipality": "डोल्पो बुद्ध गाउँपालिका",
+      "ward": "4",
+      "total": 135,
+      "male": 73,
+      "female": 62,
+      "swing_voters": 23,
+      "first_time": 7,
+      "top_community": {
+        "गुरुङ": 132,
+        "गुरुङ्ग": 2,
+        "गुरुङ्": 1
+      }
+    },
+    {
+      "name": "सिद्धार्थकुला आ.वि. तिन्जे",
+      "municipality": "डोल्पो बुद्ध गाउँपालिका",
+      "ward": "5",
+      "total": 248,
+      "male": 120,
+      "female": 128,
+      "swing_voters": 50,
+      "first_time": 19,
+      "top_community": {
+        "गुरुङ": 238,
+        "गुरुङ्ग": 4,
+        "गुरङ": 2
+      }
+    },
+    {
+      "name": "इन्द्र धनुष आ.वि. सिमेन",
+      "municipality": "डोल्पो बुद्ध गाउँपालिका",
+      "ward": "6",
+      "total": 263,
+      "male": 135,
+      "female": 128,
+      "swing_voters": 46,
+      "first_time": 16,
+      "top_community": {
+        "गुरुङ": 253,
+        "लामा": 3,
+        "गुरङ": 2
+      }
+    },
+    {
+      "name": "त्रिपुराकोट मा.वि. काटियाचौर",
+      "municipality": "त्रिपुरासुन्दरी नगरपालिका",
+      "ward": "1",
+      "total": 899,
+      "male": 439,
+      "female": 460,
+      "swing_voters": 185,
+      "first_time": 59,
+      "top_community": {
+        "सार्की": 140,
+        "उखेडा": 76,
+        "शाही": 68
+      }
+    },
+    {
+      "name": "जनप्रभा मा.वि. लिकु",
+      "municipality": "त्रिपुरासुन्दरी नगरपालिका",
+      "ward": "10",
+      "total": 467,
+      "male": 241,
+      "female": 226,
+      "swing_voters": 101,
+      "first_time": 33,
+      "top_community": {
+        "बोहोरा": 91,
+        "पहाडी": 62,
+        "धराला": 42
+      }
+    },
+    {
+      "name": "कंचनजँघा आ.वि. हुम",
+      "municipality": "त्रिपुरासुन्दरी नगरपालिका",
+      "ward": "11",
+      "total": 577,
+      "male": 291,
+      "female": 286,
+      "swing_voters": 116,
+      "first_time": 44,
+      "top_community": {
+        "पुन": 152,
+        "बुढा": 85,
+        "डसाल": 80
+      }
+    },
+    {
+      "name": "ज्योती आ.वि. रुम",
+      "municipality": "त्रिपुरासुन्दरी नगरपालिका",
+      "ward": "2",
+      "total": 611,
+      "male": 302,
+      "female": 309,
+      "swing_voters": 130,
+      "first_time": 39,
+      "top_community": {
+        "बुढा": 228,
+        "थापा": 182,
+        "रोकाया": 57
+      }
+    },
+    {
+      "name": "बलभद्र आ.वि. रसी",
+      "municipality": "त्रिपुरासुन्दरी नगरपालिका",
+      "ward": "2",
+      "total": 346,
+      "male": 169,
+      "female": 177,
+      "swing_voters": 52,
+      "first_time": 14,
+      "top_community": {
+        "बुढा": 152,
+        "बोहरा": 31,
+        "कठायत": 28
+      }
+    },
+    {
+      "name": "सरस्वती मा.वि. सुँ",
+      "municipality": "त्रिपुरासुन्दरी नगरपालिका",
+      "ward": "3",
+      "total": 699,
+      "male": 352,
+      "female": 347,
+      "swing_voters": 139,
+      "first_time": 56,
+      "top_community": {
+        "धरला": 155,
+        "बोहोरा": 123,
+        "धराला": 65
+      }
+    },
+    {
+      "name": "प्रकाश आ.वि. रङ्ग",
+      "municipality": "त्रिपुरासुन्दरी नगरपालिका",
+      "ward": "4",
+      "total": 560,
+      "male": 280,
+      "female": 280,
+      "swing_voters": 117,
+      "first_time": 48,
+      "top_community": {
+        "बुढा": 306,
+        "बोहोरा": 67,
+        "धरला": 35
+      }
+    },
+    {
+      "name": "मष्टा आ.वि. ल्हाँ",
+      "municipality": "त्रिपुरासुन्दरी नगरपालिका",
+      "ward": "5",
+      "total": 375,
+      "male": 187,
+      "female": 188,
+      "swing_voters": 87,
+      "first_time": 30,
+      "top_community": {
+        "रोकाया": 133,
+        "झाक्री": 42,
+        "झाँक्री": 36
+      }
+    },
+    {
+      "name": "मुकुटेश्वर मा.वि. फुल्चिङ",
+      "municipality": "त्रिपुरासुन्दरी नगरपालिका",
+      "ward": "6",
+      "total": 437,
+      "male": 220,
+      "female": 217,
+      "swing_voters": 94,
+      "first_time": 32,
+      "top_community": {
+        "चलाउने": 84,
+        "बोहोरा": 63,
+        "रोकाया": 45
+      }
+    },
+    {
+      "name": "कस्तुरी आ.वि. भुतिङ्ग्रा",
+      "municipality": "त्रिपुरासुन्दरी नगरपालिका",
+      "ward": "7",
+      "total": 799,
+      "male": 404,
+      "female": 395,
+      "swing_voters": 127,
+      "first_time": 45,
+      "top_community": {
+        "रोकाया": 176,
+        "शाही": 110,
+        "बुढा": 85
+      }
+    },
+    {
+      "name": "धवलागिरी आ.वि. रावतवाडा",
+      "municipality": "त्रिपुरासुन्दरी नगरपालिका",
+      "ward": "8",
+      "total": 557,
+      "male": 282,
+      "female": 275,
+      "swing_voters": 74,
+      "first_time": 20,
+      "top_community": {
+        "कामी": 93,
+        "गुरुङ": 68,
+        "रावत": 66
+      }
+    },
+    {
+      "name": "जनप्रिय आ.वि. चुँ",
+      "municipality": "त्रिपुरासुन्दरी नगरपालिका",
+      "ward": "9",
+      "total": 478,
+      "male": 231,
+      "female": 247,
+      "swing_voters": 110,
+      "first_time": 48,
+      "top_community": {
+        "बुढा": 122,
+        "बोहोरा": 82,
+        "रोकाया": 61
+      }
+    },
+    {
+      "name": "सुर्योदय आ.वि. भोटगाउँ",
+      "municipality": "मुड्केचुला गाउँपालिका",
+      "ward": "1",
+      "total": 326,
+      "male": 168,
+      "female": 158,
+      "swing_voters": 87,
+      "first_time": 27,
+      "top_community": {
+        "बोहोरा": 96,
+        "शाही": 70,
+        "रोकाया": 56
+      }
+    },
+    {
+      "name": "कालिका मा.वि. कालिका",
+      "municipality": "मुड्केचुला गाउँपालिका",
+      "ward": "2",
+      "total": 263,
+      "male": 142,
+      "female": 121,
+      "swing_voters": 47,
+      "first_time": 18,
+      "top_community": {
+        "सार्की": 119,
+        "परियार": 31,
+        "शाही": 23
+      }
+    },
+    {
+      "name": "कालिका फेमेलि हस्पिटल कालिका",
+      "municipality": "मुड्केचुला गाउँपालिका",
+      "ward": "3",
+      "total": 293,
+      "male": 160,
+      "female": 133,
+      "swing_voters": 59,
+      "first_time": 18,
+      "top_community": {
+        "शाही": 86,
+        "थापा": 67,
+        "बोहोरा": 30
+      }
+    },
+    {
+      "name": "भानु आ.वि. ईल",
+      "municipality": "मुड्केचुला गाउँपालिका",
+      "ward": "4",
+      "total": 325,
+      "male": 175,
+      "female": 150,
+      "swing_voters": 67,
+      "first_time": 18,
+      "top_community": {
+        "बुढा": 119,
+        "रोकाया": 87,
+        "वि.क.": 28
+      }
+    },
+    {
+      "name": "डाँफे आ.वि. सुर",
+      "municipality": "मुड्केचुला गाउँपालिका",
+      "ward": "5",
+      "total": 252,
+      "male": 132,
+      "female": 120,
+      "swing_voters": 38,
+      "first_time": 13,
+      "top_community": {
+        "शाही": 148,
+        "बोहोरा": 58,
+        "बुढा": 18
+      }
+    },
+    {
+      "name": "मालिका मा.वि. नर्कु",
+      "municipality": "मुड्केचुला गाउँपालिका",
+      "ward": "6",
+      "total": 464,
+      "male": 230,
+      "female": 234,
+      "swing_voters": 111,
+      "first_time": 32,
+      "top_community": {
+        "शाही": 249,
+        "बोहोरा": 60,
+        "बुढा": 20
+      }
+    },
+    {
+      "name": "अन्नपूर्ण मा.वि. शर्मि",
+      "municipality": "मुड्केचुला गाउँपालिका",
+      "ward": "7",
+      "total": 591,
+      "male": 294,
+      "female": 297,
+      "swing_voters": 121,
+      "first_time": 30,
+      "top_community": {
+        "बुढा": 240,
+        "रोकाया": 66,
+        "ठकुल्ला": 54
+      }
+    },
+    {
+      "name": "रारा आ.वि. ओक्ट",
+      "municipality": "मुड्केचुला गाउँपालिका",
+      "ward": "8",
+      "total": 481,
+      "male": 247,
+      "female": 234,
+      "swing_voters": 88,
+      "first_time": 21,
+      "top_community": {
+        "रोकाया": 249,
+        "सार्की": 73,
+        "बुढा": 63
+      }
+    },
+    {
+      "name": "चन्दननाथ आ.वि. होर्त",
+      "municipality": "मुड्केचुला गाउँपालिका",
+      "ward": "9",
+      "total": 290,
+      "male": 149,
+      "female": 141,
+      "swing_voters": 61,
+      "first_time": 16,
+      "top_community": {
+        "बुढा": 196,
+        "कामी": 13,
+        "ठकुल्ला": 13
+      }
+    },
+    {
+      "name": "याङजेर गुम्बा आ.वि. निसाल",
+      "municipality": "शे फोक्सुन्डो गाउँपालिका",
+      "ward": "1",
+      "total": 225,
+      "male": 112,
+      "female": 113,
+      "swing_voters": 65,
+      "first_time": 11,
+      "top_community": {
+        "गुरुङ": 120,
+        "लामा": 91,
+        "भोटे": 4
+      }
+    },
+    {
+      "name": "शहिद दशरथचन्द आ.वि. कोमास",
+      "municipality": "शे फोक्सुन्डो गाउँपालिका",
+      "ward": "1",
+      "total": 101,
+      "male": 49,
+      "female": 52,
+      "swing_voters": 22,
+      "first_time": 3,
+      "top_community": {
+        "गुरुङ": 72,
+        "लामा": 26,
+        "घले": 1
+      }
+    },
+    {
+      "name": "कराङ गाँजो रिक्यूङ्ग आ.वि. कराङ",
+      "municipality": "शे फोक्सुन्डो गाउँपालिका",
+      "ward": "2",
+      "total": 330,
+      "male": 156,
+      "female": 174,
+      "swing_voters": 103,
+      "first_time": 30,
+      "top_community": {
+        "गुरुङ": 248,
+        "लामा": 55,
+        "गुरुङ्ग": 18
+      }
+    },
+    {
+      "name": "शेल्री डुग्ड्रा आ.वि. सालदाङ",
+      "municipality": "शे फोक्सुन्डो गाउँपालिका",
+      "ward": "3",
+      "total": 369,
+      "male": 164,
+      "female": 205,
+      "swing_voters": 89,
+      "first_time": 32,
+      "top_community": {
+        "गुरुङ": 173,
+        "लामा": 121,
+        "गुरुङ्ग": 63
+      }
+    },
+    {
+      "name": "मोती आ.वि. धुङदार",
+      "municipality": "शे फोक्सुन्डो गाउँपालिका",
+      "ward": "4",
+      "total": 363,
+      "male": 176,
+      "female": 187,
+      "swing_voters": 87,
+      "first_time": 30,
+      "top_community": {
+        "गुरुङ": 168,
+        "लामा": 80,
+        "गुरुङ्ग": 52
+      }
+    },
+    {
+      "name": "मुक्पोरोङ आ.वि. भिजेर",
+      "municipality": "शे फोक्सुन्डो गाउँपालिका",
+      "ward": "5",
+      "total": 206,
+      "male": 104,
+      "female": 102,
+      "swing_voters": 69,
+      "first_time": 21,
+      "top_community": {
+        "गुरुङ": 90,
+        "गुरुङ्ग": 64,
+        "लामा": 48
+      }
+    },
+    {
+      "name": "वडा कार्यालय फोतगाउँ",
+      "municipality": "शे फोक्सुन्डो गाउँपालिका",
+      "ward": "6",
+      "total": 40,
+      "male": 21,
+      "female": 19,
+      "swing_voters": 9,
+      "first_time": 5,
+      "top_community": {
+        "गुरुङ्ग": 21,
+        "गुरुङ": 17,
+        "गुरूङ्": 1
+      }
+    },
+    {
+      "name": "टासी सुम्दो आ.वि. कुगाउँ",
+      "municipality": "शे फोक्सुन्डो गाउँपालिका",
+      "ward": "7",
+      "total": 96,
+      "male": 47,
+      "female": 49,
+      "swing_voters": 30,
+      "first_time": 12,
+      "top_community": {
+        "गुरुङ": 50,
+        "गुरुङ्ग": 39,
+        "लामा": 5
+      }
+    },
+    {
+      "name": "गोविन्द आ.वि. रिग्मो",
+      "municipality": "शे फोक्सुन्डो गाउँपालिका",
+      "ward": "8",
+      "total": 151,
+      "male": 70,
+      "female": 81,
+      "swing_voters": 31,
+      "first_time": 4,
+      "top_community": {
+        "लामा": 39,
+        "बैजी": 21,
+        "रोकाया": 20
+      }
+    },
+    {
+      "name": "तापरिजा आ.वि. साइजल",
+      "municipality": "शे फोक्सुन्डो गाउँपालिका",
+      "ward": "8",
+      "total": 101,
+      "male": 59,
+      "female": 42,
+      "swing_voters": 26,
+      "first_time": 7,
+      "top_community": {
+        "गुरुङ": 38,
+        "लामा": 25,
+        "गुरुङ्ग": 18
+      }
+    },
+    {
+      "name": "गौतम बुद्ध आ.वि. पुग्मो",
+      "municipality": "शे फोक्सुन्डो गाउँपालिका",
+      "ward": "9",
+      "total": 148,
+      "male": 66,
+      "female": 82,
+      "swing_voters": 31,
+      "first_time": 12,
+      "top_community": {
+        "लामा": 82,
+        "वैजी": 35,
+        "बैजी": 20
+      }
+    }
+  ],
+  "swing_voters": 4972,
+  "female_ratio": 50.5,
+  "first_time_voters": 1555,
+  "top_communities": {
+    "बुढा": 3369,
+    "गुरुङ": 2697,
+    "रोकाया": 2413,
+    "शाही": 1391,
+    "बोहोरा": 892,
+    "लामा": 851,
+    "थापा": 409,
+    "सार्की": 393,
+    "कार्की": 386,
+    "गुरुङ्ग": 313,
+    "डाँगी": 296,
+    "रोकाय": 250,
+    "कामी": 225,
+    "धरला": 190,
+    "पुन": 152,
+    "झाँक्री": 122,
+    "कठायत": 111,
+    "धराला": 107,
+    "भोटे": 95,
+    "चलाउने": 84
+  },
+  "age_distribution": {
+    "36-50": 7558,
+    "26-35": 6276,
+    "51-65": 4655,
+    "18-25": 3377,
+    "65+": 2249
+  },
+  "average_age": 42.3,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Kshetri": 19982,
+      "Dolpo": 5131,
+      "Magar": 5110,
+      "Bishwokarma": 3943,
+      "Gurung": 2531,
+      "Thakuri": 2424,
+      "Mijar": 1217,
+      "Pariyar": 655,
+      "Brahman - Hill": 409,
+      "Tamang": 208,
+      "Others": 206,
+      "Bhote": 120,
+      "Newa: (Newar)": 42,
+      "Sunuwar": 38,
+      "Ghale": 37,
+      "Musalman": 24
+    },
+    "religion": {
+      "hindu": 29639,
+      "bouddha": 11851,
+      "bon": 455,
+      "christian": 182,
+      "islam": 32,
+      "kirat": 5,
+      "prakriti": 0,
+      "jain": 0,
+      "bahai": 0,
+      "sikha": 0
+    },
+    "mother_tongue": {
+      "Nepali": 31627,
+      "Magar Kham": 4164,
+      "Dolpali": 3034,
+      "Bote": 1035,
+      "Magar Kaike": 842,
+      "Magar Dhut": 624,
+      "Tichhurong Poike": 410,
+      "Gurung": 153,
+      "Others": 113,
+      "Tamang": 59,
+      "Ghale": 37,
+      "Bhojpuri": 20,
+      "Maithili": 19,
+      "Hindi": 17
+    },
+    "literacy": {
+      "read_write": 25626,
+      "read_only": 486,
+      "cannot_read_write": 12373,
+      "total": 38527
+    },
+    "marital_status": {
+      "never_married": 13007,
+      "married": 19335,
+      "widow": 1270,
+      "divorced": 38,
+      "separated": 105
+    },
+    "total_ethnic_groups": 16,
+    "census_population": 42774,
+    "census_pop_male": 21371,
+    "census_pop_female": 21403
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 17683,
+    "total_parties": 47,
+    "winner_party": "CPN-ML",
+    "winner_party_np": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+    "winner_votes": 6294,
+    "rsp_votes": 557,
+    "rsp_vote_share": 3.15,
+    "rsp_rank": 5,
+    "rsp_gap_to_winner": 5737,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 6294,
+        "vote_share": 35.59
+      },
+      {
+        "rank": 2,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 4721,
+        "vote_share": 26.7
+      },
+      {
+        "rank": 3,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 3591,
+        "vote_share": 20.31
+      },
+      {
+        "rank": 4,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 1824,
+        "vote_share": 10.31
+      },
+      {
+        "rank": 5,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 557,
+        "vote_share": 3.15
+      },
+      {
+        "rank": 6,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 465,
+        "vote_share": 2.63
+      },
+      {
+        "rank": 7,
+        "party": "नेपाल कम्युनिष्ट पार्टी(मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 57,
+        "vote_share": 0.32
+      },
+      {
+        "rank": 8,
+        "party": "नेपाल कम्युनिष्ट पार्टी मार्क्सवादी (पुष्पलाल)",
+        "party_abbrev": "CPN-ML-P",
+        "votes": 51,
+        "vote_share": 0.29
+      },
+      {
+        "rank": 9,
+        "party": "एकल चिन्ह  बच्चा काखमा लिएकी आमा (नेपाल आमा पार्टी/नेपाल नौलो जनवादी पार्टी/सचेत नेपाली पार्टी/नेपाल सुशासन पार्टी )",
+        "party_abbrev": "SNP",
+        "votes": 25,
+        "vote_share": 0.14
+      },
+      {
+        "rank": 10,
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 12,
+        "vote_share": 0.07
+      }
+    ]
+  }
+}

@@ -1,0 +1,1209 @@
+{
+  "province": "Bagmati Province",
+  "district": "Chitawan",
+  "constituency": 1,
+  "local_levels": [
+    "खैरहनी नगरपालिका",
+    "रत्ननगर नगरपालिका",
+    "राप्ती नगरपालिका"
+  ],
+  "election_2079": {
+    "margin_absolute": 7584,
+    "margin_pct": 8.29,
+    "winner_party": "RSP",
+    "runner_up_party": "UML",
+    "winner_party_np": "राष्ट्रिय स्वतन्त्र पार्टी",
+    "runner_up_party_np": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+    "rsp_candidate": "हरि ढकाल",
+    "rsp_votes": 34218,
+    "rsp_vote_share": 37.39,
+    "rsp_rank": 1,
+    "winner_votes": 34218,
+    "winner_name": "हरि ढकाल",
+    "total_valid_votes": 91514,
+    "total_candidates": 19,
+    "runner_up_name": "सुरेन्द्र प्रसाद पाण्डे",
+    "runner_up_votes": 26634,
+    "gap_to_winner_abs": 0,
+    "gap_to_winner_pct": 0,
+    "candidates": [
+      {
+        "name": "हरि ढकाल",
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 34218,
+        "rank": 1
+      },
+      {
+        "name": "सुरेन्द्र प्रसाद पाण्डे",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "party_abbrev": "UML",
+        "votes": 26634,
+        "rank": 2
+      },
+      {
+        "name": "विश्‍वनाथ पौडेल",
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 25022,
+        "rank": 3
+      },
+      {
+        "name": "मधुप कुमार भट्टराई",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 2751,
+        "rank": 4
+      },
+      {
+        "name": "बिष्णु लामा",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 1421,
+        "rank": 5
+      },
+      {
+        "name": "उत्सव धमला",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 630,
+        "rank": 6
+      },
+      {
+        "name": "गोविन्द प्रसाद रिजाल",
+        "party": "नेपाल सुशासन पार्टी(एकल चुनाव चिन्ह)",
+        "party_abbrev": "नेपाल सुशासन पार्टी(एकल चुनाव ",
+        "votes": 164,
+        "rank": 7
+      },
+      {
+        "name": "कुमारी थिङ्ग",
+        "party": "मंगोल नेशनल अर्गनाइजेसन",
+        "party_abbrev": "MNO",
+        "votes": 152,
+        "rank": 8
+      },
+      {
+        "name": "अजय ठाकुर हजाम",
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 123,
+        "rank": 9
+      },
+      {
+        "name": "जिवन तमाङ्ग",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 116,
+        "rank": 10
+      },
+      {
+        "name": "कुमार आचार्य",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 81,
+        "rank": 11
+      },
+      {
+        "name": "अर्जुन प्रजा",
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "नेपाल मजदुर किसान पार्टी",
+        "votes": 71,
+        "rank": 12
+      },
+      {
+        "name": "नविन खड्का",
+        "party": "एकीकृत शक्ति नेपाल",
+        "party_abbrev": "एकीकृत शक्ति नेपाल",
+        "votes": 43,
+        "rank": 13
+      },
+      {
+        "name": "दिपक पाठक",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 20,
+        "rank": 14
+      },
+      {
+        "name": "राजेन्द्र प्रसाद वुर्लाकोटी",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 20,
+        "rank": 15
+      },
+      {
+        "name": "अरुण कुमार उप्रेती",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 18,
+        "rank": 16
+      },
+      {
+        "name": "ओमकृष्ण थपलिया",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 17,
+        "rank": 17
+      },
+      {
+        "name": "राजन न्यौपाने",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 12,
+        "rank": 18
+      },
+      {
+        "name": "तिलक मणी पाठक",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 1,
+        "rank": 19
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 149621,
+    "estimated_turnout": 97254,
+    "turnout_rate": 0.65,
+    "win_target": 29085,
+    "rsp_base_votes": 34218,
+    "swing_pool": 29923,
+    "votes_needed": 0,
+    "required_capture_rate": 0.0,
+    "difficulty": "leaning_rsp",
+    "enp": 3.3,
+    "rsp_2079_votes": 34218,
+    "rsp_2079_share": 37.39
+  },
+  "total_voters": 149621,
+  "total_male": 73761,
+  "total_female": 75860,
+  "polling_stations": [
+    {
+      "name": "कंकाली मा.बि. ज्यामिरे",
+      "municipality": "खैरहनी नगरपालिका",
+      "ward": "1",
+      "total": 4060,
+      "male": 1988,
+      "female": 2072,
+      "swing_voters": 705,
+      "first_time": 170,
+      "top_community": {
+        "महतो": 446,
+        "चौधरी": 247,
+        "डल्लाकोटी": 169
+      }
+    },
+    {
+      "name": "कठार मा.वि.",
+      "municipality": "खैरहनी नगरपालिका",
+      "ward": "10",
+      "total": 3312,
+      "male": 1610,
+      "female": 1702,
+      "swing_voters": 442,
+      "first_time": 123,
+      "top_community": {
+        "चौधरी": 1031,
+        "महतो": 406,
+        "थरुनी": 215
+      }
+    },
+    {
+      "name": "जीवनपुर आ.वि. जीवनपुर",
+      "municipality": "खैरहनी नगरपालिका",
+      "ward": "10",
+      "total": 2322,
+      "male": 1153,
+      "female": 1169,
+      "swing_voters": 307,
+      "first_time": 78,
+      "top_community": {
+        "चौधरी": 448,
+        "महतो": 196,
+        "उप्रेती": 141
+      }
+    },
+    {
+      "name": "रा. आधारभूत विद्यालय पिद्रहनी",
+      "municipality": "खैरहनी नगरपालिका",
+      "ward": "11",
+      "total": 2628,
+      "male": 1316,
+      "female": 1312,
+      "swing_voters": 447,
+      "first_time": 114,
+      "top_community": {
+        "दरै": 660,
+        "दराई": 243,
+        "तमाङ": 127
+      }
+    },
+    {
+      "name": "कपिया मा.वि. कपिया, कुमरोज",
+      "municipality": "खैरहनी नगरपालिका",
+      "ward": "12",
+      "total": 2056,
+      "male": 988,
+      "female": 1068,
+      "swing_voters": 349,
+      "first_time": 70,
+      "top_community": {
+        "चौधरी": 568,
+        "महतो": 209,
+        "उप्रेती": 135
+      }
+    },
+    {
+      "name": "जनकपुर सामुदायिक आधारभूत विद्यालय जनकपुर कुमरोज",
+      "municipality": "खैरहनी नगरपालिका",
+      "ward": "12",
+      "total": 1400,
+      "male": 684,
+      "female": 716,
+      "swing_voters": 176,
+      "first_time": 44,
+      "top_community": {
+        "महतो": 283,
+        "चौधरी": 209,
+        "बर्तौला": 78
+      }
+    },
+    {
+      "name": "गवै मा.वि. गवै कुमरोज",
+      "municipality": "खैरहनी नगरपालिका",
+      "ward": "13",
+      "total": 3621,
+      "male": 1762,
+      "female": 1859,
+      "swing_voters": 642,
+      "first_time": 173,
+      "top_community": {
+        "महतो": 358,
+        "चौधरी": 246,
+        "गुरुङ्ग": 125
+      }
+    },
+    {
+      "name": "जनजीवन मा.वि.",
+      "municipality": "खैरहनी नगरपालिका",
+      "ward": "2",
+      "total": 2477,
+      "male": 1229,
+      "female": 1248,
+      "swing_voters": 431,
+      "first_time": 94,
+      "top_community": {
+        "दराई": 386,
+        "अर्याल": 126,
+        "श्रेष्ठ": 103
+      }
+    },
+    {
+      "name": "रा. आधारभूत विद्यालय पटिहानी",
+      "municipality": "खैरहनी नगरपालिका",
+      "ward": "2",
+      "total": 1253,
+      "male": 588,
+      "female": 665,
+      "swing_voters": 176,
+      "first_time": 46,
+      "top_community": {
+        "श्रेष्‍ठ": 102,
+        "मगर": 74,
+        "अर्याल": 67
+      }
+    },
+    {
+      "name": "रा. आधारभूत विद्यालय गोठश्वर",
+      "municipality": "खैरहनी नगरपालिका",
+      "ward": "3",
+      "total": 3292,
+      "male": 1575,
+      "female": 1717,
+      "swing_voters": 558,
+      "first_time": 147,
+      "top_community": {
+        "गुरुङ्ग": 238,
+        "मगर": 183,
+        "गुरुङ": 172
+      }
+    },
+    {
+      "name": "जन एकता आधारभूत विद्यालय हात्तीलेवड",
+      "municipality": "खैरहनी नगरपालिका",
+      "ward": "4",
+      "total": 1908,
+      "male": 916,
+      "female": 992,
+      "swing_voters": 339,
+      "first_time": 78,
+      "top_community": {
+        "अधिकारी": 152,
+        "मगर": 139,
+        "थापा": 138
+      }
+    },
+    {
+      "name": "रा.प्रा.बि. कुनाघारी",
+      "municipality": "खैरहनी नगरपालिका",
+      "ward": "4",
+      "total": 1406,
+      "male": 671,
+      "female": 735,
+      "swing_voters": 242,
+      "first_time": 72,
+      "top_community": {
+        "गुरुङ": 167,
+        "अधिकारी": 111,
+        "बस्नेत": 105
+      }
+    },
+    {
+      "name": "रा. आधारभूत विद्यालय सलौली",
+      "municipality": "खैरहनी नगरपालिका",
+      "ward": "5",
+      "total": 2509,
+      "male": 1218,
+      "female": 1291,
+      "swing_voters": 403,
+      "first_time": 93,
+      "top_community": {
+        "चौधरी": 674,
+        "महतो": 212,
+        "सुवेदी": 183
+      }
+    },
+    {
+      "name": "खैरहनी मा.वि. खैरहनी",
+      "municipality": "खैरहनी नगरपालिका",
+      "ward": "6",
+      "total": 3944,
+      "male": 1857,
+      "female": 2087,
+      "swing_voters": 627,
+      "first_time": 135,
+      "top_community": {
+        "चौधरी": 538,
+        "महतो": 315,
+        "श्रेष्ठ": 202
+      }
+    },
+    {
+      "name": "सुल्ताना आधारभूत विद्यालय",
+      "municipality": "खैरहनी नगरपालिका",
+      "ward": "7",
+      "total": 2709,
+      "male": 1254,
+      "female": 1455,
+      "swing_voters": 397,
+      "first_time": 71,
+      "top_community": {
+        "चौधरी": 1103,
+        "महतो": 659,
+        "थरुनी": 188
+      }
+    },
+    {
+      "name": "मगनी आधारभूत विद्यालय",
+      "municipality": "खैरहनी नगरपालिका",
+      "ward": "8",
+      "total": 3922,
+      "male": 1880,
+      "female": 2042,
+      "swing_voters": 614,
+      "first_time": 151,
+      "top_community": {
+        "चौधरी": 357,
+        "श्रेष्ठ": 310,
+        "महतो": 210
+      }
+    },
+    {
+      "name": "वडा नं. 9 को वडा कार्यालय भवन चिस्यान केन्द्र",
+      "municipality": "खैरहनी नगरपालिका",
+      "ward": "9",
+      "total": 4223,
+      "male": 2043,
+      "female": 2180,
+      "swing_voters": 600,
+      "first_time": 140,
+      "top_community": {
+        "चौधरी": 1173,
+        "महतो": 666,
+        "थरुनी": 158
+      }
+    },
+    {
+      "name": "बकुलहर मा.वि. बकुलहर",
+      "municipality": "रत्ननगर नगरपालिका",
+      "ward": "1",
+      "total": 3602,
+      "male": 1763,
+      "female": 1839,
+      "swing_voters": 529,
+      "first_time": 130,
+      "top_community": {
+        "पौडेल": 311,
+        "महतो": 248,
+        "चौधरी": 186
+      }
+    },
+    {
+      "name": "वैरिया मा.बि. बैरिया",
+      "municipality": "रत्ननगर नगरपालिका",
+      "ward": "10",
+      "total": 4660,
+      "male": 2294,
+      "female": 2366,
+      "swing_voters": 751,
+      "first_time": 179,
+      "top_community": {
+        "पौडेल": 471,
+        "शर्मा": 367,
+        "आचार्य": 221
+      }
+    },
+    {
+      "name": "पन्च कन्या आ.वि. जिरौना",
+      "municipality": "रत्ननगर नगरपालिका",
+      "ward": "11",
+      "total": 3315,
+      "male": 1627,
+      "female": 1688,
+      "swing_voters": 551,
+      "first_time": 138,
+      "top_community": {
+        "श्रेष्‍ठ": 216,
+        "मगर": 159,
+        "गुरुङ": 155
+      }
+    },
+    {
+      "name": "पन्चदीप रा.प्रा.बि. सालघारी",
+      "municipality": "रत्ननगर नगरपालिका",
+      "ward": "12",
+      "total": 2362,
+      "male": 1139,
+      "female": 1223,
+      "swing_voters": 389,
+      "first_time": 118,
+      "top_community": {
+        "घिमिरे": 122,
+        "अधिकारी": 113,
+        "गुरुङ्ग": 83
+      }
+    },
+    {
+      "name": "बाघदेवी आधारभूत विद्यालय जिरौना",
+      "municipality": "रत्ननगर नगरपालिका",
+      "ward": "12",
+      "total": 2504,
+      "male": 1230,
+      "female": 1274,
+      "swing_voters": 376,
+      "first_time": 86,
+      "top_community": {
+        "तमाङ": 137,
+        "थापा": 122,
+        "भट्ट": 93
+      }
+    },
+    {
+      "name": "पञ्चकन्या मा.वि. जयमंगला",
+      "municipality": "रत्ननगर नगरपालिका",
+      "ward": "13",
+      "total": 2428,
+      "male": 1190,
+      "female": 1238,
+      "swing_voters": 428,
+      "first_time": 101,
+      "top_community": {
+        "श्रेष्ठ": 141,
+        "खनाल": 123,
+        "घिमिरे": 109
+      }
+    },
+    {
+      "name": "रा.प्रा.बि. अमिलिया",
+      "municipality": "रत्ननगर नगरपालिका",
+      "ward": "13",
+      "total": 2613,
+      "male": 1254,
+      "female": 1359,
+      "swing_voters": 380,
+      "first_time": 111,
+      "top_community": {
+        "घिमिरे": 138,
+        "भट्टराई": 134,
+        "पौडेल": 118
+      }
+    },
+    {
+      "name": "जनजागृती मा.वि. भवन",
+      "municipality": "रत्ननगर नगरपालिका",
+      "ward": "14",
+      "total": 935,
+      "male": 459,
+      "female": 476,
+      "swing_voters": 136,
+      "first_time": 37,
+      "top_community": {
+        "अधिकारी": 84,
+        "श्रेष्‍ठ": 84,
+        "थापा": 41
+      }
+    },
+    {
+      "name": "द्वारिकादास मा.वि.",
+      "municipality": "रत्ननगर नगरपालिका",
+      "ward": "14",
+      "total": 3090,
+      "male": 1503,
+      "female": 1587,
+      "swing_voters": 492,
+      "first_time": 136,
+      "top_community": {
+        "खनाल": 176,
+        "अधिकारी": 171,
+        "श्रेष्‍ठ": 153
+      }
+    },
+    {
+      "name": "माध्यामिक विद्यालय माधवपुर",
+      "municipality": "रत्ननगर नगरपालिका",
+      "ward": "15",
+      "total": 4694,
+      "male": 2295,
+      "female": 2399,
+      "swing_voters": 832,
+      "first_time": 214,
+      "top_community": {
+        "लामिछाने": 333,
+        "ढकाल": 301,
+        "पन्त": 192
+      }
+    },
+    {
+      "name": "भद्रकाली मा.वि. हात्तिगाडे",
+      "municipality": "रत्ननगर नगरपालिका",
+      "ward": "16",
+      "total": 3378,
+      "male": 1659,
+      "female": 1719,
+      "swing_voters": 504,
+      "first_time": 133,
+      "top_community": {
+        "थापा": 235,
+        "गुरुङ": 174,
+        "मगर": 169
+      }
+    },
+    {
+      "name": "नेपाल मा.वि. मा.बि. टोल",
+      "municipality": "रत्ननगर नगरपालिका",
+      "ward": "2",
+      "total": 3112,
+      "male": 1562,
+      "female": 1550,
+      "swing_voters": 463,
+      "first_time": 123,
+      "top_community": {
+        "श्रेष्ठ": 300,
+        "श्रेष्‍ठ": 251,
+        "अधिकारी": 105
+      }
+    },
+    {
+      "name": "शहिद स्मृती क्याम्पस शान्तिचोक",
+      "municipality": "रत्ननगर नगरपालिका",
+      "ward": "3",
+      "total": 3528,
+      "male": 1697,
+      "female": 1831,
+      "swing_voters": 549,
+      "first_time": 128,
+      "top_community": {
+        "महतो": 310,
+        "चौधरी": 265,
+        "श्रेष्‍ठ": 155
+      }
+    },
+    {
+      "name": "रा. आधारभूत विद्यालय देवौली",
+      "municipality": "रत्ननगर नगरपालिका",
+      "ward": "4",
+      "total": 2844,
+      "male": 1367,
+      "female": 1477,
+      "swing_voters": 411,
+      "first_time": 104,
+      "top_community": {
+        "चौधरी": 603,
+        "महत्तो": 356,
+        "महतो": 217
+      }
+    },
+    {
+      "name": "झुवानी मा.वि. झुवानी",
+      "municipality": "रत्ननगर नगरपालिका",
+      "ward": "5",
+      "total": 3225,
+      "male": 1566,
+      "female": 1659,
+      "swing_voters": 506,
+      "first_time": 112,
+      "top_community": {
+        "महतो": 693,
+        "चौधरी": 346,
+        "महत्तो": 132
+      }
+    },
+    {
+      "name": "वडा नं. 6 को वडा कार्यालय, बछौली",
+      "municipality": "रत्ननगर नगरपालिका",
+      "ward": "6",
+      "total": 2732,
+      "male": 1333,
+      "female": 1399,
+      "swing_voters": 439,
+      "first_time": 108,
+      "top_community": {
+        "महतो": 639,
+        "चौधरी": 504,
+        "थरुनी": 122
+      }
+    },
+    {
+      "name": "मालपुर मा.वि. मालपुर बछौली",
+      "municipality": "रत्ननगर नगरपालिका",
+      "ward": "7",
+      "total": 910,
+      "male": 429,
+      "female": 481,
+      "swing_voters": 203,
+      "first_time": 52,
+      "top_community": {
+        "महतो": 120,
+        "तमाङ्ग": 106,
+        "तमाङ": 92
+      }
+    },
+    {
+      "name": "रा. आधारभूत विद्यालय मैनाहा बछौली",
+      "municipality": "रत्ननगर नगरपालिका",
+      "ward": "7",
+      "total": 2014,
+      "male": 986,
+      "female": 1028,
+      "swing_voters": 248,
+      "first_time": 53,
+      "top_community": {
+        "महतो": 763,
+        "चौधरी": 242,
+        "थरुनी": 130
+      }
+    },
+    {
+      "name": "मा.वि. चित्रसारी",
+      "municipality": "रत्ननगर नगरपालिका",
+      "ward": "8",
+      "total": 3082,
+      "male": 1499,
+      "female": 1583,
+      "swing_voters": 502,
+      "first_time": 138,
+      "top_community": {
+        "महतो": 917,
+        "चौधरी": 351,
+        "थरुनी": 130
+      }
+    },
+    {
+      "name": "कपरफोरी मा.वि. कपरफोरी",
+      "municipality": "रत्ननगर नगरपालिका",
+      "ward": "9",
+      "total": 2454,
+      "male": 1185,
+      "female": 1269,
+      "swing_voters": 400,
+      "first_time": 104,
+      "top_community": {
+        "महतो": 218,
+        "चौधरी": 166,
+        "पौडेल": 108
+      }
+    },
+    {
+      "name": "मोहना मा.वि. मोहना",
+      "municipality": "रत्ननगर नगरपालिका",
+      "ward": "9",
+      "total": 1640,
+      "male": 838,
+      "female": 802,
+      "swing_voters": 253,
+      "first_time": 68,
+      "top_community": {
+        "महतो": 320,
+        "पौडेल": 136,
+        "लामा": 108
+      }
+    },
+    {
+      "name": "राष्ट्रिय मा.वि. महादेवटार",
+      "municipality": "राप्ती नगरपालिका",
+      "ward": "1",
+      "total": 5289,
+      "male": 2673,
+      "female": 2616,
+      "swing_voters": 985,
+      "first_time": 265,
+      "top_community": {
+        "तमाङ": 336,
+        "राई": 315,
+        "प्रजा": 246
+      }
+    },
+    {
+      "name": "रा.प्रा.वि चारकिल्ला, चौघरा",
+      "municipality": "राप्ती नगरपालिका",
+      "ward": "10",
+      "total": 531,
+      "male": 282,
+      "female": 249,
+      "swing_voters": 82,
+      "first_time": 22,
+      "top_community": {
+        "प्रजा": 254,
+        "चेपाङ": 61,
+        "तमाङ्ग": 48
+      }
+    },
+    {
+      "name": "श्री राष्ट्रिय माध्यामिक विद्यालय समिटार",
+      "municipality": "राप्ती नगरपालिका",
+      "ward": "10",
+      "total": 1467,
+      "male": 793,
+      "female": 674,
+      "swing_voters": 280,
+      "first_time": 98,
+      "top_community": {
+        "प्रजा": 597,
+        "चेपाङ": 212,
+        "तमाङ": 130
+      }
+    },
+    {
+      "name": "आधारभूत विद्यालय आमपानी",
+      "municipality": "राप्ती नगरपालिका",
+      "ward": "11",
+      "total": 1321,
+      "male": 710,
+      "female": 611,
+      "swing_voters": 211,
+      "first_time": 58,
+      "top_community": {
+        "तमाङ": 255,
+        "तमाङ्ग": 124,
+        "तामाङ": 107
+      }
+    },
+    {
+      "name": "रा.प्रा.बि. सुरखण्डी",
+      "municipality": "राप्ती नगरपालिका",
+      "ward": "11",
+      "total": 615,
+      "male": 360,
+      "female": 255,
+      "swing_voters": 90,
+      "first_time": 16,
+      "top_community": {
+        "प्रजा": 174,
+        "चेपाङ": 104,
+        "मुक्तान": 66
+      }
+    },
+    {
+      "name": "वडा नं. 12 को सम्पर्क कार्यालय, ठकुरी भञ्ज्याङ",
+      "municipality": "राप्ती नगरपालिका",
+      "ward": "12",
+      "total": 550,
+      "male": 289,
+      "female": 261,
+      "swing_voters": 112,
+      "first_time": 21,
+      "top_community": {
+        "प्रजा": 288,
+        "चेपाङ": 99,
+        "तमाङ": 39
+      }
+    },
+    {
+      "name": "श्री गणेश आधारभूत विद्यालय एउरालिटार",
+      "municipality": "राप्ती नगरपालिका",
+      "ward": "12",
+      "total": 1029,
+      "male": 596,
+      "female": 433,
+      "swing_voters": 112,
+      "first_time": 27,
+      "top_community": {
+        "प्रजा": 442,
+        "तमाङ": 149,
+        "चेपाङ": 62
+      }
+    },
+    {
+      "name": "साबिक गाबिस भवन, कालिटार",
+      "municipality": "राप्ती नगरपालिका",
+      "ward": "13",
+      "total": 1406,
+      "male": 883,
+      "female": 523,
+      "swing_voters": 126,
+      "first_time": 37,
+      "top_community": {
+        "प्रजा": 1273,
+        "चेपाङ": 49,
+        "श्रेष्ठ": 16
+      }
+    },
+    {
+      "name": "बुद्ध शान्ति मा.वि.",
+      "municipality": "राप्ती नगरपालिका",
+      "ward": "2",
+      "total": 3998,
+      "male": 2000,
+      "female": 1998,
+      "swing_voters": 689,
+      "first_time": 220,
+      "top_community": {
+        "पाठक": 165,
+        "राई": 152,
+        "उप्रेती": 135
+      }
+    },
+    {
+      "name": "3 नं. वडा कार्यालयको भवन",
+      "municipality": "राप्ती नगरपालिका",
+      "ward": "3",
+      "total": 2652,
+      "male": 1340,
+      "female": 1312,
+      "swing_voters": 448,
+      "first_time": 164,
+      "top_community": {
+        "राई": 930,
+        "प्रजा": 137,
+        "ओली": 96
+      }
+    },
+    {
+      "name": "काशिरुपा राष्ट्रिय आधारभूत विद्यालय शिवपुर",
+      "municipality": "राप्ती नगरपालिका",
+      "ward": "4",
+      "total": 3947,
+      "male": 2024,
+      "female": 1923,
+      "swing_voters": 694,
+      "first_time": 170,
+      "top_community": {
+        "श्रेष्ठ": 588,
+        "पाठक": 251,
+        "श्रेष्‍ठ": 183
+      }
+    },
+    {
+      "name": "भण्डारा अस्पताल, भण्डारा",
+      "municipality": "राप्ती नगरपालिका",
+      "ward": "5",
+      "total": 3245,
+      "male": 1625,
+      "female": 1620,
+      "swing_voters": 545,
+      "first_time": 145,
+      "top_community": {
+        "तमाङ": 207,
+        "श्रेष्‍ठ": 129,
+        "परियार": 129
+      }
+    },
+    {
+      "name": "रा. आधारभूत विद्यालय पढरिया",
+      "municipality": "राप्ती नगरपालिका",
+      "ward": "6",
+      "total": 2890,
+      "male": 1475,
+      "female": 1415,
+      "swing_voters": 443,
+      "first_time": 107,
+      "top_community": {
+        "चौधरी": 923,
+        "महतो": 174,
+        "राई": 174
+      }
+    },
+    {
+      "name": "हर्दि रा. आधारभूत विद्यालय हर्दि",
+      "municipality": "राप्ती नगरपालिका",
+      "ward": "6",
+      "total": 1975,
+      "male": 992,
+      "female": 983,
+      "swing_voters": 306,
+      "first_time": 72,
+      "top_community": {
+        "चौधरी": 723,
+        "महतो": 180,
+        "थरुनी": 89
+      }
+    },
+    {
+      "name": "वीरेन्द्र आर्दश मा.वि.",
+      "municipality": "राप्ती नगरपालिका",
+      "ward": "7",
+      "total": 4346,
+      "male": 2111,
+      "female": 2235,
+      "swing_voters": 623,
+      "first_time": 175,
+      "top_community": {
+        "तमाङ": 292,
+        "पुन": 223,
+        "सापकोटा": 217
+      }
+    },
+    {
+      "name": "ब्रजहठ्ठी आधारभूत विद्यालय",
+      "municipality": "राप्ती नगरपालिका",
+      "ward": "8",
+      "total": 2558,
+      "male": 1260,
+      "female": 1298,
+      "swing_voters": 437,
+      "first_time": 137,
+      "top_community": {
+        "पाठक": 174,
+        "मगर": 116,
+        "पुन": 108
+      }
+    },
+    {
+      "name": "ब्रम्हाथानी रा. आधारभूत विद्यालय",
+      "municipality": "राप्ती नगरपालिका",
+      "ward": "8",
+      "total": 2128,
+      "male": 1022,
+      "female": 1106,
+      "swing_voters": 299,
+      "first_time": 73,
+      "top_community": {
+        "तमाङ": 212,
+        "पुन": 111,
+        "अधिकारी": 82
+      }
+    },
+    {
+      "name": "रा.प्रा.बि. अमृतपानी",
+      "municipality": "राप्ती नगरपालिका",
+      "ward": "9",
+      "total": 3510,
+      "male": 1719,
+      "female": 1791,
+      "swing_voters": 531,
+      "first_time": 134,
+      "top_community": {
+        "तमाङ": 405,
+        "पुन": 231,
+        "श्रेष्‍ठ": 194
+      }
+    }
+  ],
+  "rsp_members": {
+    "total": 5652,
+    "members": []
+  },
+  "swing_voters": 23810,
+  "female_ratio": 50.7,
+  "first_time_voters": 6113,
+  "top_communities": {
+    "चौधरी": 10903,
+    "महतो": 8759,
+    "प्रजा": 3411,
+    "तमाङ": 2381,
+    "श्रेष्ठ": 1660,
+    "राई": 1571,
+    "श्रेष्‍ठ": 1467,
+    "पौडेल": 1144,
+    "थरुनी": 1032,
+    "मगर": 840,
+    "अधिकारी": 818,
+    "पुन": 673,
+    "गुरुङ": 668,
+    "दरै": 660,
+    "दराई": 629,
+    "पाठक": 590,
+    "चेपाङ": 587,
+    "थापा": 536,
+    "महत्तो": 488,
+    "गुरुङ्ग": 446
+  },
+  "age_distribution": {
+    "36-50": 47814,
+    "51-65": 34214,
+    "26-35": 31907,
+    "65+": 23276,
+    "18-25": 12410
+  },
+  "average_age": 46.5,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Brahman - Hill": 196835,
+      "Kshetri": 81587,
+      "Tharu": 72095,
+      "Tamang": 53686,
+      "Gurung": 47662,
+      "Magar": 40679,
+      "Bishwokarma": 36123,
+      "Newa: (Newar)": 34772,
+      "Chepang/Praja": 32627,
+      "Pariyar": 14312,
+      "Kumal": 9751,
+      "Darai": 3260,
+      "Rai": 2974,
+      "Musalman": 1867,
+      "Bote": 1251,
+      "Gharti/Bhujel": 924
+    },
+    "religion": {
+      "hindu": 578649,
+      "bouddha": 89438,
+      "christian": 29644,
+      "islam": 9472,
+      "bon": 2348,
+      "prakriti": 1143,
+      "kirat": 561,
+      "sikha": 13,
+      "jain": 9,
+      "bahai": 0
+    },
+    "mother_tongue": {
+      "Nepali": 482426,
+      "Tharu": 68058,
+      "Tamang": 35229,
+      "Magar Dhut": 22933,
+      "Gurung": 22856,
+      "Chepang": 22772,
+      "Bhojpuri": 17398,
+      "Nepalbhasha (Newari)": 14257,
+      "Darai": 6835,
+      "Maithili": 2966,
+      "Bote": 1220,
+      "Rai": 577,
+      "Bhujel": 99,
+      "Hindi": 73
+    },
+    "literacy": {
+      "read_write": 552330,
+      "read_only": 2187,
+      "cannot_read_write": 106311,
+      "total": 660861
+    },
+    "marital_status": {
+      "never_married": 186571,
+      "married": 384865,
+      "widow": 26964,
+      "divorced": 1426,
+      "separated": 3721
+    },
+    "total_ethnic_groups": 16,
+    "census_population": 719859,
+    "census_pop_male": 351789,
+    "census_pop_female": 368070
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 92197,
+    "total_parties": 47,
+    "winner_party": "RSP",
+    "winner_party_np": "राष्ट्रिय स्वतन्त्र पार्टी",
+    "winner_votes": 34691,
+    "rsp_votes": 34691,
+    "rsp_vote_share": 37.63,
+    "rsp_rank": 1,
+    "rsp_gap_to_winner": 0,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 34691,
+        "vote_share": 37.63
+      },
+      {
+        "rank": 2,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 24006,
+        "vote_share": 26.04
+      },
+      {
+        "rank": 3,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 16695,
+        "vote_share": 18.11
+      },
+      {
+        "rank": 4,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 5082,
+        "vote_share": 5.51
+      },
+      {
+        "rank": 5,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 4965,
+        "vote_share": 5.39
+      },
+      {
+        "rank": 6,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 3518,
+        "vote_share": 3.82
+      },
+      {
+        "rank": 7,
+        "party": "लोकतान्त्रिक समाजवादी पार्टी नेपाल",
+        "party_abbrev": "LSP",
+        "votes": 484,
+        "vote_share": 0.52
+      },
+      {
+        "rank": 8,
+        "party": "हाम्रो नेपाली पार्टी",
+        "party_abbrev": "HNP",
+        "votes": 411,
+        "vote_share": 0.45
+      },
+      {
+        "rank": 9,
+        "party": "जनमत पार्टी",
+        "party_abbrev": "Janmat",
+        "votes": 306,
+        "vote_share": 0.33
+      },
+      {
+        "rank": 10,
+        "party": "मंगोल नेशनल अर्गनाइजेशन",
+        "party_abbrev": "MNO",
+        "votes": 276,
+        "vote_share": 0.3
+      }
+    ]
+  }
+}

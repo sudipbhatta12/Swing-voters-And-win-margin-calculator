@@ -1,0 +1,72 @@
+{
+  "population/caste": [
+    "Tamang",
+    "Kshetri",
+    "Sherpa",
+    "Bishwokarma",
+    "Brahman - Hill"
+  ],
+  "population/religion": [
+    "hindu",
+    "bouddha",
+    "islam",
+    "kirat",
+    "christian"
+  ],
+  "population/mother-tongue": [
+    "Tamang",
+    "Nepali",
+    "Sherpa",
+    "Hyolmo/Yholmo",
+    "Nepalbhasha (Newari)"
+  ],
+  "population/marital-status": [
+    "never_married",
+    "married",
+    "widow",
+    "divorced",
+    "separated"
+  ],
+  "literacy": [
+    "schoolByAttendance",
+    "educationByField",
+    "literacyBySex",
+    "educationByLevel",
+    "educationByFieldOfAgeGroup"
+  ],
+  "literacy/highlight": [
+    "read_write",
+    "read_only",
+    "no_read_write",
+    "total",
+    "sex_name"
+  ],
+  "household": [
+    "ownership",
+    "toiletUsedTypes",
+    "cookingFuelTypes",
+    "foundationOfHouses",
+    "outerwallOfHouse"
+  ],
+  "household/highlight": [
+    "totalHouseholds",
+    "rateTotalHouseholds",
+    "averageHouseholdSize",
+    "rateAverageHouseholdSize",
+    "rented"
+  ],
+  "migration": [
+    "populationByPlaceOfBirth",
+    "migrantPopulationByFormerPlaceOfResidence",
+    "migrantPopulationByDurationResidingInCurrentLocation",
+    "migrantPopulationByReason",
+    "foreignBornPopulationByCountryOfBirth"
+  ],
+  "fertility": [
+    "reportedChildrenStatusBySex",
+    "everMarriedFemalePopulationByNumberOfChildrenEverBorn",
+    "childrenEverBornAliveDied",
+    "everMarriedFemaleWithChildrenBornAlive",
+    "childrenBornAlive"
+  ]
+}

@@ -1,0 +1,933 @@
+{
+  "province": "Lumbini Province",
+  "district": "Eastern Rukum",
+  "constituency": 1,
+  "local_levels": [
+    "पुथा उत्तरगंगा गाउँपालिका",
+    "भूमे गाउँपालिका",
+    "सिस्ने गाउँपालिका"
+  ],
+  "election_2079": {
+    "rsp_votes": 0,
+    "rsp_vote_share": 0,
+    "rsp_rank": 0,
+    "rsp_candidate": "",
+    "winner_party": "Maoist",
+    "winner_party_np": "नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)(एकल चुनाव चिन्ह)",
+    "winner_votes": 12262,
+    "winner_name": "पूर्ण बहादुर घर्ति मगर",
+    "total_valid_votes": 19722,
+    "total_candidates": 6,
+    "runner_up_party": "UML",
+    "runner_up_party_np": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+    "runner_up_name": "कैलाश कुमार मल्ल",
+    "runner_up_votes": 5211,
+    "margin_absolute": 7051,
+    "margin_pct": 35.75,
+    "gap_to_winner_abs": 0,
+    "gap_to_winner_pct": 0,
+    "candidates": [
+      {
+        "name": "पूर्ण बहादुर घर्ति मगर",
+        "party": "नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)(एकल चुनाव चिन्ह)",
+        "party_abbrev": "Maoist",
+        "votes": 12262,
+        "rank": 1
+      },
+      {
+        "name": "कैलाश कुमार मल्ल",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "party_abbrev": "UML",
+        "votes": 5211,
+        "rank": 2
+      },
+      {
+        "name": "चन्द्रराज झाक्री",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 896,
+        "rank": 3
+      },
+      {
+        "name": "खिम बहादुर खत्री",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 586,
+        "rank": 4
+      },
+      {
+        "name": "रतन बहादुर बुढा",
+        "party": "मंगोल नेशनल अर्गनाइजेसन",
+        "party_abbrev": "MNO",
+        "votes": 464,
+        "rank": 5
+      },
+      {
+        "name": "बल बहादुर बुढा",
+        "party": "नेश्नलिष्ट पिपल्स पार्टी",
+        "party_abbrev": "नेश्नलिष्ट पिपल्स पार्टी",
+        "votes": 303,
+        "rank": 6
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 34772,
+    "estimated_turnout": 21906,
+    "turnout_rate": 0.63,
+    "win_target": 10423,
+    "rsp_base_votes": 0,
+    "swing_pool": 6392,
+    "votes_needed": 10423,
+    "required_capture_rate": 163.1,
+    "difficulty": "uphill",
+    "enp": 2.2,
+    "rsp_2079_votes": 0,
+    "rsp_2079_share": 0
+  },
+  "total_voters": 34772,
+  "total_male": 17582,
+  "total_female": 17190,
+  "polling_stations": [
+    {
+      "name": "पुथा हिमालय मा.वि. मैकोट",
+      "municipality": "पुथा उत्तरगंगा गाउँपालिका",
+      "ward": "1",
+      "total": 961,
+      "male": 490,
+      "female": 471,
+      "swing_voters": 166,
+      "first_time": 30,
+      "top_community": {
+        "पुन": 411,
+        "मगर": 184,
+        "कामी": 132
+      }
+    },
+    {
+      "name": "जनप्रिय आधारभुत विद्यालय घुम्लिवाङ",
+      "municipality": "पुथा उत्तरगंगा गाउँपालिका",
+      "ward": "10",
+      "total": 267,
+      "male": 136,
+      "female": 131,
+      "swing_voters": 38,
+      "first_time": 13,
+      "top_community": {
+        "वुढा": 76,
+        "मगर": 72,
+        "बुढा": 62
+      }
+    },
+    {
+      "name": "महेन्द्र मा.वि.तकसेरा",
+      "municipality": "पुथा उत्तरगंगा गाउँपालिका",
+      "ward": "10",
+      "total": 1243,
+      "male": 567,
+      "female": 676,
+      "swing_voters": 181,
+      "first_time": 34,
+      "top_community": {
+        "मगर": 255,
+        "बुढा": 252,
+        "वुढा": 206
+      }
+    },
+    {
+      "name": "उत्तरगंगा आ.वि. शेरावालुवा",
+      "municipality": "पुथा उत्तरगंगा गाउँपालिका",
+      "ward": "11",
+      "total": 968,
+      "male": 478,
+      "female": 490,
+      "swing_voters": 196,
+      "first_time": 63,
+      "top_community": {
+        "बुढा": 343,
+        "मगर": 249,
+        "वुढा": 172
+      }
+    },
+    {
+      "name": "जनजागृति आ.वि. दमचन",
+      "municipality": "पुथा उत्तरगंगा गाउँपालिका",
+      "ward": "11",
+      "total": 307,
+      "male": 143,
+      "female": 164,
+      "swing_voters": 56,
+      "first_time": 9,
+      "top_community": {
+        "कामी": 71,
+        "सुनार": 65,
+        "बुढा": 47
+      }
+    },
+    {
+      "name": "पर्वत मा.वि. कोल",
+      "municipality": "पुथा उत्तरगंगा गाउँपालिका",
+      "ward": "12",
+      "total": 1381,
+      "male": 663,
+      "female": 718,
+      "swing_voters": 151,
+      "first_time": 23,
+      "top_community": {
+        "पुन": 438,
+        "बुढा": 287,
+        "कामी": 136
+      }
+    },
+    {
+      "name": "जनजागृति आ.वि. पिपलुटुङ",
+      "municipality": "पुथा उत्तरगंगा गाउँपालिका",
+      "ward": "13",
+      "total": 655,
+      "male": 348,
+      "female": 307,
+      "swing_voters": 100,
+      "first_time": 21,
+      "top_community": {
+        "बुढा": 150,
+        "कामी": 97,
+        "गुरुङ": 87
+      }
+    },
+    {
+      "name": "सिद्धमण्डली मा.वि. राङसी",
+      "municipality": "पुथा उत्तरगंगा गाउँपालिका",
+      "ward": "14",
+      "total": 1126,
+      "male": 583,
+      "female": 543,
+      "swing_voters": 110,
+      "first_time": 29,
+      "top_community": {
+        "कामी": 283,
+        "बुढा": 257,
+        "पुन": 148
+      }
+    },
+    {
+      "name": "आधारभुत विद्यालय हार्दिवाङ",
+      "municipality": "पुथा उत्तरगंगा गाउँपालिका",
+      "ward": "2",
+      "total": 132,
+      "male": 76,
+      "female": 56,
+      "swing_voters": 26,
+      "first_time": 3,
+      "top_community": {
+        "मगर": 37,
+        "पुन": 36,
+        "घर्ती": 16
+      }
+    },
+    {
+      "name": "हिमाल आ.वि. पेल्मा",
+      "municipality": "पुथा उत्तरगंगा गाउँपालिका",
+      "ward": "2",
+      "total": 391,
+      "male": 217,
+      "female": 174,
+      "swing_voters": 65,
+      "first_time": 16,
+      "top_community": {
+        "कामी": 127,
+        "पुन": 65,
+        "मगर": 47
+      }
+    },
+    {
+      "name": "आधारभूत विद्यालय रन्मामैकोट",
+      "municipality": "पुथा उत्तरगंगा गाउँपालिका",
+      "ward": "3",
+      "total": 396,
+      "male": 213,
+      "female": 183,
+      "swing_voters": 66,
+      "first_time": 10,
+      "top_community": {
+        "बुढा": 192,
+        "कामी": 85,
+        "मगर": 41
+      }
+    },
+    {
+      "name": "दीपज्योती आधारभूत विद्यालय अर्जल",
+      "municipality": "पुथा उत्तरगंगा गाउँपालिका",
+      "ward": "4",
+      "total": 487,
+      "male": 268,
+      "female": 219,
+      "swing_voters": 94,
+      "first_time": 13,
+      "top_community": {
+        "पुन": 135,
+        "कामी": 111,
+        "बुढा": 80
+      }
+    },
+    {
+      "name": "जनता आधारभुत विद्यालय काजरजंङ्ग",
+      "municipality": "पुथा उत्तरगंगा गाउँपालिका",
+      "ward": "5",
+      "total": 122,
+      "male": 67,
+      "female": 55,
+      "swing_voters": 22,
+      "first_time": 8,
+      "top_community": {
+        "मगर": 37,
+        "घर्ती": 21,
+        "बुढा": 17
+      }
+    },
+    {
+      "name": "देउराली मा. बि. को प्रा.बि.भवन हुकाम",
+      "municipality": "पुथा उत्तरगंगा गाउँपालिका",
+      "ward": "5",
+      "total": 748,
+      "male": 403,
+      "female": 345,
+      "swing_voters": 114,
+      "first_time": 21,
+      "top_community": {
+        "कामी": 148,
+        "मगर": 122,
+        "घर्ती": 95
+      }
+    },
+    {
+      "name": "जनजागृति आधारभूत विद्यालय मयाङ",
+      "municipality": "पुथा उत्तरगंगा गाउँपालिका",
+      "ward": "6",
+      "total": 367,
+      "male": 205,
+      "female": 162,
+      "swing_voters": 61,
+      "first_time": 24,
+      "top_community": {
+        "सेन": 98,
+        "रोका": 46,
+        "सुनार": 36
+      }
+    },
+    {
+      "name": "जनज्योती मा.वि. जाङ्ग",
+      "municipality": "पुथा उत्तरगंगा गाउँपालिका",
+      "ward": "7",
+      "total": 314,
+      "male": 168,
+      "female": 146,
+      "swing_voters": 47,
+      "first_time": 12,
+      "top_community": {
+        "बुढा": 63,
+        "घर्ती": 42,
+        "पुन": 41
+      }
+    },
+    {
+      "name": "सानीभेरी आ.वि. खारखोला",
+      "municipality": "पुथा उत्तरगंगा गाउँपालिका",
+      "ward": "7",
+      "total": 164,
+      "male": 77,
+      "female": 87,
+      "swing_voters": 30,
+      "first_time": 10,
+      "top_community": {
+        "घर्ती": 35,
+        "बुढा": 31,
+        "पुन": 24
+      }
+    },
+    {
+      "name": "जनसहयोग मा. बि. रिवा‌ङचौर",
+      "municipality": "पुथा उत्तरगंगा गाउँपालिका",
+      "ward": "8",
+      "total": 856,
+      "male": 430,
+      "female": 426,
+      "swing_voters": 177,
+      "first_time": 42,
+      "top_community": {
+        "मल्ल": 273,
+        "सेन": 86,
+        "बुढा": 84
+      }
+    },
+    {
+      "name": "आदर्श मा. बि. खारावाङ",
+      "municipality": "पुथा उत्तरगंगा गाउँपालिका",
+      "ward": "9",
+      "total": 611,
+      "male": 322,
+      "female": 289,
+      "swing_voters": 109,
+      "first_time": 24,
+      "top_community": {
+        "रोका": 204,
+        "कामी": 95,
+        "मगर": 40
+      }
+    },
+    {
+      "name": "सिद्दचौर मा.वि.लुकुम",
+      "municipality": "भूमे गाउँपालिका",
+      "ward": "1",
+      "total": 1478,
+      "male": 749,
+      "female": 729,
+      "swing_voters": 236,
+      "first_time": 35,
+      "top_community": {
+        "पुन": 406,
+        "घर्ति": 188,
+        "घर्ती": 175
+      }
+    },
+    {
+      "name": "त्रिवेणी मा.वि. काक्री",
+      "municipality": "भूमे गाउँपालिका",
+      "ward": "2",
+      "total": 1421,
+      "male": 730,
+      "female": 691,
+      "swing_voters": 200,
+      "first_time": 31,
+      "top_community": {
+        "बुढा": 280,
+        "वुढा": 271,
+        "पुन": 267
+      }
+    },
+    {
+      "name": "शहिद शुक्र मा.वि.सिमा",
+      "municipality": "भूमे गाउँपालिका",
+      "ward": "3",
+      "total": 1616,
+      "male": 794,
+      "female": 822,
+      "swing_voters": 205,
+      "first_time": 36,
+      "top_community": {
+        "सुनार": 358,
+        "पुन": 250,
+        "रोका": 239
+      }
+    },
+    {
+      "name": "जनशक्ति मा.बि. काँडा",
+      "municipality": "भूमे गाउँपालिका",
+      "ward": "4",
+      "total": 772,
+      "male": 389,
+      "female": 383,
+      "swing_voters": 103,
+      "first_time": 24,
+      "top_community": {
+        "बुढा": 333,
+        "मगर": 130,
+        "कामी": 107
+      }
+    },
+    {
+      "name": "जनता आ.वि. शेरावाङ",
+      "municipality": "भूमे गाउँपालिका",
+      "ward": "5",
+      "total": 924,
+      "male": 470,
+      "female": 454,
+      "swing_voters": 123,
+      "first_time": 28,
+      "top_community": {
+        "बुढा": 355,
+        "मगर": 124,
+        "कामी": 95
+      }
+    },
+    {
+      "name": "जनजागृति मा.वि.महत",
+      "municipality": "भूमे गाउँपालिका",
+      "ward": "6",
+      "total": 700,
+      "male": 348,
+      "female": 352,
+      "swing_voters": 119,
+      "first_time": 23,
+      "top_community": {
+        "वुढा": 189,
+        "बुढा": 185,
+        "मगर": 111
+      }
+    },
+    {
+      "name": "बालविकास आ.वि. नाखे",
+      "municipality": "भूमे गाउँपालिका",
+      "ward": "6",
+      "total": 409,
+      "male": 211,
+      "female": 198,
+      "swing_voters": 61,
+      "first_time": 5,
+      "top_community": {
+        "रोका": 176,
+        "ओली": 72,
+        "वली": 46
+      }
+    },
+    {
+      "name": "छेल्लोफाल्ने आ.वि. गुनाम",
+      "municipality": "भूमे गाउँपालिका",
+      "ward": "7",
+      "total": 331,
+      "male": 180,
+      "female": 151,
+      "swing_voters": 46,
+      "first_time": 10,
+      "top_community": {
+        "बुढा": 74,
+        "पुन": 34,
+        "श्रेष्ठ": 30
+      }
+    },
+    {
+      "name": "जनज्योति आ.वि. धर्मशाला",
+      "municipality": "भूमे गाउँपालिका",
+      "ward": "7",
+      "total": 542,
+      "male": 300,
+      "female": 242,
+      "swing_voters": 79,
+      "first_time": 14,
+      "top_community": {
+        "रोका": 187,
+        "मगर": 73,
+        "बुढा": 73
+      }
+    },
+    {
+      "name": "नेपाल राष्ट्रिय आ.वि. भोल्टिसिमलचौर",
+      "municipality": "भूमे गाउँपालिका",
+      "ward": "8",
+      "total": 888,
+      "male": 457,
+      "female": 431,
+      "swing_voters": 153,
+      "first_time": 41,
+      "top_community": {
+        "रोका": 197,
+        "बुढा": 121,
+        "मगर": 74
+      }
+    },
+    {
+      "name": "मा.वि. कुचिवाङ",
+      "municipality": "भूमे गाउँपालिका",
+      "ward": "8",
+      "total": 607,
+      "male": 326,
+      "female": 281,
+      "swing_voters": 93,
+      "first_time": 9,
+      "top_community": {
+        "रोका": 174,
+        "बुढा": 87,
+        "कामी": 72
+      }
+    },
+    {
+      "name": "आधारभुत विद्यालय सिमचौर",
+      "municipality": "भूमे गाउँपालिका",
+      "ward": "9",
+      "total": 338,
+      "male": 170,
+      "female": 168,
+      "swing_voters": 26,
+      "first_time": 6,
+      "top_community": {
+        "पुन": 205,
+        "रोका": 56,
+        "बुढा": 24
+      }
+    },
+    {
+      "name": "ने.रा.मा.वि. चुनवाङ",
+      "municipality": "भूमे गाउँपालिका",
+      "ward": "9",
+      "total": 1639,
+      "male": 795,
+      "female": 844,
+      "swing_voters": 256,
+      "first_time": 50,
+      "top_community": {
+        "पुन": 486,
+        "मगर": 156,
+        "ओली": 92
+      }
+    },
+    {
+      "name": "साविकको गा.वि.स. भवन पाखापानी",
+      "municipality": "सिस्ने गाउँपालिका",
+      "ward": "1",
+      "total": 980,
+      "male": 547,
+      "female": 433,
+      "swing_voters": 100,
+      "first_time": 27,
+      "top_community": {
+        "बुढा": 760,
+        "वुढा": 143,
+        "कामी": 15
+      }
+    },
+    {
+      "name": "नवज्योति आ.वि. खरिबोट",
+      "municipality": "सिस्ने गाउँपालिका",
+      "ward": "2",
+      "total": 643,
+      "male": 337,
+      "female": 306,
+      "swing_voters": 93,
+      "first_time": 24,
+      "top_community": {
+        "पुन": 95,
+        "खड्का": 84,
+        "मगर": 76
+      }
+    },
+    {
+      "name": "हिमालय मा.वि. नायगाढ",
+      "municipality": "सिस्ने गाउँपालिका",
+      "ward": "2",
+      "total": 455,
+      "male": 223,
+      "female": 232,
+      "swing_voters": 69,
+      "first_time": 26,
+      "top_community": {
+        "खड्का": 61,
+        "कामी": 41,
+        "मगर": 35
+      }
+    },
+    {
+      "name": "जनता मा.वि. पोखरा",
+      "municipality": "सिस्ने गाउँपालिका",
+      "ward": "3",
+      "total": 1397,
+      "male": 681,
+      "female": 716,
+      "swing_voters": 275,
+      "first_time": 125,
+      "top_community": {
+        "खड्का": 529,
+        "खत्री": 221,
+        "खड्‍का": 94
+      }
+    },
+    {
+      "name": "आ.वि. नयाँढाका",
+      "municipality": "सिस्ने गाउँपालिका",
+      "ward": "4",
+      "total": 1052,
+      "male": 521,
+      "female": 531,
+      "swing_voters": 134,
+      "first_time": 42,
+      "top_community": {
+        "घर्ती": 125,
+        "बुढा": 105,
+        "खड्का": 90
+      }
+    },
+    {
+      "name": "आधारभुत विद्यालय झाक्रिपोले",
+      "municipality": "सिस्ने गाउँपालिका",
+      "ward": "4",
+      "total": 582,
+      "male": 314,
+      "female": 268,
+      "swing_voters": 85,
+      "first_time": 28,
+      "top_community": {
+        "घर्ती": 136,
+        "बुढा": 116,
+        "पुन": 93
+      }
+    },
+    {
+      "name": "रुक्मिनी मा. बि. रुकुमकोट",
+      "municipality": "सिस्ने गाउँपालिका",
+      "ward": "5",
+      "total": 2257,
+      "male": 1096,
+      "female": 1161,
+      "swing_voters": 276,
+      "first_time": 72,
+      "top_community": {
+        "शाह": 205,
+        "थापा": 187,
+        "शाही": 119
+      }
+    },
+    {
+      "name": "जनता आ.वि. खोपिचार",
+      "municipality": "सिस्ने गाउँपालिका",
+      "ward": "6",
+      "total": 393,
+      "male": 207,
+      "female": 186,
+      "swing_voters": 64,
+      "first_time": 28,
+      "top_community": {
+        "बुढा": 102,
+        "वुढा": 83,
+        "मगर": 48
+      }
+    },
+    {
+      "name": "त्रिभुवन जनता मा.बि. छिप्रीदह",
+      "municipality": "सिस्ने गाउँपालिका",
+      "ward": "6",
+      "total": 1399,
+      "male": 686,
+      "female": 713,
+      "swing_voters": 192,
+      "first_time": 53,
+      "top_community": {
+        "गौतम": 146,
+        "मल्ल": 112,
+        "बुढाथोकी": 100
+      }
+    },
+    {
+      "name": "आ.वि. नाथिगाड",
+      "municipality": "सिस्ने गाउँपालिका",
+      "ward": "7",
+      "total": 356,
+      "male": 173,
+      "female": 183,
+      "swing_voters": 54,
+      "first_time": 5,
+      "top_community": {
+        "रावत": 68,
+        "बुढा": 62,
+        "रेउले": 33
+      }
+    },
+    {
+      "name": "जनसेवा आ.वि. सान्चौर",
+      "municipality": "सिस्ने गाउँपालिका",
+      "ward": "7",
+      "total": 620,
+      "male": 282,
+      "female": 338,
+      "swing_voters": 96,
+      "first_time": 16,
+      "top_community": {
+        "बुढा": 125,
+        "पुन": 80,
+        "कवर": 49
+      }
+    },
+    {
+      "name": "साविकको गा.वि.स.भवन स्यालापाखा",
+      "municipality": "सिस्ने गाउँपालिका",
+      "ward": "8",
+      "total": 1477,
+      "male": 742,
+      "female": 735,
+      "swing_voters": 238,
+      "first_time": 44,
+      "top_community": {
+        "पुन": 255,
+        "सार्की": 147,
+        "रावल": 129
+      }
+    }
+  ],
+  "rsp_members": {
+    "total": 148,
+    "members": []
+  },
+  "swing_voters": 5185,
+  "female_ratio": 49.4,
+  "first_time_voters": 1207,
+  "top_communities": {
+    "बुढा": 4667,
+    "पुन": 3469,
+    "मगर": 1911,
+    "कामी": 1615,
+    "रोका": 1279,
+    "वुढा": 1140,
+    "खड्का": 764,
+    "घर्ती": 645,
+    "सुनार": 459,
+    "मल्ल": 385,
+    "खत्री": 221,
+    "शाह": 205,
+    "घर्ति": 188,
+    "थापा": 187,
+    "सेन": 184,
+    "ओली": 164,
+    "सार्की": 147,
+    "गौतम": 146,
+    "रावल": 129,
+    "शाही": 119
+  },
+  "age_distribution": {
+    "36-50": 11043,
+    "26-35": 8140,
+    "51-65": 7811,
+    "65+": 4722,
+    "18-25": 3056
+  },
+  "average_age": 45.5,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Magar": 28036,
+      "Kshetri": 11377,
+      "Bishwokarma": 9499,
+      "Thakuri": 2453,
+      "Pariyar": 2117,
+      "Brahman - Hill": 856,
+      "Gurung": 679,
+      "Mijar": 359,
+      "Sunuwar": 343,
+      "Newa: (Newar)": 309,
+      "Chhantyal/Chhantel": 95,
+      "Thakali": 89,
+      "Sanyasi/Dasnami": 83,
+      "Others": 68
+    },
+    "religion": {
+      "hindu": 44771,
+      "prakriti": 9440,
+      "christian": 1967,
+      "bouddha": 490,
+      "kirat": 2,
+      "islam": 1,
+      "bon": 0,
+      "jain": 0,
+      "bahai": 0,
+      "sikha": 0
+    },
+    "mother_tongue": {
+      "Nepali": 35723,
+      "Magar Kham": 18091,
+      "Magar Dhut": 1803,
+      "Khash": 658,
+      "Bhojpuri": 178,
+      "Gurung": 70,
+      "Others": 57,
+      "Chhantyal": 31,
+      "Hayu/Vayu": 24,
+      "Avadhi": 23,
+      "Tharu": 13
+    },
+    "literacy": {
+      "read_write": 36399,
+      "read_only": 165,
+      "cannot_read_write": 14468,
+      "total": 51059
+    },
+    "marital_status": {
+      "never_married": 15164,
+      "married": 27475,
+      "widow": 2209,
+      "divorced": 111,
+      "separated": 242
+    },
+    "total_ethnic_groups": 14,
+    "census_population": 56786,
+    "census_pop_male": 27516,
+    "census_pop_female": 29270
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 19964,
+    "total_parties": 47,
+    "winner_party": "Maoist",
+    "winner_party_np": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+    "winner_votes": 8271,
+    "rsp_votes": 466,
+    "rsp_vote_share": 2.33,
+    "rsp_rank": 4,
+    "rsp_gap_to_winner": 7805,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 8271,
+        "vote_share": 41.43
+      },
+      {
+        "rank": 2,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 5692,
+        "vote_share": 28.51
+      },
+      {
+        "rank": 3,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 3659,
+        "vote_share": 18.33
+      },
+      {
+        "rank": 4,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 466,
+        "vote_share": 2.33
+      },
+      {
+        "rank": 5,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 428,
+        "vote_share": 2.14
+      },
+      {
+        "rank": 6,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 375,
+        "vote_share": 1.88
+      },
+      {
+        "rank": 7,
+        "party": "नेपाल कम्युनिष्ट पार्टी(मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 172,
+        "vote_share": 0.86
+      },
+      {
+        "rank": 8,
+        "party": "मंगोल नेशनल अर्गनाइजेशन",
+        "party_abbrev": "MNO",
+        "votes": 126,
+        "vote_share": 0.63
+      },
+      {
+        "rank": 9,
+        "party": "राष्ट्रिय जनमोर्चा",
+        "party_abbrev": "RJM",
+        "votes": 106,
+        "vote_share": 0.53
+      },
+      {
+        "rank": 10,
+        "party": "मितेरी पार्टी नेपाल",
+        "party_abbrev": "मितेरी पार्टी नेपाल",
+        "votes": 104,
+        "vote_share": 0.52
+      }
+    ]
+  }
+}

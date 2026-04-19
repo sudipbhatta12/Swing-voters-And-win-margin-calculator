@@ -1,0 +1,952 @@
+{
+  "province": "Bagmati Province",
+  "district": "Kathmandu",
+  "constituency": 4,
+  "local_levels": [
+    "काठमाडौँ महानगरपालिका",
+    "बुढानिलकण्ठ नगरपालिका"
+  ],
+  "rsp_members": {
+    "total": 1076,
+    "members": []
+  },
+  "election_2079": {
+    "margin_absolute": 7447,
+    "margin_pct": 16.91,
+    "winner_party": "NC",
+    "runner_up_party": "UML",
+    "winner_party_np": "नेपाली काँग्रेस",
+    "runner_up_party_np": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+    "rsp_votes": 0,
+    "rsp_vote_share": 0,
+    "rsp_rank": 0,
+    "rsp_candidate": "",
+    "winner_votes": 21302,
+    "winner_name": "गगन कुमार थापा",
+    "total_valid_votes": 44039,
+    "total_candidates": 31,
+    "runner_up_name": "राजन भट्टराई",
+    "runner_up_votes": 13855,
+    "gap_to_winner_abs": 0,
+    "gap_to_winner_pct": 0,
+    "candidates": [
+      {
+        "name": "गगन कुमार थापा",
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 21302,
+        "rank": 1
+      },
+      {
+        "name": "राजन भट्टराई",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "party_abbrev": "UML",
+        "votes": 13855,
+        "rank": 2
+      },
+      {
+        "name": "डा ठाकुर मोहन श्रेष्ठ",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 4050,
+        "rank": 3
+      },
+      {
+        "name": "अर्जुन कुमार प्रसाई",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 2308,
+        "rank": 4
+      },
+      {
+        "name": "अर्चन शम्शेर राणा",
+        "party": "हाम्रो नेपाली पार्टी",
+        "party_abbrev": "HNP",
+        "votes": 1214,
+        "rank": 5
+      },
+      {
+        "name": "शिबेन्द्र के.सी.",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 231,
+        "rank": 6
+      },
+      {
+        "name": "रमेश डंगोल",
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "नेपाल मजदुर किसान पार्टी",
+        "votes": 151,
+        "rank": 7
+      },
+      {
+        "name": "काजी बहादुर कार्की",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 151,
+        "rank": 8
+      },
+      {
+        "name": "हेम बहादुर बोम्जन",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 116,
+        "rank": 9
+      },
+      {
+        "name": "दिपक कुमार पोखरेल",
+        "party": "नेपालका लागि नेपाली पार्टी",
+        "party_abbrev": "NLP",
+        "votes": 115,
+        "rank": 10
+      },
+      {
+        "name": "श्याम बाबु गौतम",
+        "party": "पुनर्जागरण पार्टी नेपाल",
+        "party_abbrev": "पुनर्जागरण पार्टी नेपाल",
+        "votes": 73,
+        "rank": 11
+      },
+      {
+        "name": "रुद्र प्रसाद पौडेल",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 73,
+        "rank": 12
+      },
+      {
+        "name": "कृष्ण कुमार तामाङ्ग",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 56,
+        "rank": 13
+      },
+      {
+        "name": "लिला माया पौडेल",
+        "party": "नेपाल कम्युनिष्ट पार्टी (मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 41,
+        "rank": 14
+      },
+      {
+        "name": "नवराज भण्डारी",
+        "party": "एकीकृत शक्ति नेपाल",
+        "party_abbrev": "एकीकृत शक्ति नेपाल",
+        "votes": 40,
+        "rank": 15
+      },
+      {
+        "name": "नुम नाथ प्याकुरेल",
+        "party": "मौलिक जरोकिलो पार्टी",
+        "party_abbrev": "मौलिक जरोकिलो पार्टी",
+        "votes": 36,
+        "rank": 16
+      },
+      {
+        "name": "ध्रुब राज गिरी",
+        "party": "आमूल परिवर्तन मसिहा पार्टी नेपाल",
+        "party_abbrev": "आमूल परिवर्तन मसिहा पार्टी नेप",
+        "votes": 30,
+        "rank": 17
+      },
+      {
+        "name": "चेत बहादुर आले",
+        "party": "राष्ट्रिय जनमुक्ति पार्टी",
+        "party_abbrev": "RJP",
+        "votes": 28,
+        "rank": 18
+      },
+      {
+        "name": "लाल कुमारी थापा राना",
+        "party": "मंगोल नेशनल अर्गनाइजेसन",
+        "party_abbrev": "MNO",
+        "votes": 26,
+        "rank": 19
+      },
+      {
+        "name": "राजेश भारती",
+        "party": "मितेरी पार्टी नेपाल",
+        "party_abbrev": "मितेरी पार्टी नेपाल",
+        "votes": 22,
+        "rank": 20
+      },
+      {
+        "name": "खुर हरी पुडासैनी",
+        "party": "जनसमाजवादी पार्टी नेपाल",
+        "party_abbrev": "JanaSam",
+        "votes": 22,
+        "rank": 21
+      },
+      {
+        "name": "पिकेश परियार",
+        "party": "संघीय लोकतान्त्रिक राष्ट्रिय मञ्च",
+        "party_abbrev": "SLRM",
+        "votes": 21,
+        "rank": 22
+      },
+      {
+        "name": "थर्क बहादुर बस्नेत",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 18,
+        "rank": 23
+      },
+      {
+        "name": "रोशन वर्मा",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 14,
+        "rank": 24
+      },
+      {
+        "name": "श्‍याम राज भेटवाल",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 14,
+        "rank": 25
+      },
+      {
+        "name": "भानु कुमार खड्का",
+        "party": "लोकतान्त्रिक समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "LSP",
+        "votes": 13,
+        "rank": 26
+      },
+      {
+        "name": "नवराज थापा",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 7,
+        "rank": 27
+      },
+      {
+        "name": "दिनेश चौलागाँई",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 6,
+        "rank": 28
+      },
+      {
+        "name": "रोहित डंगोल",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 3,
+        "rank": 29
+      },
+      {
+        "name": "रविन्द्र देव ढकाल",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 2,
+        "rank": 30
+      },
+      {
+        "name": "महेश्‍वर के सी",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 1,
+        "rank": 31
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 76141,
+    "estimated_turnout": 49492,
+    "turnout_rate": 0.65,
+    "win_target": 18107,
+    "rsp_base_votes": 0,
+    "swing_pool": 11301,
+    "votes_needed": 18107,
+    "required_capture_rate": 160.2,
+    "difficulty": "uphill",
+    "enp": 2.9,
+    "rsp_2079_votes": 0,
+    "rsp_2079_share": 0
+  },
+  "total_voters": 76141,
+  "total_male": 36542,
+  "total_female": 39599,
+  "polling_stations": [
+    {
+      "name": "नक्साल भगवती मन्द्रिर,नक्साल",
+      "municipality": "काठमाडौँ महानगरपालिका",
+      "ward": "1",
+      "total": 1474,
+      "male": 709,
+      "female": 765,
+      "swing_voters": 200,
+      "first_time": 48,
+      "top_community": {
+        "श्रेष्‍ठ": 105,
+        "अग्रवाल": 69,
+        "श्रेष्ठ": 54
+      }
+    },
+    {
+      "name": "नन्दीकेशर वहाल,नक्साल",
+      "municipality": "काठमाडौँ महानगरपालिका",
+      "ward": "1",
+      "total": 2077,
+      "male": 982,
+      "female": 1095,
+      "swing_voters": 202,
+      "first_time": 48,
+      "top_community": {
+        "श्रेष्ठ": 255,
+        "महर्जन": 168,
+        "मानन्धर": 130
+      }
+    },
+    {
+      "name": "हिटीपोखरी नारायण मन्द्रिर",
+      "municipality": "काठमाडौँ महानगरपालिका",
+      "ward": "1",
+      "total": 683,
+      "male": 335,
+      "female": 348,
+      "swing_voters": 62,
+      "first_time": 17,
+      "top_community": {
+        "श्रेष्‍ठ": 92,
+        "थापा": 47,
+        "शाक्य": 39
+      }
+    },
+    {
+      "name": "चारखाल केन्द्र,डिल्लीबजार",
+      "municipality": "काठमाडौँ महानगरपालिका",
+      "ward": "30",
+      "total": 1837,
+      "male": 876,
+      "female": 961,
+      "swing_voters": 173,
+      "first_time": 43,
+      "top_community": {
+        "श्रेष्‍ठ": 120,
+        "के.सी.": 91,
+        "पाण्‍डे": 68
+      }
+    },
+    {
+      "name": "नारायणाचौर,ज्ञानेश्वर",
+      "municipality": "काठमाडौँ महानगरपालिका",
+      "ward": "30",
+      "total": 1718,
+      "male": 807,
+      "female": 911,
+      "swing_voters": 161,
+      "first_time": 49,
+      "top_community": {
+        "खड्गी": 135,
+        "श्रेष्‍ठ": 104,
+        "पाण्‍डे": 65
+      }
+    },
+    {
+      "name": "मैतीदेवी मन्द्रिर,पश्चिम धर्मशाला",
+      "municipality": "काठमाडौँ महानगरपालिका",
+      "ward": "30",
+      "total": 1586,
+      "male": 738,
+      "female": 848,
+      "swing_voters": 162,
+      "first_time": 42,
+      "top_community": {
+        "श्रेष्‍ठ": 131,
+        "खड्गी": 87,
+        "महर्जन": 50
+      }
+    },
+    {
+      "name": "मैतीदेवी मन्द्रिर,पुर्व मयूरकुण्ड",
+      "municipality": "काठमाडौँ महानगरपालिका",
+      "ward": "30",
+      "total": 1867,
+      "male": 896,
+      "female": 971,
+      "swing_voters": 184,
+      "first_time": 64,
+      "top_community": {
+        "श्रेष्‍ठ": 151,
+        "महर्जन": 131,
+        "खड्गी": 66
+      }
+    },
+    {
+      "name": "शहिद स्मारक मा.वि.,शहिद मार्ग",
+      "municipality": "काठमाडौँ महानगरपालिका",
+      "ward": "30",
+      "total": 1692,
+      "male": 786,
+      "female": 906,
+      "swing_voters": 145,
+      "first_time": 40,
+      "top_community": {
+        "श्रेष्‍ठ": 172,
+        "महर्जन": 98,
+        "थापा": 74
+      }
+    },
+    {
+      "name": "आइडिएल स्कुल,मैजुबहाल",
+      "municipality": "काठमाडौँ महानगरपालिका",
+      "ward": "7",
+      "total": 1995,
+      "male": 949,
+      "female": 1046,
+      "swing_voters": 203,
+      "first_time": 44,
+      "top_community": {
+        "श्रेष्‍ठ": 124,
+        "शर्मा": 70,
+        "अधिकारी": 68
+      }
+    },
+    {
+      "name": "गणेशस्थान चौर,विनायक टोल",
+      "municipality": "काठमाडौँ महानगरपालिका",
+      "ward": "7",
+      "total": 2542,
+      "male": 1214,
+      "female": 1328,
+      "swing_voters": 279,
+      "first_time": 83,
+      "top_community": {
+        "श्रेष्ठ": 216,
+        "श्रेष्‍ठ": 84,
+        "भट्टराई": 75
+      }
+    },
+    {
+      "name": "पशुपति क्याम्पस, चावहिल",
+      "municipality": "काठमाडौँ महानगरपालिका",
+      "ward": "7",
+      "total": 2161,
+      "male": 1060,
+      "female": 1101,
+      "swing_voters": 248,
+      "first_time": 66,
+      "top_community": {
+        "शाक्य": 110,
+        "डंगोल": 101,
+        "महर्जन": 94
+      }
+    },
+    {
+      "name": "पशुपति मित्र मावि,चावहिल",
+      "municipality": "काठमाडौँ महानगरपालिका",
+      "ward": "7",
+      "total": 1897,
+      "male": 934,
+      "female": 963,
+      "swing_voters": 205,
+      "first_time": 55,
+      "top_community": {
+        "श्रेष्ठ": 279,
+        "मानन्धर": 66,
+        "डंगोल": 58
+      }
+    },
+    {
+      "name": "बाल ब्यवसायी केन्द्र माध्यामिक विद्यालय,सिफल",
+      "municipality": "काठमाडौँ महानगरपालिका",
+      "ward": "7",
+      "total": 952,
+      "male": 455,
+      "female": 497,
+      "swing_voters": 70,
+      "first_time": 21,
+      "top_community": {
+        "महर्जन": 56,
+        "थापा": 51,
+        "श्रेष्‍ठ": 44
+      }
+    },
+    {
+      "name": "वडा समिति सात,मित्रपार्क",
+      "municipality": "काठमाडौँ महानगरपालिका",
+      "ward": "7",
+      "total": 1863,
+      "male": 902,
+      "female": 961,
+      "swing_voters": 179,
+      "first_time": 54,
+      "top_community": {
+        "श्रेष्ठ": 156,
+        "शाही": 84,
+        "खड्गे": 66
+      }
+    },
+    {
+      "name": "श्रम राष्ट्रिय मावि,कुमारीगाल",
+      "municipality": "काठमाडौँ महानगरपालिका",
+      "ward": "7",
+      "total": 2011,
+      "male": 954,
+      "female": 1057,
+      "swing_voters": 195,
+      "first_time": 41,
+      "top_community": {
+        "श्रेष्ठ": 122,
+        "अधिकारी": 67,
+        "थापा": 54
+      }
+    },
+    {
+      "name": "सामुदायिक भवन,मैजुवहाल",
+      "municipality": "काठमाडौँ महानगरपालिका",
+      "ward": "7",
+      "total": 1492,
+      "male": 684,
+      "female": 808,
+      "swing_voters": 143,
+      "first_time": 43,
+      "top_community": {
+        "गुरुङ्ग": 83,
+        "श्रेष्‍ठ": 73,
+        "भट्टराई": 69
+      }
+    },
+    {
+      "name": "हिमालय बिद्या मन्द्रिर,सिफल",
+      "municipality": "काठमाडौँ महानगरपालिका",
+      "ward": "7",
+      "total": 1360,
+      "male": 657,
+      "female": 703,
+      "swing_voters": 120,
+      "first_time": 22,
+      "top_community": {
+        "गुरुङ": 99,
+        "अधिकारी": 64,
+        "श्रेष्ठ": 61
+      }
+    },
+    {
+      "name": "बागमती सभ्यता एकीकृत विकास समिति, गुह्येश्वरी",
+      "municipality": "काठमाडौँ महानगरपालिका",
+      "ward": "8",
+      "total": 1423,
+      "male": 690,
+      "female": 733,
+      "swing_voters": 194,
+      "first_time": 68,
+      "top_community": {
+        "श्रेष्‍ठ": 86,
+        "पौडेल": 65,
+        "अधिकारी": 51
+      }
+    },
+    {
+      "name": "वेद बिद्याश्रम,गौशाला",
+      "municipality": "काठमाडौँ महानगरपालिका",
+      "ward": "8",
+      "total": 3222,
+      "male": 1549,
+      "female": 1673,
+      "swing_voters": 336,
+      "first_time": 86,
+      "top_community": {
+        "संगत": 264,
+        "डंगोल": 239,
+        "श्रेष्ठ": 194
+      }
+    },
+    {
+      "name": "शारदा उमावि,हरिजनटोल",
+      "municipality": "काठमाडौँ महानगरपालिका",
+      "ward": "8",
+      "total": 1376,
+      "male": 658,
+      "female": 718,
+      "swing_voters": 163,
+      "first_time": 35,
+      "top_community": {
+        "पोडे": 241,
+        "देउला": 204,
+        "श्रेष्ठ": 67
+      }
+    },
+    {
+      "name": "जय भद्रकाली माध्यामिक विद्यालय, चपली",
+      "municipality": "बुढानिलकण्ठ नगरपालिका",
+      "ward": "1",
+      "total": 2426,
+      "male": 1123,
+      "female": 1303,
+      "swing_voters": 364,
+      "first_time": 73,
+      "top_community": {
+        "लामा": 461,
+        "तामाङ": 139,
+        "तामाङ्ग": 116
+      }
+    },
+    {
+      "name": "नेपाल चार्टर स्कूल आ.वि.",
+      "municipality": "बुढानिलकण्ठ नगरपालिका",
+      "ward": "10",
+      "total": 3863,
+      "male": 1852,
+      "female": 2011,
+      "swing_voters": 293,
+      "first_time": 80,
+      "top_community": {
+        "श्रेष्‍ठ": 148,
+        "थापा": 141,
+        "अधिकारी": 126
+      }
+    },
+    {
+      "name": "बालउद्धार मा.वि. ,कपन",
+      "municipality": "बुढानिलकण्ठ नगरपालिका",
+      "ward": "10",
+      "total": 5355,
+      "male": 2599,
+      "female": 2756,
+      "swing_voters": 817,
+      "first_time": 226,
+      "top_community": {
+        "श्रेष्‍ठ": 205,
+        "अधिकारी": 183,
+        "श्रेष्ठ": 169
+      }
+    },
+    {
+      "name": "ग्राम शिक्षा मा.वि. कपन",
+      "municipality": "बुढानिलकण्ठ नगरपालिका",
+      "ward": "11",
+      "total": 3727,
+      "male": 1828,
+      "female": 1899,
+      "swing_voters": 514,
+      "first_time": 131,
+      "top_community": {
+        "खड्का": 365,
+        "अधिकारी": 230,
+        "खत्री": 149
+      }
+    },
+    {
+      "name": "यज्ञमति माध्यमिक विद्यालय ,पैयाटार",
+      "municipality": "बुढानिलकण्ठ नगरपालिका",
+      "ward": "11",
+      "total": 2048,
+      "male": 1017,
+      "female": 1031,
+      "swing_voters": 253,
+      "first_time": 72,
+      "top_community": {
+        "लामा": 142,
+        "खड्का": 139,
+        "पौडेल": 129
+      }
+    },
+    {
+      "name": "उसु डोजा क्वान फैका कपन",
+      "municipality": "बुढानिलकण्ठ नगरपालिका",
+      "ward": "12",
+      "total": 5418,
+      "male": 2596,
+      "female": 2822,
+      "swing_voters": 622,
+      "first_time": 164,
+      "top_community": {
+        "श्रेष्‍ठ": 203,
+        "शेर्पा": 184,
+        "अधिकारी": 182
+      }
+    },
+    {
+      "name": "जनउद्धार माध्यमिक विद्यालय चुनिखेल",
+      "municipality": "बुढानिलकण्ठ नगरपालिका",
+      "ward": "13",
+      "total": 1335,
+      "male": 647,
+      "female": 688,
+      "swing_voters": 241,
+      "first_time": 65,
+      "top_community": {
+        "श्रेष्ठ": 473,
+        "श्रेष्‍ठ": 290,
+        "नगरकोटी": 116
+      }
+    },
+    {
+      "name": "नौलिन माध्यमिक विद्यालय, नयाँ भवन",
+      "municipality": "बुढानिलकण्ठ नगरपालिका",
+      "ward": "13",
+      "total": 2912,
+      "male": 1437,
+      "female": 1475,
+      "swing_voters": 508,
+      "first_time": 105,
+      "top_community": {
+        "श्रेष्ठ": 1368,
+        "श्रेष्‍ठ": 620,
+        "नगरकोटी": 199
+      }
+    },
+    {
+      "name": "उपस्वास्थ्य चौकी, चपली",
+      "municipality": "बुढानिलकण्ठ नगरपालिका",
+      "ward": "2",
+      "total": 1625,
+      "male": 805,
+      "female": 820,
+      "swing_voters": 280,
+      "first_time": 76,
+      "top_community": {
+        "श्रेष्ठ": 244,
+        "श्रेष्‍ठ": 153,
+        "लामा": 135
+      }
+    },
+    {
+      "name": "साविक गा.वि.स. भवन, चपली",
+      "municipality": "बुढानिलकण्ठ नगरपालिका",
+      "ward": "2",
+      "total": 2575,
+      "male": 1206,
+      "female": 1369,
+      "swing_voters": 358,
+      "first_time": 75,
+      "top_community": {
+        "राई": 145,
+        "थापा": 142,
+        "श्रेष्ठ": 128
+      }
+    },
+    {
+      "name": "जगन्नाथ मन्दिर परिसर",
+      "municipality": "बुढानिलकण्ठ नगरपालिका",
+      "ward": "8",
+      "total": 3269,
+      "male": 1561,
+      "female": 1708,
+      "swing_voters": 416,
+      "first_time": 103,
+      "top_community": {
+        "खड्का": 258,
+        "थापा": 244,
+        "अधिकारी": 168
+      }
+    },
+    {
+      "name": "श्री महांकाल जनजागृति मा.वि., गोल्फुटार",
+      "municipality": "बुढानिलकण्ठ नगरपालिका",
+      "ward": "8",
+      "total": 2267,
+      "male": 1092,
+      "female": 1175,
+      "swing_voters": 275,
+      "first_time": 70,
+      "top_community": {
+        "तामाङ्ग": 99,
+        "श्रेष्ठ": 96,
+        "थापा": 75
+      }
+    },
+    {
+      "name": "शान्ति वाटिका छात्रावास, मण्डिखाटार",
+      "municipality": "बुढानिलकण्ठ नगरपालिका",
+      "ward": "9",
+      "total": 4093,
+      "male": 1944,
+      "female": 2149,
+      "swing_voters": 423,
+      "first_time": 104,
+      "top_community": {
+        "कार्की": 173,
+        "खड्का": 144,
+        "थापा": 142
+      }
+    }
+  ],
+  "swing_voters": 8988,
+  "female_ratio": 52.0,
+  "first_time_voters": 2313,
+  "top_communities": {
+    "श्रेष्ठ": 3882,
+    "श्रेष्‍ठ": 2905,
+    "अधिकारी": 1139,
+    "थापा": 970,
+    "खड्का": 906,
+    "लामा": 738,
+    "महर्जन": 597,
+    "डंगोल": 398,
+    "नगरकोटी": 315,
+    "खड्गी": 288,
+    "संगत": 264,
+    "पोडे": 241,
+    "तामाङ्ग": 215,
+    "देउला": 204,
+    "मानन्धर": 196,
+    "पौडेल": 194,
+    "शेर्पा": 184,
+    "कार्की": 173,
+    "शाक्य": 149,
+    "खत्री": 149
+  },
+  "age_distribution": {
+    "36-50": 24079,
+    "51-65": 20362,
+    "65+": 14101,
+    "26-35": 13088,
+    "18-25": 4511
+  },
+  "average_age": 49.0,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Brahman - Hill": 441845,
+      "Kshetri": 413032,
+      "Newa: (Newar)": 388597,
+      "Tamang": 238098,
+      "Magar": 90350,
+      "Gurung": 49650,
+      "Rai": 46395,
+      "Foreigner": 25403,
+      "Bishwokarma": 21534,
+      "Sherpa": 17127,
+      "Tharu": 14121,
+      "Musalman": 12001,
+      "Thakuri": 9676,
+      "Mijar": 3670,
+      "Pariyar": 3597,
+      "Sanyasi/Dasnami": 2591,
+      "Hyolmo/Yholmopa": 2005,
+      "Ghale": 1132,
+      "Gharti/Bhujel": 242
+    },
+    "religion": {
+      "hindu": 1569193,
+      "bouddha": 320519,
+      "christian": 47112,
+      "kirat": 29007,
+      "islam": 25657,
+      "bon": 1170,
+      "prakriti": 1024,
+      "jain": 687,
+      "sikha": 165,
+      "bahai": 21
+    },
+    "mother_tongue": {
+      "Nepali": 1218768,
+      "Nepalbhasha (Newari)": 306218,
+      "Tamang": 190755,
+      "Magar Dhut": 41464,
+      "Maithili": 36821,
+      "Bhojpuri": 27564,
+      "Gurung": 25772,
+      "Sherpa": 24453,
+      "Hindi": 14039,
+      "Rai": 13773,
+      "Tharu": 3994,
+      "Yakthung/Limbu": 2322,
+      "Hyolmo/Yholmo": 2105,
+      "Doteli": 1460,
+      "Ghale": 582,
+      "Others": 72
+    },
+    "literacy": {
+      "read_write": 1674442,
+      "read_only": 10015,
+      "cannot_read_write": 194987,
+      "total": 1879487
+    },
+    "marital_status": {
+      "never_married": 635070,
+      "married": 1041227,
+      "widow": 55502,
+      "divorced": 4097,
+      "separated": 7267
+    },
+    "total_ethnic_groups": 19,
+    "census_population": 2041587,
+    "census_pop_male": 1035726,
+    "census_pop_female": 1005861
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 44534,
+    "total_parties": 47,
+    "winner_party": "NC",
+    "winner_party_np": "नेपाली काँग्रेस",
+    "winner_votes": 11808,
+    "rsp_votes": 9412,
+    "rsp_vote_share": 21.13,
+    "rsp_rank": 3,
+    "rsp_gap_to_winner": 2396,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 11808,
+        "vote_share": 26.51
+      },
+      {
+        "rank": 2,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 10560,
+        "vote_share": 23.71
+      },
+      {
+        "rank": 3,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 9412,
+        "vote_share": 21.13
+      },
+      {
+        "rank": 4,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 6881,
+        "vote_share": 15.45
+      },
+      {
+        "rank": 5,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 1713,
+        "vote_share": 3.85
+      },
+      {
+        "rank": 6,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 1564,
+        "vote_share": 3.51
+      },
+      {
+        "rank": 7,
+        "party": "हाम्रो नेपाली पार्टी",
+        "party_abbrev": "HNP",
+        "votes": 768,
+        "vote_share": 1.72
+      },
+      {
+        "rank": 8,
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "NMKP",
+        "votes": 305,
+        "vote_share": 0.68
+      },
+      {
+        "rank": 9,
+        "party": "नेपालका लागि नेपाली पार्टी",
+        "party_abbrev": "NLP",
+        "votes": 226,
+        "vote_share": 0.51
+      },
+      {
+        "rank": 10,
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 158,
+        "vote_share": 0.35
+      }
+    ]
+  }
+}

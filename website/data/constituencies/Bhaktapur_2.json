@@ -1,0 +1,997 @@
+{
+  "province": "Bagmati Province",
+  "district": "Bhaktapur",
+  "constituency": 2,
+  "local_levels": [
+    "मध्यपुर थिमी नगरपालिका",
+    "सूर्यविनायक नगरपालिका"
+  ],
+  "rsp_members": {
+    "total": 1324,
+    "members": []
+  },
+  "election_2079": {
+    "margin_absolute": 957,
+    "margin_pct": 1.5,
+    "winner_party": "NC",
+    "runner_up_party": "UML",
+    "winner_party_np": "नेपाली काँग्रेस",
+    "runner_up_party_np": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+    "rsp_candidate": "साजन वि.क.",
+    "rsp_votes": 4098,
+    "rsp_vote_share": 6.43,
+    "rsp_rank": 4,
+    "winner_votes": 24239,
+    "winner_name": "दुर्लभ थापा क्षेत्री",
+    "total_valid_votes": 63693,
+    "total_candidates": 26,
+    "runner_up_name": "महेश बस्नेत",
+    "runner_up_votes": 23282,
+    "gap_to_winner_abs": 20141,
+    "gap_to_winner_pct": 31.62,
+    "candidates": [
+      {
+        "name": "दुर्लभ थापा क्षेत्री",
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 24239,
+        "rank": 1
+      },
+      {
+        "name": "महेश बस्नेत",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "party_abbrev": "UML",
+        "votes": 23282,
+        "rank": 2
+      },
+      {
+        "name": "अनुराधा थापा मगर",
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "नेपाल मजदुर किसान पार्टी",
+        "votes": 7127,
+        "rank": 3
+      },
+      {
+        "name": "साजन वि.क.",
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 4098,
+        "rank": 4
+      },
+      {
+        "name": "मोहन के.सी",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 2569,
+        "rank": 5
+      },
+      {
+        "name": "इन्द्र नारायण न्हुछे श्रेष्‍ठ",
+        "party": "नेपाल आमा पार्टी(एकल चुनाव चिन्ह)",
+        "party_abbrev": "नेपाल आमा पार्टी(एकल चुनाव चिन",
+        "votes": 845,
+        "rank": 6
+      },
+      {
+        "name": "दिल बहादुर तामाङ्ग",
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 223,
+        "rank": 7
+      },
+      {
+        "name": "उमेश श्रेष्‍ठ",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 213,
+        "rank": 8
+      },
+      {
+        "name": "लोकेन्द्र पोखरेल",
+        "party": "हाम्रो नेपाली पार्टी",
+        "party_abbrev": "HNP",
+        "votes": 194,
+        "rank": 9
+      },
+      {
+        "name": "सुर्वण थापा",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 167,
+        "rank": 10
+      },
+      {
+        "name": "राजु नापित",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी नेपाल",
+        "party_abbrev": "RPP-N",
+        "votes": 140,
+        "rank": 11
+      },
+      {
+        "name": "शशी बिक्रम कार्की",
+        "party": "नेपाल विवेकशील पार्टी",
+        "party_abbrev": "नेपाल विवेकशील पार्टी",
+        "votes": 127,
+        "rank": 12
+      },
+      {
+        "name": "लिला बहादुर बानियाँ",
+        "party": "मौलिक जरोकिलो पार्टी",
+        "party_abbrev": "मौलिक जरोकिलो पार्टी",
+        "votes": 102,
+        "rank": 13
+      },
+      {
+        "name": "राजेश बाडे",
+        "party": "नेपालका लागि नेपाली पार्टी",
+        "party_abbrev": "NLP",
+        "votes": 99,
+        "rank": 14
+      },
+      {
+        "name": "आनन्द कार्की",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 82,
+        "rank": 15
+      },
+      {
+        "name": "शन्त बहादुर लाकाजु",
+        "party": "आमूल परिवर्तन मसिहा पार्टी नेपाल",
+        "party_abbrev": "आमूल परिवर्तन मसिहा पार्टी नेप",
+        "votes": 57,
+        "rank": 16
+      },
+      {
+        "name": "राजु श्रेष्ठ",
+        "party": "राष्ट्रिय जनमुक्ति पार्टी",
+        "party_abbrev": "RJP",
+        "votes": 30,
+        "rank": 17
+      },
+      {
+        "name": "शिव लाल रोकाया",
+        "party": "नेश्नलिष्ट पिपल्स पार्टी",
+        "party_abbrev": "नेश्नलिष्ट पिपल्स पार्टी",
+        "votes": 24,
+        "rank": 18
+      },
+      {
+        "name": "कल्प दिप राई",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 18,
+        "rank": 19
+      },
+      {
+        "name": "मिना कुमारी वाला",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 16,
+        "rank": 20
+      },
+      {
+        "name": "मोक्टो तामाङ",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 16,
+        "rank": 21
+      },
+      {
+        "name": "सुमन कार्की",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 9,
+        "rank": 22
+      },
+      {
+        "name": "चम्पा बोगती",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 6,
+        "rank": 23
+      },
+      {
+        "name": "रञ्जु के.सी",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 4,
+        "rank": 24
+      },
+      {
+        "name": "दिनेश प्रजापती",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 3,
+        "rank": 25
+      },
+      {
+        "name": "प्रमिला थापा",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 3,
+        "rank": 26
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 98351,
+    "estimated_turnout": 63931,
+    "turnout_rate": 0.65,
+    "win_target": 20603,
+    "rsp_base_votes": 4098,
+    "swing_pool": 94253,
+    "votes_needed": 16505,
+    "required_capture_rate": 90.5,
+    "difficulty": "uphill",
+    "enp": 3.4,
+    "rsp_2079_votes": 4098,
+    "rsp_2079_share": 6.43
+  },
+  "total_voters": 98351,
+  "total_male": 48074,
+  "total_female": 50277,
+  "polling_stations": [
+    {
+      "name": "युनिक नेपाल एकेडेमी,लोकन्थली",
+      "municipality": "मध्यपुर थिमी नगरपालिका",
+      "ward": "1",
+      "total": 5428,
+      "male": 2623,
+      "female": 2805,
+      "swing_voters": 727,
+      "first_time": 143,
+      "top_community": {
+        "खड्का": 225,
+        "थापा": 159,
+        "कार्की": 156
+      }
+    },
+    {
+      "name": "आदर्श मा.वि. सानोठिमी",
+      "municipality": "मध्यपुर थिमी नगरपालिका",
+      "ward": "2",
+      "total": 3551,
+      "male": 1717,
+      "female": 1834,
+      "swing_voters": 483,
+      "first_time": 145,
+      "top_community": {
+        "मगर": 243,
+        "श्रेष्‍ठ": 157,
+        "श्रेष्ठ": 148
+      }
+    },
+    {
+      "name": "आदर्श जनप्रेमी वर्ल्ड स्कुल, कौशलटार",
+      "municipality": "मध्यपुर थिमी नगरपालिका",
+      "ward": "3",
+      "total": 5958,
+      "male": 2875,
+      "female": 3083,
+      "swing_voters": 837,
+      "first_time": 216,
+      "top_community": {
+        "श्रेष्ठ": 664,
+        "आचार्य": 210,
+        "अधिकारी": 187
+      }
+    },
+    {
+      "name": "आदर्श मा.वि. लायकुटोल",
+      "municipality": "मध्यपुर थिमी नगरपालिका",
+      "ward": "4",
+      "total": 4293,
+      "male": 2093,
+      "female": 2200,
+      "swing_voters": 574,
+      "first_time": 138,
+      "top_community": {
+        "श्रेष्‍ठ": 2431,
+        "श्रेष्ठ": 655,
+        "मानन्धर": 356
+      }
+    },
+    {
+      "name": "४ नं वडा कार्यालय, बालकुमारी",
+      "municipality": "मध्यपुर थिमी नगरपालिका",
+      "ward": "4",
+      "total": 1993,
+      "male": 999,
+      "female": 994,
+      "swing_voters": 333,
+      "first_time": 82,
+      "top_community": {
+        "श्रेष्‍ठ": 1110,
+        "श्रेष्ठ": 351,
+        "बज्राचार्य": 148
+      }
+    },
+    {
+      "name": "दिगुभैरवस्थान दिगुटोल",
+      "municipality": "मध्यपुर थिमी नगरपालिका",
+      "ward": "5",
+      "total": 2221,
+      "male": 1107,
+      "female": 1114,
+      "swing_voters": 319,
+      "first_time": 65,
+      "top_community": {
+        "श्रेष्ठ": 942,
+        "प्रजापति": 558,
+        "मानन्धर": 93
+      }
+    },
+    {
+      "name": "सिद्दिकाली मन्दिर परिसर (पाटी भवन)",
+      "municipality": "मध्यपुर थिमी नगरपालिका",
+      "ward": "5",
+      "total": 1878,
+      "male": 940,
+      "female": 938,
+      "swing_voters": 255,
+      "first_time": 52,
+      "top_community": {
+        "प्रजापती": 1157,
+        "प्रजापति": 147,
+        "श्रेष्ठ": 91
+      }
+    },
+    {
+      "name": "५ नं वडा कार्यालय, भुलाँखेल",
+      "municipality": "मध्यपुर थिमी नगरपालिका",
+      "ward": "5",
+      "total": 2253,
+      "male": 1110,
+      "female": 1142,
+      "swing_voters": 339,
+      "first_time": 80,
+      "top_community": {
+        "श्रेष्ठ": 1000,
+        "भासिमा": 380,
+        "प्रजापति": 103
+      }
+    },
+    {
+      "name": "पाटि विहार ठिमि",
+      "municipality": "मध्यपुर थिमी नगरपालिका",
+      "ward": "6",
+      "total": 2215,
+      "male": 1122,
+      "female": 1093,
+      "swing_voters": 354,
+      "first_time": 83,
+      "top_community": {
+        "प्रजापती": 787,
+        "श्रेष्‍ठ": 323,
+        "प्रजापति": 319
+      }
+    },
+    {
+      "name": "मध्यपुर थिमि नगरपालिकाको कार्यालय परिसर, थिमि",
+      "municipality": "मध्यपुर थिमी नगरपालिका",
+      "ward": "6",
+      "total": 2143,
+      "male": 1050,
+      "female": 1092,
+      "swing_voters": 259,
+      "first_time": 54,
+      "top_community": {
+        "श्रेष्ठ": 648,
+        "प्रजापति": 281,
+        "राई": 100
+      }
+    },
+    {
+      "name": "कुम्हालाक्षी पाटी, नगदेश",
+      "municipality": "मध्यपुर थिमी नगरपालिका",
+      "ward": "7",
+      "total": 1242,
+      "male": 639,
+      "female": 603,
+      "swing_voters": 165,
+      "first_time": 26,
+      "top_community": {
+        "बाडे": 147,
+        "कोजु": 105,
+        "घजु": 96
+      }
+    },
+    {
+      "name": "गणेश मा.वि. नगदेश",
+      "municipality": "मध्यपुर थिमी नगरपालिका",
+      "ward": "7",
+      "total": 2280,
+      "male": 1108,
+      "female": 1172,
+      "swing_voters": 339,
+      "first_time": 83,
+      "top_community": {
+        "बाडे": 160,
+        "घजु": 127,
+        "कोजु": 107
+      }
+    },
+    {
+      "name": "लाछि लायकु, नगदेश थिमि",
+      "municipality": "मध्यपुर थिमी नगरपालिका",
+      "ward": "7",
+      "total": 1270,
+      "male": 649,
+      "female": 621,
+      "swing_voters": 153,
+      "first_time": 23,
+      "top_community": {
+        "बाडे": 348,
+        "तको": 169,
+        "सिंकेमन": 69
+      }
+    },
+    {
+      "name": "बोडे मा.वि. लायकु",
+      "municipality": "मध्यपुर थिमी नगरपालिका",
+      "ward": "8",
+      "total": 2183,
+      "male": 1054,
+      "female": 1129,
+      "swing_voters": 359,
+      "first_time": 100,
+      "top_community": {
+        "श्रेष्ठ": 797,
+        "होना": 113,
+        "सिपाई": 91
+      }
+    },
+    {
+      "name": "हिमालय युवा क्लव बोडे",
+      "municipality": "मध्यपुर थिमी नगरपालिका",
+      "ward": "8",
+      "total": 1855,
+      "male": 907,
+      "female": 948,
+      "swing_voters": 260,
+      "first_time": 51,
+      "top_community": {
+        "श्रेष्ठ": 851,
+        "साहुखल": 87,
+        "धेके": 60
+      }
+    },
+    {
+      "name": "कृषि बिकास बैंक तालिम केन्द्र",
+      "municipality": "मध्यपुर थिमी नगरपालिका",
+      "ward": "9",
+      "total": 3885,
+      "male": 1906,
+      "female": 1978,
+      "swing_voters": 621,
+      "first_time": 133,
+      "top_community": {
+        "राजवाहक": 401,
+        "खड्का": 337,
+        "श्रेष्ठ": 248
+      }
+    },
+    {
+      "name": "1 नं वडा कार्यालय,सिरुटार",
+      "municipality": "सूर्यविनायक नगरपालिका",
+      "ward": "1",
+      "total": 2432,
+      "male": 1190,
+      "female": 1242,
+      "swing_voters": 358,
+      "first_time": 92,
+      "top_community": {
+        "श्रेष्ठ": 353,
+        "राउत": 351,
+        "थापा": 222
+      }
+    },
+    {
+      "name": "कुलमाया भवगती माध्यामिक विद्यालय, विरुवा",
+      "municipality": "सूर्यविनायक नगरपालिका",
+      "ward": "1",
+      "total": 1594,
+      "male": 803,
+      "female": 791,
+      "swing_voters": 281,
+      "first_time": 59,
+      "top_community": {
+        "न्यौपाने": 370,
+        "घिमिरे": 264,
+        "मानन्धर": 149
+      }
+    },
+    {
+      "name": "सोमालिङ्गगेश्वर आधारभूत विद्यालय, सिरुटार",
+      "municipality": "सूर्यविनायक नगरपालिका",
+      "ward": "1",
+      "total": 1897,
+      "male": 924,
+      "female": 973,
+      "swing_voters": 239,
+      "first_time": 47,
+      "top_community": {
+        "थापा": 480,
+        "खड्गी": 143,
+        "मिश्र": 118
+      }
+    },
+    {
+      "name": "देउजागाउँ आधारभूत विद्यालय, देउजागाउँ",
+      "municipality": "सूर्यविनायक नगरपालिका",
+      "ward": "10",
+      "total": 1799,
+      "male": 877,
+      "female": 922,
+      "swing_voters": 298,
+      "first_time": 67,
+      "top_community": {
+        "देउजा": 345,
+        "सुवाल": 98,
+        "थापा": 90
+      }
+    },
+    {
+      "name": "देवि आधारभूत विद्यालय, गुफाडाँडा",
+      "municipality": "सूर्यविनायक नगरपालिका",
+      "ward": "10",
+      "total": 1540,
+      "male": 774,
+      "female": 766,
+      "swing_voters": 286,
+      "first_time": 44,
+      "top_community": {
+        "कार्की": 395,
+        "थापा": 193,
+        "नगरकोटी": 122
+      }
+    },
+    {
+      "name": "बाल शिक्षा सदन आधारभूत विद्यालय, सल्लाघारी",
+      "municipality": "सूर्यविनायक नगरपालिका",
+      "ward": "10",
+      "total": 1411,
+      "male": 679,
+      "female": 732,
+      "swing_voters": 265,
+      "first_time": 46,
+      "top_community": {
+        "खड्का": 442,
+        "थापा": 307,
+        "कार्की": 130
+      }
+    },
+    {
+      "name": "बालबिनायक आधारभूत विद्यालय, बालकोट",
+      "municipality": "सूर्यविनायक नगरपालिका",
+      "ward": "2",
+      "total": 2277,
+      "male": 1131,
+      "female": 1146,
+      "swing_voters": 362,
+      "first_time": 101,
+      "top_community": {
+        "श्रेष्‍ठ": 174,
+        "खड्का": 153,
+        "सिलवाल": 139
+      }
+    },
+    {
+      "name": "महेन्द्र शान्ति माध्यामिक विद्यालय, बालकोट",
+      "municipality": "सूर्यविनायक नगरपालिका",
+      "ward": "2",
+      "total": 3468,
+      "male": 1651,
+      "female": 1817,
+      "swing_voters": 492,
+      "first_time": 125,
+      "top_community": {
+        "श्रेष्‍ठ": 615,
+        "श्रेष्ठ": 300,
+        "कार्की": 178
+      }
+    },
+    {
+      "name": "गणेश आधारभूत विद्यालय बालकोट",
+      "municipality": "सूर्यविनायक नगरपालिका",
+      "ward": "3",
+      "total": 4054,
+      "male": 1958,
+      "female": 2095,
+      "swing_voters": 608,
+      "first_time": 143,
+      "top_community": {
+        "श्रेष्‍ठ": 468,
+        "श्रेष्ठ": 256,
+        "अधिकारी": 209
+      }
+    },
+    {
+      "name": "अरनिको माध्यामिक विद्यालय, गाम्चा",
+      "municipality": "सूर्यविनायक नगरपालिका",
+      "ward": "4",
+      "total": 3006,
+      "male": 1446,
+      "female": 1560,
+      "swing_voters": 543,
+      "first_time": 125,
+      "top_community": {
+        "खड्का": 343,
+        "श्रेष्ठ": 280,
+        "न्यौपाने": 231
+      }
+    },
+    {
+      "name": "चित्रपुर गणेश मन्दिर पाटी, चित्रपुर",
+      "municipality": "सूर्यविनायक नगरपालिका",
+      "ward": "4",
+      "total": 2527,
+      "male": 1213,
+      "female": 1314,
+      "swing_voters": 311,
+      "first_time": 70,
+      "top_community": {
+        "राजथला": 560,
+        "श्रेष्‍ठ": 182,
+        "श्रेष्ठ": 173
+      }
+    },
+    {
+      "name": "तर्खगाल दुधडेरी, तर्खगाल",
+      "municipality": "सूर्यविनायक नगरपालिका",
+      "ward": "4",
+      "total": 1488,
+      "male": 740,
+      "female": 748,
+      "swing_voters": 254,
+      "first_time": 43,
+      "top_community": {
+        "न्यौपाने": 476,
+        "खड्का": 220,
+        "थापा": 70
+      }
+    },
+    {
+      "name": "कटुञ्झे आधारभूत विद्यालय, सुशिलाभैरव",
+      "municipality": "सूर्यविनायक नगरपालिका",
+      "ward": "5",
+      "total": 4308,
+      "male": 2079,
+      "female": 2229,
+      "swing_voters": 652,
+      "first_time": 152,
+      "top_community": {
+        "थापा": 474,
+        "बखुन्छे": 249,
+        "ढुङ्गेल": 221
+      }
+    },
+    {
+      "name": "५ नं वडा कार्यालय, कटुञ्जे",
+      "municipality": "सूर्यविनायक नगरपालिका",
+      "ward": "5",
+      "total": 3676,
+      "male": 1786,
+      "female": 1890,
+      "swing_voters": 648,
+      "first_time": 177,
+      "top_community": {
+        "थापा": 251,
+        "श्रेष्ठ": 159,
+        "अच्छामी": 126
+      }
+    },
+    {
+      "name": "ए.जे. इङलिस सेकन्डरी स्कुल, पाण्डुबजार",
+      "municipality": "सूर्यविनायक नगरपालिका",
+      "ward": "6",
+      "total": 2547,
+      "male": 1257,
+      "female": 1290,
+      "swing_voters": 356,
+      "first_time": 70,
+      "top_community": {
+        "सुवाल": 192,
+        "राजथला": 134,
+        "श्रेष्ठ": 93
+      }
+    },
+    {
+      "name": "भैरवि आधारभूत विद्यालय, गुण्डु",
+      "municipality": "सूर्यविनायक नगरपालिका",
+      "ward": "7",
+      "total": 1466,
+      "male": 713,
+      "female": 753,
+      "swing_voters": 221,
+      "first_time": 35,
+      "top_community": {
+        "तामाङ्ग": 297,
+        "तामाङ": 261,
+        "वाग्ले": 150
+      }
+    },
+    {
+      "name": "७ नं वडा कार्यालय, गुण्डु",
+      "municipality": "सूर्यविनायक नगरपालिका",
+      "ward": "7",
+      "total": 3632,
+      "male": 1718,
+      "female": 1914,
+      "swing_voters": 683,
+      "first_time": 126,
+      "top_community": {
+        "कार्की": 458,
+        "थापा": 352,
+        "नगरकोटी": 349
+      }
+    },
+    {
+      "name": "कुमारी पाटी कृष्णमन्दिर छेउ, सिपाडोल",
+      "municipality": "सूर्यविनायक नगरपालिका",
+      "ward": "8",
+      "total": 1827,
+      "male": 911,
+      "female": 916,
+      "swing_voters": 305,
+      "first_time": 64,
+      "top_community": {
+        "थापा": 383,
+        "बस्नेत": 253,
+        "मचामसी": 103
+      }
+    },
+    {
+      "name": "सरस्वती आधारभूत विद्यालय, नैचाल",
+      "municipality": "सूर्यविनायक नगरपालिका",
+      "ward": "8",
+      "total": 1235,
+      "male": 619,
+      "female": 616,
+      "swing_voters": 226,
+      "first_time": 27,
+      "top_community": {
+        "तामाङ्ग": 478,
+        "तामाङ": 307,
+        "लामा": 173
+      }
+    },
+    {
+      "name": "८ नं वडा कार्यालय, पौखेल",
+      "municipality": "सूर्यविनायक नगरपालिका",
+      "ward": "8",
+      "total": 2850,
+      "male": 1391,
+      "female": 1458,
+      "swing_voters": 409,
+      "first_time": 88,
+      "top_community": {
+        "थापा": 403,
+        "बस्नेत": 172,
+        "सुवाल": 147
+      }
+    },
+    {
+      "name": "श्री भुवनेश्वरी मा.वि., नंखेल",
+      "municipality": "सूर्यविनायक नगरपालिका",
+      "ward": "9",
+      "total": 2041,
+      "male": 1019,
+      "female": 1022,
+      "swing_voters": 396,
+      "first_time": 88,
+      "top_community": {
+        "खत्री": 489,
+        "कासुला": 193,
+        "सुकुभटु": 134
+      }
+    },
+    {
+      "name": "श्रीराम आधारभूत विद्यालय",
+      "municipality": "सूर्यविनायक नगरपालिका",
+      "ward": "9",
+      "total": 2139,
+      "male": 1043,
+      "female": 1096,
+      "swing_voters": 268,
+      "first_time": 47,
+      "top_community": {
+        "खत्री": 448,
+        "महत": 419,
+        "थापा": 137
+      }
+    },
+    {
+      "name": "सरस्वती माध्यामिक विद्यालय, काँक्राबारी",
+      "municipality": "सूर्यविनायक नगरपालिका",
+      "ward": "9",
+      "total": 494,
+      "male": 253,
+      "female": 241,
+      "swing_voters": 76,
+      "first_time": 16,
+      "top_community": {
+        "तामाङ्ग": 277,
+        "तामाङ": 103,
+        "लामा": 52
+      }
+    }
+  ],
+  "swing_voters": 14914,
+  "female_ratio": 51.1,
+  "first_time_voters": 3326,
+  "top_communities": {
+    "श्रेष्ठ": 8009,
+    "श्रेष्‍ठ": 5460,
+    "थापा": 3521,
+    "प्रजापती": 1944,
+    "खड्का": 1720,
+    "प्रजापति": 1408,
+    "कार्की": 1317,
+    "न्यौपाने": 1077,
+    "तामाङ्ग": 1052,
+    "खत्री": 937,
+    "राजथला": 694,
+    "तामाङ": 671,
+    "बाडे": 655,
+    "मानन्धर": 598,
+    "नगरकोटी": 471,
+    "सुवाल": 437,
+    "बस्नेत": 425,
+    "महत": 419,
+    "राजवाहक": 401,
+    "अधिकारी": 396
+  },
+  "age_distribution": {
+    "36-50": 32478,
+    "51-65": 24158,
+    "26-35": 20656,
+    "65+": 13830,
+    "18-25": 7235
+  },
+  "average_age": 46.6,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Newa: (Newar)": 153452,
+      "Kshetri": 93099,
+      "Brahman - Hill": 73499,
+      "Tamang": 44357,
+      "Magar": 12519,
+      "Rai": 7531,
+      "Bishwokarma": 5156,
+      "Pariyar": 3600,
+      "Mijar": 2060,
+      "Sanyasi/Dasnami": 1945,
+      "Brahman - Tarai": 1260,
+      "Tharu": 1218,
+      "Yakthung/Limbu": 793,
+      "Foreigner": 731,
+      "Musalman": 385
+    },
+    "religion": {
+      "hindu": 368811,
+      "bouddha": 42526,
+      "christian": 8671,
+      "kirat": 4898,
+      "islam": 2060,
+      "prakriti": 46,
+      "bon": 46,
+      "jain": 2,
+      "bahai": 0,
+      "sikha": 0
+    },
+    "mother_tongue": {
+      "Nepali": 214802,
+      "Nepalbhasha (Newari)": 141153,
+      "Tamang": 40831,
+      "Maithili": 6445,
+      "Magar Dhut": 6026,
+      "Rai": 3511,
+      "Bhojpuri": 3088,
+      "Tharu": 1804,
+      "Yakthung/Limbu": 1479,
+      "Hindi": 334
+    },
+    "literacy": {
+      "read_write": 350653,
+      "read_only": 631,
+      "cannot_read_write": 47777,
+      "total": 399065
+    },
+    "marital_status": {
+      "never_married": 123210,
+      "married": 229007,
+      "widow": 14793,
+      "divorced": 619,
+      "separated": 1420
+    },
+    "total_ethnic_groups": 15,
+    "census_population": 432132,
+    "census_pop_male": 218418,
+    "census_pop_female": 213714
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 64563,
+    "total_parties": 47,
+    "winner_party": "CPN-ML",
+    "winner_party_np": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+    "winner_votes": 17876,
+    "rsp_votes": 11896,
+    "rsp_vote_share": 18.43,
+    "rsp_rank": 3,
+    "rsp_gap_to_winner": 5980,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 17876,
+        "vote_share": 27.69
+      },
+      {
+        "rank": 2,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 14894,
+        "vote_share": 23.07
+      },
+      {
+        "rank": 3,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 11896,
+        "vote_share": 18.43
+      },
+      {
+        "rank": 4,
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "NMKP",
+        "votes": 7863,
+        "vote_share": 12.18
+      },
+      {
+        "rank": 5,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 5489,
+        "vote_share": 8.5
+      },
+      {
+        "rank": 6,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 2731,
+        "vote_share": 4.23
+      },
+      {
+        "rank": 7,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 1679,
+        "vote_share": 2.6
+      },
+      {
+        "rank": 8,
+        "party": "हाम्रो नेपाली पार्टी",
+        "party_abbrev": "HNP",
+        "votes": 284,
+        "vote_share": 0.44
+      },
+      {
+        "rank": 9,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी नेपाल",
+        "party_abbrev": "RPP-N",
+        "votes": 280,
+        "vote_share": 0.43
+      },
+      {
+        "rank": 10,
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 276,
+        "vote_share": 0.43
+      }
+    ]
+  }
+}

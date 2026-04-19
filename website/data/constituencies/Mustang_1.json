@@ -1,0 +1,845 @@
+{
+  "province": "Gandaki Province",
+  "district": "Mustang",
+  "constituency": 1,
+  "local_levels": [
+    "घरपझोङ गाउँपालिका",
+    "थासाङ गाउँपालिका",
+    "लो-घेकर दामोदरकुण्ड गाउँपालिका",
+    "लोमन्थाङ गाउँपालिका",
+    "वारागुङ मुक्तिक्षेत्र गाउँपालिका"
+  ],
+  "rsp_members": {
+    "total": 30,
+    "members": []
+  },
+  "election_2079": {
+    "margin_absolute": 914,
+    "margin_pct": 12.75,
+    "winner_party": "NC",
+    "runner_up_party": "UML",
+    "winner_party_np": "नेपाली काँग्रेस",
+    "runner_up_party_np": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+    "rsp_candidate": "सुदेश गुरुङ",
+    "rsp_votes": 87,
+    "rsp_vote_share": 1.21,
+    "rsp_rank": 3,
+    "gap_to_winner_abs": 3905,
+    "gap_to_winner_pct": 54.46,
+    "winner_votes": 3992,
+    "winner_name": "योगेश गौचन  थकाली",
+    "total_valid_votes": 7170,
+    "total_candidates": 4,
+    "runner_up_name": "प्रेम प्रसाद तुलाचन",
+    "runner_up_votes": 3078,
+    "candidates": [
+      {
+        "name": "योगेश गौचन  थकाली",
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 3992,
+        "rank": 1
+      },
+      {
+        "name": "प्रेम प्रसाद तुलाचन",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "party_abbrev": "UML",
+        "votes": 3078,
+        "rank": 2
+      },
+      {
+        "name": "सुदेश गुरुङ",
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 87,
+        "rank": 3
+      },
+      {
+        "name": "प्रविण कुमार शेरचन",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी नेपाल",
+        "party_abbrev": "RPP-N",
+        "votes": 13,
+        "rank": 4
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 11327,
+    "estimated_turnout": 7590,
+    "turnout_rate": 0.67,
+    "win_target": 3393,
+    "rsp_base_votes": 87,
+    "swing_pool": 11240,
+    "votes_needed": 3306,
+    "required_capture_rate": 131.3,
+    "difficulty": "uphill",
+    "enp": 2.0,
+    "rsp_2079_votes": 87,
+    "rsp_2079_share": 1.21
+  },
+  "total_voters": 11327,
+  "total_male": 5559,
+  "total_female": 5768,
+  "polling_stations": [
+    {
+      "name": "छैरो आ.वि.छैरो",
+      "municipality": "घरपझोङ गाउँपालिका",
+      "ward": "1",
+      "total": 81,
+      "male": 45,
+      "female": 36,
+      "swing_voters": 16,
+      "first_time": 4,
+      "top_community": {
+        "थकाली": 19,
+        "तामाङ": 8,
+        "लामा": 8
+      }
+    },
+    {
+      "name": "निलगिरी आधारभूत विद्यालय, चिमाङ",
+      "municipality": "घरपझोङ गाउँपालिका",
+      "ward": "1",
+      "total": 142,
+      "male": 65,
+      "female": 77,
+      "swing_voters": 35,
+      "first_time": 10,
+      "top_community": {
+        "थकाली": 82,
+        "क": 10,
+        "वि.क": 6
+      }
+    },
+    {
+      "name": "जनवाल मा.वि., मार्फा",
+      "municipality": "घरपझोङ गाउँपालिका",
+      "ward": "2",
+      "total": 474,
+      "male": 249,
+      "female": 225,
+      "swing_voters": 81,
+      "first_time": 22,
+      "top_community": {
+        "लालचन": 83,
+        "हिराचन": 71,
+        "ज्वारचन": 56
+      }
+    },
+    {
+      "name": "जनकल्याण आधारभूत विद्यालय,स्याङ",
+      "municipality": "घरपझोङ गाउँपालिका",
+      "ward": "3",
+      "total": 531,
+      "male": 264,
+      "female": 267,
+      "swing_voters": 92,
+      "first_time": 32,
+      "top_community": {
+        "थकाली": 324,
+        "गुरुङ": 35,
+        "परियार": 26
+      }
+    },
+    {
+      "name": "जनहित मा.वि., जोमसोम",
+      "municipality": "घरपझोङ गाउँपालिका",
+      "ward": "4",
+      "total": 689,
+      "male": 327,
+      "female": 362,
+      "swing_voters": 112,
+      "first_time": 32,
+      "top_community": {
+        "गुरुङ": 268,
+        "शेरचन": 106,
+        "थकाली": 81
+      }
+    },
+    {
+      "name": "मुक्ति नमुना आधारभूत विद्यालय,ठिनी",
+      "municipality": "घरपझोङ गाउँपालिका",
+      "ward": "5",
+      "total": 575,
+      "male": 290,
+      "female": 285,
+      "swing_voters": 97,
+      "first_time": 20,
+      "top_community": {
+        "थकाली": 372,
+        "गुरुङ": 95,
+        "वि.क": 12
+      }
+    },
+    {
+      "name": "श्री योगेन्द्र मा.वि., टुकुचे",
+      "municipality": "थासाङ गाउँपालिका",
+      "ward": "1",
+      "total": 490,
+      "male": 233,
+      "female": 256,
+      "swing_voters": 81,
+      "first_time": 17,
+      "top_community": {
+        "थकाली": 168,
+        "परियार": 28,
+        "बुढाथोकी": 22
+      }
+    },
+    {
+      "name": "जन आदर्श मा.वि. कोवाङ",
+      "municipality": "थासाङ गाउँपालिका",
+      "ward": "2",
+      "total": 653,
+      "male": 325,
+      "female": 328,
+      "swing_voters": 152,
+      "first_time": 29,
+      "top_community": {
+        "गौचन": 127,
+        "शेरचन": 105,
+        "मगर": 63
+      }
+    },
+    {
+      "name": "सौरु आधारभूत विद्यालय, सौरु",
+      "municipality": "थासाङ गाउँपालिका",
+      "ward": "2",
+      "total": 65,
+      "male": 38,
+      "female": 27,
+      "swing_voters": 13,
+      "first_time": 2,
+      "top_community": {
+        "तुलाचन": 13,
+        "थकाली": 7,
+        "खत्री": 7
+      }
+    },
+    {
+      "name": "ज्ञानोदय मा.वि., लेते",
+      "municipality": "थासाङ गाउँपालिका",
+      "ward": "3",
+      "total": 596,
+      "male": 297,
+      "female": 299,
+      "swing_voters": 130,
+      "first_time": 34,
+      "top_community": {
+        "गौचन": 139,
+        "शेरचन": 93,
+        "तुलाचन": 63
+      }
+    },
+    {
+      "name": "जनता आधारभूत विद्यालय, घाँसा",
+      "municipality": "थासाङ गाउँपालिका",
+      "ward": "4",
+      "total": 366,
+      "male": 190,
+      "female": 176,
+      "swing_voters": 74,
+      "first_time": 22,
+      "top_community": {
+        "गौचन": 61,
+        "शेरचन": 44,
+        "छन्त्याल": 39
+      }
+    },
+    {
+      "name": "श्री अन्नपुर्ण आ.वि. झिप्रा देउराली",
+      "municipality": "थासाङ गाउँपालिका",
+      "ward": "4",
+      "total": 142,
+      "male": 73,
+      "female": 69,
+      "swing_voters": 30,
+      "first_time": 10,
+      "top_community": {
+        "वि.क.": 36,
+        "परियार": 17,
+        "छन्त्याल": 9
+      }
+    },
+    {
+      "name": "ताग्लुङ माध्यामिक विद्यालय, ताग्लुङ",
+      "municipality": "थासाङ गाउँपालिका",
+      "ward": "5",
+      "total": 443,
+      "male": 228,
+      "female": 215,
+      "swing_voters": 102,
+      "first_time": 36,
+      "top_community": {
+        "परियार": 78,
+        "शेरचन": 62,
+        "गौचन": 57
+      }
+    },
+    {
+      "name": "भानुभक्त आधारभूत विद्यालय, छयो",
+      "municipality": "थासाङ गाउँपालिका",
+      "ward": "5",
+      "total": 152,
+      "male": 74,
+      "female": 78,
+      "swing_voters": 22,
+      "first_time": 5,
+      "top_community": {
+        "तुलाचन": 36,
+        "वि.क.": 33,
+        "गौचन": 12
+      }
+    },
+    {
+      "name": "चराङ आधारभूत विद्यालय,चराङ",
+      "municipality": "लो-घेकर दामोदरकुण्ड गाउँपालिका",
+      "ward": "1",
+      "total": 319,
+      "male": 146,
+      "female": 173,
+      "swing_voters": 54,
+      "first_time": 8,
+      "top_community": {
+        "गुरुङ": 297,
+        "गुरुङ्ग": 5,
+        "विष्ट": 5
+      }
+    },
+    {
+      "name": "मराङ आधारभूत विद्यालय,मराङ",
+      "municipality": "लो-घेकर दामोदरकुण्ड गाउँपालिका",
+      "ward": "1",
+      "total": 196,
+      "male": 97,
+      "female": 99,
+      "swing_voters": 30,
+      "first_time": 4,
+      "top_community": {
+        "गुरुङ": 188,
+        "गुरुङ्ग": 6,
+        "विष्ट": 1
+      }
+    },
+    {
+      "name": "घमी आधारभूत विद्यालय, घमी",
+      "municipality": "लो-घेकर दामोदरकुण्ड गाउँपालिका",
+      "ward": "2",
+      "total": 190,
+      "male": 94,
+      "female": 96,
+      "swing_voters": 30,
+      "first_time": 5,
+      "top_community": {
+        "गुरुङ": 86,
+        "गुरुङ्ग(लोव)": 39,
+        "गुरुङ(लोवा)": 34
+      }
+    },
+    {
+      "name": "ढाकमर आ.वि. , ढाकमर",
+      "municipality": "लो-घेकर दामोदरकुण्ड गाउँपालिका",
+      "ward": "2",
+      "total": 193,
+      "male": 92,
+      "female": 101,
+      "swing_voters": 38,
+      "first_time": 8,
+      "top_community": {
+        "गुरुङ": 185,
+        "गुरुङ्ग": 5,
+        "गुरुङसेनी": 1
+      }
+    },
+    {
+      "name": "जनज्योती आधारभूत विद्यालय, घिलिङ",
+      "municipality": "लो-घेकर दामोदरकुण्ड गाउँपालिका",
+      "ward": "3",
+      "total": 241,
+      "male": 115,
+      "female": 126,
+      "swing_voters": 53,
+      "first_time": 4,
+      "top_community": {
+        "गुरुङ": 223,
+        "विश्वकर्मा": 4,
+        "वि.क": 3
+      }
+    },
+    {
+      "name": "घारा आधारभूत विद्यालय घारा",
+      "municipality": "लो-घेकर दामोदरकुण्ड गाउँपालिका",
+      "ward": "4",
+      "total": 74,
+      "male": 36,
+      "female": 38,
+      "swing_voters": 19,
+      "first_time": 1,
+      "top_community": {
+        "गुरुङ": 73,
+        "गुरङ": 1
+      }
+    },
+    {
+      "name": "ढी. आधारभूत विद्यालय, ढि",
+      "municipality": "लो-घेकर दामोदरकुण्ड गाउँपालिका",
+      "ward": "4",
+      "total": 70,
+      "male": 36,
+      "female": 34,
+      "swing_voters": 16,
+      "first_time": 3,
+      "top_community": {
+        "गुरुङ": 64,
+        "विष्ट": 4,
+        "गुरुङ्ग": 2
+      }
+    },
+    {
+      "name": "यारा आधारभूत विद्यालय, यारा",
+      "municipality": "लो-घेकर दामोदरकुण्ड गाउँपालिका",
+      "ward": "4",
+      "total": 73,
+      "male": 28,
+      "female": 45,
+      "swing_voters": 14,
+      "first_time": 4,
+      "top_community": {
+        "गुरुङ": 71,
+        "गुरुङ्ग": 1,
+        "गुरङ": 1
+      }
+    },
+    {
+      "name": "ध्ये शालिग्राम युवा क्लव, ध्ये थाम्जुङ",
+      "municipality": "लो-घेकर दामोदरकुण्ड गाउँपालिका",
+      "ward": "5",
+      "total": 88,
+      "male": 46,
+      "female": 42,
+      "swing_voters": 18,
+      "first_time": 2,
+      "top_community": {
+        "गुरुङ": 85,
+        "गुरङ": 3
+      }
+    },
+    {
+      "name": "शालिग्राम आधारभूत विद्यालय, ताङ्गया",
+      "municipality": "लो-घेकर दामोदरकुण्ड गाउँपालिका",
+      "ward": "5",
+      "total": 98,
+      "male": 54,
+      "female": 44,
+      "swing_voters": 18,
+      "first_time": 3,
+      "top_community": {
+        "गुरुङ": 94,
+        "गुरुङ्ग": 3,
+        "गु्रुङ": 1
+      }
+    },
+    {
+      "name": "निफुक नामडोल नार्बुलिङ्ग गुम्बा, निफुक",
+      "municipality": "लोमन्थाङ गाउँपालिका",
+      "ward": "1",
+      "total": 261,
+      "male": 124,
+      "female": 137,
+      "swing_voters": 54,
+      "first_time": 13,
+      "top_community": {
+        "गुरुङ": 186,
+        "गुरुङ(लोवा)": 59,
+        "गुरुङ्ग": 4
+      }
+    },
+    {
+      "name": "दिव्य दिप माद्यामिक विद्यालय,छोसेर",
+      "municipality": "लोमन्थाङ गाउँपालिका",
+      "ward": "2",
+      "total": 339,
+      "male": 154,
+      "female": 185,
+      "swing_voters": 65,
+      "first_time": 11,
+      "top_community": {
+        "गुरुङ(लोवा)": 176,
+        "गुरुङ": 148,
+        "विष्ट(लोवा)": 4
+      }
+    },
+    {
+      "name": "जनप्रभात आ.वि., छोन्हुप",
+      "municipality": "लोमन्थाङ गाउँपालिका",
+      "ward": "3",
+      "total": 363,
+      "male": 168,
+      "female": 195,
+      "swing_voters": 76,
+      "first_time": 2,
+      "top_community": {
+        "गुरुङ": 345,
+        "विष्ट": 8,
+        "गुरुङ्ग": 5
+      }
+    },
+    {
+      "name": "भृकुटी आधारभूत विद्यालय, किमलीङ",
+      "municipality": "लोमन्थाङ गाउँपालिका",
+      "ward": "4",
+      "total": 292,
+      "male": 140,
+      "female": 152,
+      "swing_voters": 49,
+      "first_time": 6,
+      "top_community": {
+        "गुरुङ": 280,
+        "गुरुङ्ग": 8,
+        "विष्ट": 1
+      }
+    },
+    {
+      "name": "श्री दिव्यज्ञान आधारभूत विद्यालय, चुमजुङ",
+      "municipality": "लोमन्थाङ गाउँपालिका",
+      "ward": "4",
+      "total": 136,
+      "male": 80,
+      "female": 56,
+      "swing_voters": 27,
+      "first_time": 4,
+      "top_community": {
+        "गुरुङ": 129,
+        "गुरुङ्ग": 7
+      }
+    },
+    {
+      "name": "राष्ट्रिय आधारभूत विद्यालय,लोमान्थाङ",
+      "municipality": "लोमन्थाङ गाउँपालिका",
+      "ward": "5",
+      "total": 620,
+      "male": 306,
+      "female": 314,
+      "swing_voters": 108,
+      "first_time": 20,
+      "top_community": {
+        "गुरुङ": 463,
+        "विष्ट": 61,
+        "ल्होवा": 36
+      }
+    },
+    {
+      "name": "मुक्तिनाथ आधारभूत विद्यालय, झारकोट",
+      "municipality": "वारागुङ मुक्तिक्षेत्र गाउँपालिका",
+      "ward": "1",
+      "total": 516,
+      "male": 258,
+      "female": 258,
+      "swing_voters": 85,
+      "first_time": 16,
+      "top_community": {
+        "गुरुङ": 413,
+        "ठकुरी": 54,
+        "गुरुङ्ग": 8
+      }
+    },
+    {
+      "name": "श्री लुप्रा आ.वि., लुप्रा",
+      "municipality": "वारागुङ मुक्तिक्षेत्र गाउँपालिका",
+      "ward": "1",
+      "total": 65,
+      "male": 35,
+      "female": 30,
+      "swing_voters": 10,
+      "first_time": 1,
+      "top_community": {
+        "गुरुङ": 56,
+        "वि.क.": 5,
+        "गुरुङसेनी": 2
+      }
+    },
+    {
+      "name": "जनप्रिय आधारभूत विद्यालय,झोङ",
+      "municipality": "वारागुङ मुक्तिक्षेत्र गाउँपालिका",
+      "ward": "2",
+      "total": 306,
+      "male": 122,
+      "female": 184,
+      "swing_voters": 45,
+      "first_time": 4,
+      "top_community": {
+        "गुरुङ": 266,
+        "गुरुङ्ग": 8,
+        "ठकुरी": 8
+      }
+    },
+    {
+      "name": "अरनिको आ.वि. , घ्याकर",
+      "municipality": "वारागुङ मुक्तिक्षेत्र गाउँपालिका",
+      "ward": "3",
+      "total": 66,
+      "male": 37,
+      "female": 29,
+      "swing_voters": 7,
+      "first_time": 4,
+      "top_community": {
+        "गुरुङ": 63,
+        "गुरुङ्ग": 2,
+        "गुरुङसेनी": 1
+      }
+    },
+    {
+      "name": "जन नर्मल आधारभूत विद्यालय,छुसाङ",
+      "municipality": "वारागुङ मुक्तिक्षेत्र गाउँपालिका",
+      "ward": "3",
+      "total": 491,
+      "male": 247,
+      "female": 244,
+      "swing_voters": 81,
+      "first_time": 18,
+      "top_community": {
+        "गुरुङ": 422,
+        "गुरुङ्ग": 28,
+        "विश्वकर्मा": 8
+      }
+    },
+    {
+      "name": "समर आधारभूत विद्यालय, समर",
+      "municipality": "वारागुङ मुक्तिक्षेत्र गाउँपालिका",
+      "ward": "3",
+      "total": 36,
+      "male": 20,
+      "female": 16,
+      "swing_voters": 5,
+      "first_time": 1,
+      "top_community": {
+        "गुरुङ": 34,
+        "गुरुङ्ग": 1,
+        "गौचन": 1
+      }
+    },
+    {
+      "name": "जनशान्ती मा.वि., कागवेनी",
+      "municipality": "वारागुङ मुक्तिक्षेत्र गाउँपालिका",
+      "ward": "4",
+      "total": 520,
+      "male": 251,
+      "female": 269,
+      "swing_voters": 71,
+      "first_time": 16,
+      "top_community": {
+        "गुरुङ": 427,
+        "ठकुरी": 23,
+        "विश्वकर्मा": 10
+      }
+    },
+    {
+      "name": "जनमुक्ति आधारभूत विद्यालय, फल्याक",
+      "municipality": "वारागुङ मुक्तिक्षेत्र गाउँपालिका",
+      "ward": "5",
+      "total": 337,
+      "male": 151,
+      "female": 186,
+      "swing_voters": 56,
+      "first_time": 10,
+      "top_community": {
+        "गुरुङ": 303,
+        "कामी": 4,
+        "गुरङ": 4
+      }
+    },
+    {
+      "name": "श्री हिमाली आधारभूत विद्यालय, साङता",
+      "municipality": "वारागुङ मुक्तिक्षेत्र गाउँपालिका",
+      "ward": "5",
+      "total": 39,
+      "male": 24,
+      "female": 15,
+      "swing_voters": 5,
+      "first_time": 4,
+      "top_community": {
+        "गुरुङ": 39
+      }
+    }
+  ],
+  "swing_voters": 2071,
+  "female_ratio": 50.9,
+  "first_time_voters": 447,
+  "top_communities": {
+    "गुरुङ": 5338,
+    "थकाली": 1053,
+    "शेरचन": 410,
+    "गौचन": 397,
+    "गुरुङ(लोवा)": 269,
+    "परियार": 149,
+    "तुलाचन": 112,
+    "गुरुङ्ग": 93,
+    "ठकुरी": 85,
+    "लालचन": 83,
+    "विष्ट": 80,
+    "वि.क.": 74,
+    "हिराचन": 71,
+    "मगर": 63,
+    "ज्वारचन": 56,
+    "छन्त्याल": 48,
+    "गुरुङ्ग(लोव)": 39,
+    "ल्होवा": 36,
+    "बुढाथोकी": 22,
+    "विश्वकर्मा": 22
+  },
+  "age_distribution": {
+    "36-50": 3355,
+    "51-65": 2497,
+    "26-35": 2478,
+    "65+": 2005,
+    "18-25": 993
+  },
+  "average_age": 46.8,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Gurung": 3390,
+      "Thakali": 1894,
+      "Bishwokarma": 1343,
+      "Magar": 1129,
+      "Lhopa": 1076,
+      "Pariyar": 724,
+      "Kshetri": 328,
+      "Brahman - Hill": 245,
+      "Tamang": 229,
+      "Sherpa": 133,
+      "Others": 126,
+      "Dolpo": 92,
+      "Chhantyal/Chhantel": 69,
+      "Bhote": 63,
+      "Thakuri": 41
+    },
+    "religion": {
+      "bouddha": 7013,
+      "hindu": 3964,
+      "christian": 244,
+      "bon": 76,
+      "islam": 18,
+      "kirat": 8,
+      "prakriti": 3,
+      "jain": 0,
+      "bahai": 0,
+      "sikha": 0
+    },
+    "mother_tongue": {
+      "Nepali": 5103,
+      "Lhopa": 1889,
+      "Baragunwa": 1332,
+      "Thakali": 983,
+      "Tibetan": 563,
+      "Gurung": 345,
+      "Magar Dhut": 222,
+      "Others": 206,
+      "Magar Kham": 160,
+      "Tamang": 130,
+      "Dolpali": 87,
+      "Sherpa": 78,
+      "Bhote": 60,
+      "Sign Language": 12
+    },
+    "literacy": {
+      "read_write": 7211,
+      "read_only": 232,
+      "cannot_read_write": 3102,
+      "total": 10580
+    },
+    "marital_status": {
+      "never_married": 3006,
+      "married": 6264,
+      "widow": 506,
+      "divorced": 37,
+      "separated": 106
+    },
+    "total_ethnic_groups": 15,
+    "census_population": 14452,
+    "census_pop_male": 7934,
+    "census_pop_female": 6518
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 7556,
+    "total_parties": 47,
+    "winner_party": "CPN-ML",
+    "winner_party_np": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+    "winner_votes": 3404,
+    "rsp_votes": 299,
+    "rsp_vote_share": 3.96,
+    "rsp_rank": 4,
+    "rsp_gap_to_winner": 3105,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 3404,
+        "vote_share": 45.05
+      },
+      {
+        "rank": 2,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 2486,
+        "vote_share": 32.9
+      },
+      {
+        "rank": 3,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 989,
+        "vote_share": 13.09
+      },
+      {
+        "rank": 4,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 299,
+        "vote_share": 3.96
+      },
+      {
+        "rank": 5,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 207,
+        "vote_share": 2.74
+      },
+      {
+        "rank": 6,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 55,
+        "vote_share": 0.73
+      },
+      {
+        "rank": 7,
+        "party": "नेपाली काँग्रेस (बी.पी.)",
+        "party_abbrev": "नेपाली काँग्रेस (बी.पी.)",
+        "votes": 31,
+        "vote_share": 0.41
+      },
+      {
+        "rank": 8,
+        "party": "नेपाल कम्युनिष्ट पार्टी(मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 16,
+        "vote_share": 0.21
+      },
+      {
+        "rank": 9,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी नेपाल",
+        "party_abbrev": "RPP-N",
+        "votes": 12,
+        "vote_share": 0.16
+      },
+      {
+        "rank": 10,
+        "party": "लोकतान्त्रिक समाजवादी पार्टी नेपाल",
+        "party_abbrev": "LSP",
+        "votes": 11,
+        "vote_share": 0.15
+      }
+    ]
+  }
+}

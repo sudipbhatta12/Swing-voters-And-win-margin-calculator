@@ -1,0 +1,1132 @@
+{
+  "province": "Koshi Province",
+  "district": "Udayapur",
+  "constituency": 1,
+  "local_levels": [
+    "चौदण्डीगढी नगरपालिका",
+    "त्रियुगा नगरपालिका",
+    "वेलका नगरपालिका"
+  ],
+  "election_2079": {
+    "margin_absolute": 2379,
+    "margin_pct": 3.33,
+    "winner_party": "NC",
+    "runner_up_party": "UML",
+    "winner_party_np": "नेपाली काँग्रेस",
+    "runner_up_party_np": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+    "rsp_candidate": "उध्दब अधिकारी",
+    "rsp_votes": 3444,
+    "rsp_vote_share": 4.82,
+    "rsp_rank": 4,
+    "winner_votes": 31270,
+    "winner_name": "डा. नारायण खड्का",
+    "total_valid_votes": 71455,
+    "total_candidates": 16,
+    "runner_up_name": "मन्जु कुमारी चौधरी",
+    "runner_up_votes": 28891,
+    "gap_to_winner_abs": 27826,
+    "gap_to_winner_pct": 38.94,
+    "candidates": [
+      {
+        "name": "डा. नारायण खड्का",
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 31270,
+        "rank": 1
+      },
+      {
+        "name": "मन्जु कुमारी चौधरी",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "party_abbrev": "UML",
+        "votes": 28891,
+        "rank": 2
+      },
+      {
+        "name": "धुर्व कुमार राय माझी",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 3915,
+        "rank": 3
+      },
+      {
+        "name": "उध्दब अधिकारी",
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 3444,
+        "rank": 4
+      },
+      {
+        "name": "गोपाल राई",
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 1906,
+        "rank": 5
+      },
+      {
+        "name": "राम प्रसाद चौलागाई",
+        "party": "नेपाल कम्युनिष्ट पार्टी (मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 637,
+        "rank": 6
+      },
+      {
+        "name": "केशर बहादुर मगर",
+        "party": "मंगोल नेशनल अर्गनाइजेसन",
+        "party_abbrev": "MNO",
+        "votes": 442,
+        "rank": 7
+      },
+      {
+        "name": "कृत नारायण चौधरी",
+        "party": "नागरिक उन्मुक्ति पार्टी",
+        "party_abbrev": "NUP",
+        "votes": 206,
+        "rank": 8
+      },
+      {
+        "name": "हरी बहादुर बुढाथोकी",
+        "party": "सचेत नेपाली पार्टी(एकल चुनाव चिन्ह)",
+        "party_abbrev": "सचेत नेपाली पार्टी(एकल चुनाव च",
+        "votes": 182,
+        "rank": 9
+      },
+      {
+        "name": "खुसी लाल ठाकुर",
+        "party": "लोकतान्त्रिक समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "LSP",
+        "votes": 146,
+        "rank": 10
+      },
+      {
+        "name": "राम श्रेष्‍ठ चौधरी",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 138,
+        "rank": 11
+      },
+      {
+        "name": "गोकर्ण राई",
+        "party": "राष्ट्रिय जनमुक्ति पार्टी",
+        "party_abbrev": "RJP",
+        "votes": 120,
+        "rank": 12
+      },
+      {
+        "name": "ललकु चौधरी",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी नेपाल",
+        "party_abbrev": "RPP-N",
+        "votes": 63,
+        "rank": 13
+      },
+      {
+        "name": "विष्‍णु वहादुर खत्री",
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "नेपाल मजदुर किसान पार्टी",
+        "votes": 44,
+        "rank": 14
+      },
+      {
+        "name": "मुकेश सहनि",
+        "party": "जनता प्रगतिशिल पार्टी, नेपाल",
+        "party_abbrev": "जनता प्रगतिशिल पार्टी, नेपाल",
+        "votes": 38,
+        "rank": 15
+      },
+      {
+        "name": "कम्पस बहादुर राई",
+        "party": "संघीय लोकतान्त्रिक राष्ट्रिय मञ्च",
+        "party_abbrev": "SLRM",
+        "votes": 13,
+        "rank": 16
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 142802,
+    "estimated_turnout": 87110,
+    "turnout_rate": 0.61,
+    "win_target": 26580,
+    "rsp_base_votes": 3444,
+    "swing_pool": 139358,
+    "votes_needed": 23136,
+    "required_capture_rate": 74.7,
+    "difficulty": "uphill",
+    "enp": 2.8,
+    "rsp_2079_votes": 3444,
+    "rsp_2079_share": 4.82
+  },
+  "total_voters": 142802,
+  "total_male": 71452,
+  "total_female": 71350,
+  "polling_stations": [
+    {
+      "name": "शारदा मा.वि. कटहरे",
+      "municipality": "चौदण्डीगढी नगरपालिका",
+      "ward": "1",
+      "total": 1511,
+      "male": 796,
+      "female": 715,
+      "swing_voters": 355,
+      "first_time": 65,
+      "top_community": {
+        "राई": 514,
+        "श्रेष्ठ": 126,
+        "कार्की": 75
+      }
+    },
+    {
+      "name": "श्री आ.वि., गढन्ता, चौदण्डी",
+      "municipality": "चौदण्डीगढी नगरपालिका",
+      "ward": "1",
+      "total": 1292,
+      "male": 659,
+      "female": 633,
+      "swing_voters": 259,
+      "first_time": 33,
+      "top_community": {
+        "राई": 642,
+        "तामाङ्ग": 186,
+        "राउत": 45
+      }
+    },
+    {
+      "name": "लौवागढी मा.वि., खैराहाझोडा",
+      "municipality": "चौदण्डीगढी नगरपालिका",
+      "ward": "10",
+      "total": 1027,
+      "male": 576,
+      "female": 451,
+      "swing_voters": 168,
+      "first_time": 16,
+      "top_community": {
+        "चौधरी": 287,
+        "मगर": 100,
+        "राई": 87
+      }
+    },
+    {
+      "name": "वडा समितिको कार्यालय वडा नं. १० हडिया",
+      "municipality": "चौदण्डीगढी नगरपालिका",
+      "ward": "10",
+      "total": 2669,
+      "male": 1324,
+      "female": 1345,
+      "swing_voters": 464,
+      "first_time": 85,
+      "top_community": {
+        "चौधरी": 712,
+        "राउत": 255,
+        "कार्की": 164
+      }
+    },
+    {
+      "name": "कौवाइदेवी आ.वि., झोरापाटा",
+      "municipality": "चौदण्डीगढी नगरपालिका",
+      "ward": "2",
+      "total": 1572,
+      "male": 810,
+      "female": 762,
+      "swing_voters": 271,
+      "first_time": 57,
+      "top_community": {
+        "राई": 239,
+        "सदा": 116,
+        "कटुवाल": 87
+      }
+    },
+    {
+      "name": "सिहँदेवी मा.वि., माडिवास",
+      "municipality": "चौदण्डीगढी नगरपालिका",
+      "ward": "2",
+      "total": 1791,
+      "male": 918,
+      "female": 873,
+      "swing_voters": 303,
+      "first_time": 53,
+      "top_community": {
+        "राई": 381,
+        "खड्का": 180,
+        "कार्की": 136
+      }
+    },
+    {
+      "name": "मा.वि. आम्साल",
+      "municipality": "चौदण्डीगढी नगरपालिका",
+      "ward": "3",
+      "total": 3261,
+      "male": 1606,
+      "female": 1655,
+      "swing_voters": 589,
+      "first_time": 105,
+      "top_community": {
+        "राई": 1609,
+        "मगर": 272,
+        "तामाङ्ग": 189
+      }
+    },
+    {
+      "name": "नारद आदर्श मा.वि. वर्षेडांडा, बसाहा",
+      "municipality": "चौदण्डीगढी नगरपालिका",
+      "ward": "4",
+      "total": 5355,
+      "male": 2650,
+      "female": 2705,
+      "swing_voters": 993,
+      "first_time": 166,
+      "top_community": {
+        "राई": 2140,
+        "मगर": 552,
+        "तामाङ्ग": 338
+      }
+    },
+    {
+      "name": "मा.वि.,सिवाई, सुन्दरपुर",
+      "municipality": "चौदण्डीगढी नगरपालिका",
+      "ward": "5",
+      "total": 3348,
+      "male": 1632,
+      "female": 1716,
+      "swing_voters": 588,
+      "first_time": 73,
+      "top_community": {
+        "चौधरी": 1832,
+        "राई": 141,
+        "सदा": 101
+      }
+    },
+    {
+      "name": "शिव मा.वि. सुन्दरपुर",
+      "municipality": "चौदण्डीगढी नगरपालिका",
+      "ward": "5",
+      "total": 1338,
+      "male": 651,
+      "female": 687,
+      "swing_voters": 181,
+      "first_time": 25,
+      "top_community": {
+        "चौधरी": 622,
+        "बस्नेत": 55,
+        "कार्की": 48
+      }
+    },
+    {
+      "name": "कालिका मा.वी., सिर्वानी",
+      "municipality": "चौदण्डीगढी नगरपालिका",
+      "ward": "6",
+      "total": 2314,
+      "male": 1123,
+      "female": 1191,
+      "swing_voters": 420,
+      "first_time": 64,
+      "top_community": {
+        "राई": 356,
+        "कार्की": 261,
+        "खड्का": 142
+      }
+    },
+    {
+      "name": "ज्योति नमुना मा.वि., बेल्टार",
+      "municipality": "चौदण्डीगढी नगरपालिका",
+      "ward": "6",
+      "total": 1903,
+      "male": 934,
+      "female": 969,
+      "swing_voters": 376,
+      "first_time": 78,
+      "top_community": {
+        "राई": 474,
+        "मगर": 135,
+        "थापा": 98
+      }
+    },
+    {
+      "name": "पँचमी आ.वि., बेल्टार",
+      "municipality": "चौदण्डीगढी नगरपालिका",
+      "ward": "7",
+      "total": 4564,
+      "male": 2152,
+      "female": 2412,
+      "swing_voters": 905,
+      "first_time": 166,
+      "top_community": {
+        "राई": 1775,
+        "श्रेष्ठ": 179,
+        "मगर": 156
+      }
+    },
+    {
+      "name": "जनता मा.वि. लुङ्गीटार",
+      "municipality": "चौदण्डीगढी नगरपालिका",
+      "ward": "8",
+      "total": 1889,
+      "male": 946,
+      "female": 943,
+      "swing_voters": 414,
+      "first_time": 69,
+      "top_community": {
+        "राई": 914,
+        "मगर": 381,
+        "खड्का": 64
+      }
+    },
+    {
+      "name": "सरस्वती मा.वि. सावा, सिद्धिपुर",
+      "municipality": "चौदण्डीगढी नगरपालिका",
+      "ward": "8",
+      "total": 951,
+      "male": 490,
+      "female": 461,
+      "swing_voters": 194,
+      "first_time": 47,
+      "top_community": {
+        "मगर": 421,
+        "राई": 336,
+        "तामाङ्ग": 47
+      }
+    },
+    {
+      "name": "जनज्योती प्रा.वी., हँडिया पछवारी",
+      "municipality": "चौदण्डीगढी नगरपालिका",
+      "ward": "9",
+      "total": 2367,
+      "male": 1206,
+      "female": 1161,
+      "swing_voters": 453,
+      "first_time": 82,
+      "top_community": {
+        "चौधरी": 1014,
+        "कार्की": 118,
+        "राई": 116
+      }
+    },
+    {
+      "name": "नमूना जनता मा.वि., हँडिया",
+      "municipality": "चौदण्डीगढी नगरपालिका",
+      "ward": "9",
+      "total": 3197,
+      "male": 1593,
+      "female": 1604,
+      "swing_voters": 605,
+      "first_time": 115,
+      "top_community": {
+        "चौधरी": 589,
+        "खड्का": 309,
+        "कार्की": 221
+      }
+    },
+    {
+      "name": "जनप्रेमी माध्यामिक विद्यालय, पुर्वटोल",
+      "municipality": "त्रियुगा नगरपालिका",
+      "ward": "1",
+      "total": 3013,
+      "male": 1481,
+      "female": 1532,
+      "swing_voters": 451,
+      "first_time": 85,
+      "top_community": {
+        "चौधरी": 1386,
+        "राई": 362,
+        "सदा": 131
+      }
+    },
+    {
+      "name": "बालमन्दिर मा.वि., बोक्से",
+      "municipality": "त्रियुगा नगरपालिका",
+      "ward": "10",
+      "total": 5522,
+      "male": 2673,
+      "female": 2849,
+      "swing_voters": 1019,
+      "first_time": 251,
+      "top_community": {
+        "राई": 1148,
+        "मगर": 461,
+        "श्रेष्ठ": 316
+      }
+    },
+    {
+      "name": "त्रि.मा.वि. भवन, गाईघाट",
+      "municipality": "त्रियुगा नगरपालिका",
+      "ward": "11",
+      "total": 6328,
+      "male": 3053,
+      "female": 3274,
+      "swing_voters": 1210,
+      "first_time": 333,
+      "top_community": {
+        "राई": 974,
+        "कार्की": 401,
+        "श्रेष्ठ": 363
+      }
+    },
+    {
+      "name": "जनप्रेमी आ.वि., पुरानो गाईघाट",
+      "municipality": "त्रियुगा नगरपालिका",
+      "ward": "12",
+      "total": 4249,
+      "male": 2057,
+      "female": 2192,
+      "swing_voters": 826,
+      "first_time": 242,
+      "top_community": {
+        "चौधरी": 890,
+        "राई": 426,
+        "साह": 162
+      }
+    },
+    {
+      "name": "जनता नि.मा.वि., बहेडुवा",
+      "municipality": "त्रियुगा नगरपालिका",
+      "ward": "13",
+      "total": 1769,
+      "male": 859,
+      "female": 910,
+      "swing_voters": 324,
+      "first_time": 36,
+      "top_community": {
+        "चौधरी": 978,
+        "मगर": 73,
+        "कार्की": 48
+      }
+    },
+    {
+      "name": "जनता माध्यामिक विद्यालय, असारी",
+      "municipality": "त्रियुगा नगरपालिका",
+      "ward": "13",
+      "total": 2354,
+      "male": 1170,
+      "female": 1184,
+      "swing_voters": 424,
+      "first_time": 93,
+      "top_community": {
+        "राई": 337,
+        "दनुवार": 281,
+        "चौधरी": 205
+      }
+    },
+    {
+      "name": "श्री माध्यमिक विद्यालय,साउने",
+      "municipality": "त्रियुगा नगरपालिका",
+      "ward": "14",
+      "total": 1954,
+      "male": 1006,
+      "female": 948,
+      "swing_voters": 404,
+      "first_time": 78,
+      "top_community": {
+        "मगर": 785,
+        "राई": 671,
+        "माझी": 73
+      }
+    },
+    {
+      "name": "जनता मा.वि., रानीवास",
+      "municipality": "त्रियुगा नगरपालिका",
+      "ward": "15",
+      "total": 2244,
+      "male": 1166,
+      "female": 1078,
+      "swing_voters": 439,
+      "first_time": 73,
+      "top_community": {
+        "मगर": 931,
+        "राई": 814,
+        "कार्की": 56
+      }
+    },
+    {
+      "name": "सिद्धवती मा.वि., खाँबु",
+      "municipality": "त्रियुगा नगरपालिका",
+      "ward": "15",
+      "total": 529,
+      "male": 283,
+      "female": 246,
+      "swing_voters": 111,
+      "first_time": 25,
+      "top_community": {
+        "मगर": 195,
+        "खड्का": 49,
+        "बस्नेत": 40
+      }
+    },
+    {
+      "name": "मा.वि. चिलाउने",
+      "municipality": "त्रियुगा नगरपालिका",
+      "ward": "16",
+      "total": 2532,
+      "male": 1333,
+      "female": 1199,
+      "swing_voters": 495,
+      "first_time": 78,
+      "top_community": {
+        "राई": 669,
+        "मगर": 516,
+        "तामाङ्ग": 285
+      }
+    },
+    {
+      "name": "जनक मा.वि., खैजनपुर",
+      "municipality": "त्रियुगा नगरपालिका",
+      "ward": "2",
+      "total": 1962,
+      "male": 998,
+      "female": 964,
+      "swing_voters": 361,
+      "first_time": 106,
+      "top_community": {
+        "चौधरी": 456,
+        "कार्की": 243,
+        "राजधामी": 97
+      }
+    },
+    {
+      "name": "जनता मा.वि., जोगीदह",
+      "municipality": "त्रियुगा नगरपालिका",
+      "ward": "2",
+      "total": 2258,
+      "male": 1118,
+      "female": 1140,
+      "swing_voters": 353,
+      "first_time": 65,
+      "top_community": {
+        "चौधरी": 414,
+        "राजधामी": 211,
+        "कार्की": 185
+      }
+    },
+    {
+      "name": "जनता बहुमुखी क्याम्पस, मोतिगडा",
+      "municipality": "त्रियुगा नगरपालिका",
+      "ward": "3",
+      "total": 5878,
+      "male": 2839,
+      "female": 3039,
+      "swing_voters": 1066,
+      "first_time": 265,
+      "top_community": {
+        "चौधरी": 1249,
+        "राई": 492,
+        "कार्की": 336
+      }
+    },
+    {
+      "name": "राष्ट्रिय मा.वि., वगाहा",
+      "municipality": "त्रियुगा नगरपालिका",
+      "ward": "4",
+      "total": 4198,
+      "male": 2043,
+      "female": 2154,
+      "swing_voters": 748,
+      "first_time": 114,
+      "top_community": {
+        "राई": 426,
+        "कार्की": 272,
+        "मगर": 255
+      }
+    },
+    {
+      "name": "जनज्योति आधारभूत विद्यालय, देउरी",
+      "municipality": "त्रियुगा नगरपालिका",
+      "ward": "5",
+      "total": 1803,
+      "male": 882,
+      "female": 921,
+      "swing_voters": 324,
+      "first_time": 62,
+      "top_community": {
+        "चौधरी": 661,
+        "राई": 127,
+        "मगर": 58
+      }
+    },
+    {
+      "name": "जनता मा.वि., दमौती",
+      "municipality": "त्रियुगा नगरपालिका",
+      "ward": "5",
+      "total": 1166,
+      "male": 644,
+      "female": 522,
+      "swing_voters": 219,
+      "first_time": 37,
+      "top_community": {
+        "मगर": 284,
+        "राई": 242,
+        "थापा": 46
+      }
+    },
+    {
+      "name": "जनता मा.वि., श्रीपुर",
+      "municipality": "त्रियुगा नगरपालिका",
+      "ward": "5",
+      "total": 2109,
+      "male": 1040,
+      "female": 1069,
+      "swing_voters": 359,
+      "first_time": 79,
+      "top_community": {
+        "राई": 345,
+        "मगर": 270,
+        "कार्की": 151
+      }
+    },
+    {
+      "name": "जनता मा.वि., देउरी",
+      "municipality": "त्रियुगा नगरपालिका",
+      "ward": "6",
+      "total": 4230,
+      "male": 2117,
+      "female": 2113,
+      "swing_voters": 711,
+      "first_time": 148,
+      "top_community": {
+        "चौधरी": 1142,
+        "कार्की": 223,
+        "मगर": 169
+      }
+    },
+    {
+      "name": "पञ्चकन्या मा.वि., पात्लेवास",
+      "municipality": "त्रियुगा नगरपालिका",
+      "ward": "6",
+      "total": 1444,
+      "male": 768,
+      "female": 676,
+      "swing_voters": 224,
+      "first_time": 47,
+      "top_community": {
+        "कार्की": 212,
+        "राउत": 141,
+        "खड्का": 87
+      }
+    },
+    {
+      "name": "जनज्योति मा.वि., चुहाडे",
+      "municipality": "त्रियुगा नगरपालिका",
+      "ward": "7",
+      "total": 1108,
+      "male": 551,
+      "female": 557,
+      "swing_voters": 139,
+      "first_time": 16,
+      "top_community": {
+        "दनुवार": 458,
+        "माझी": 61,
+        "राउत": 50
+      }
+    },
+    {
+      "name": "बाल हित आधारभूत विद्यालय भन्टावारी",
+      "municipality": "त्रियुगा नगरपालिका",
+      "ward": "7",
+      "total": 1871,
+      "male": 934,
+      "female": 937,
+      "swing_voters": 341,
+      "first_time": 74,
+      "top_community": {
+        "दनुवार": 276,
+        "राई": 162,
+        "कार्की": 152
+      }
+    },
+    {
+      "name": "मा.वि., कालीखोला",
+      "municipality": "त्रियुगा नगरपालिका",
+      "ward": "7",
+      "total": 2303,
+      "male": 1192,
+      "female": 1111,
+      "swing_voters": 417,
+      "first_time": 99,
+      "top_community": {
+        "मगर": 419,
+        "कार्की": 290,
+        "राई": 197
+      }
+    },
+    {
+      "name": "खाट मन्दिर आधारभूत विद्यालय, शाहीखोला",
+      "municipality": "त्रियुगा नगरपालिका",
+      "ward": "8",
+      "total": 2389,
+      "male": 1168,
+      "female": 1221,
+      "swing_voters": 349,
+      "first_time": 93,
+      "top_community": {
+        "दनुवार": 648,
+        "कार्की": 272,
+        "खड्का": 164
+      }
+    },
+    {
+      "name": "जनता आधारभूत विद्यालय, झोरा",
+      "municipality": "त्रियुगा नगरपालिका",
+      "ward": "8",
+      "total": 1499,
+      "male": 741,
+      "female": 758,
+      "swing_voters": 252,
+      "first_time": 52,
+      "top_community": {
+        "चौधरी": 514,
+        "कार्की": 112,
+        "दनुवार": 71
+      }
+    },
+    {
+      "name": "अम्वेवर मा.वि., राजावास",
+      "municipality": "त्रियुगा नगरपालिका",
+      "ward": "9",
+      "total": 1969,
+      "male": 940,
+      "female": 1029,
+      "swing_voters": 302,
+      "first_time": 55,
+      "top_community": {
+        "दनुवार": 1018,
+        "कार्की": 155,
+        "श्रेष्ठ": 100
+      }
+    },
+    {
+      "name": "आ.वि. रातमाटे",
+      "municipality": "त्रियुगा नगरपालिका",
+      "ward": "9",
+      "total": 1574,
+      "male": 790,
+      "female": 784,
+      "swing_voters": 235,
+      "first_time": 54,
+      "top_community": {
+        "सदा": 168,
+        "चौधरी": 160,
+        "मगर": 114
+      }
+    },
+    {
+      "name": "जनता वेल्का मा.वि., पुरन्दह",
+      "municipality": "वेलका नगरपालिका",
+      "ward": "1",
+      "total": 4190,
+      "male": 2035,
+      "female": 2155,
+      "swing_voters": 774,
+      "first_time": 143,
+      "top_community": {
+        "चौधरी": 1417,
+        "कार्की": 206,
+        "तामाङ्ग": 179
+      }
+    },
+    {
+      "name": "सप्तकौशीका मा.वि., भागलपुर",
+      "municipality": "वेलका नगरपालिका",
+      "ward": "2",
+      "total": 4670,
+      "male": 2438,
+      "female": 2232,
+      "swing_voters": 774,
+      "first_time": 141,
+      "top_community": {
+        "चौधरी": 781,
+        "राई": 528,
+        "तामाङ्ग": 244
+      }
+    },
+    {
+      "name": "कोशी जनता मा.वि., रामपुर",
+      "municipality": "वेलका नगरपालिका",
+      "ward": "3",
+      "total": 4733,
+      "male": 2458,
+      "female": 2275,
+      "swing_voters": 752,
+      "first_time": 135,
+      "top_community": {
+        "चौधरी": 699,
+        "राई": 654,
+        "श्रेष्ठ": 357
+      }
+    },
+    {
+      "name": "जनता मा.वि.,गुरङ्गचौरी",
+      "municipality": "वेलका नगरपालिका",
+      "ward": "4",
+      "total": 3523,
+      "male": 1812,
+      "female": 1711,
+      "swing_voters": 597,
+      "first_time": 133,
+      "top_community": {
+        "राई": 361,
+        "मगर": 275,
+        "आचार्य": 197
+      }
+    },
+    {
+      "name": "देउराली आ.वि., गलेनी",
+      "municipality": "वेलका नगरपालिका",
+      "ward": "5",
+      "total": 5158,
+      "male": 2650,
+      "female": 2508,
+      "swing_voters": 1026,
+      "first_time": 189,
+      "top_community": {
+        "राई": 1127,
+        "मगर": 725,
+        "कार्की": 232
+      }
+    },
+    {
+      "name": "जनता मा.वि.,पुवारेथुम्का",
+      "municipality": "वेलका नगरपालिका",
+      "ward": "6",
+      "total": 3069,
+      "male": 1645,
+      "female": 1424,
+      "swing_voters": 659,
+      "first_time": 98,
+      "top_community": {
+        "राई": 1854,
+        "मगर": 310,
+        "माझी": 192
+      }
+    },
+    {
+      "name": "मैनामैनी मा.वि.मूलगाउँ",
+      "municipality": "वेलका नगरपालिका",
+      "ward": "7",
+      "total": 2150,
+      "male": 1082,
+      "female": 1068,
+      "swing_voters": 395,
+      "first_time": 44,
+      "top_community": {
+        "राई": 1747,
+        "तामाङ्ग": 159,
+        "कार्की": 31
+      }
+    },
+    {
+      "name": "नि.मा.वी. डुङखोला",
+      "municipality": "वेलका नगरपालिका",
+      "ward": "8",
+      "total": 3381,
+      "male": 1743,
+      "female": 1638,
+      "swing_voters": 704,
+      "first_time": 113,
+      "top_community": {
+        "राई": 2115,
+        "थापा": 158,
+        "माझी": 142
+      }
+    },
+    {
+      "name": "वरपिपल मा.वि., कमलाबारी",
+      "municipality": "वेलका नगरपालिका",
+      "ward": "9",
+      "total": 3326,
+      "male": 1677,
+      "female": 1649,
+      "swing_voters": 584,
+      "first_time": 105,
+      "top_community": {
+        "राई": 631,
+        "कार्की": 236,
+        "विश्वकर्मा": 195
+      }
+    }
+  ],
+  "rsp_members": {
+    "total": 2979,
+    "members": []
+  },
+  "swing_voters": 25906,
+  "female_ratio": 50.0,
+  "first_time_voters": 5060,
+  "top_communities": {
+    "राई": 26133,
+    "चौधरी": 16008,
+    "मगर": 7857,
+    "कार्की": 4836,
+    "दनुवार": 2752,
+    "तामाङ्ग": 1627,
+    "श्रेष्ठ": 1441,
+    "खड्का": 995,
+    "सदा": 516,
+    "राउत": 491,
+    "माझी": 468,
+    "राजधामी": 308,
+    "थापा": 302,
+    "आचार्य": 197,
+    "विश्वकर्मा": 195,
+    "साह": 162,
+    "बस्नेत": 95,
+    "कटुवाल": 87
+  },
+  "age_distribution": {
+    "36-50": 43253,
+    "26-35": 36545,
+    "51-65": 29197,
+    "65+": 20590,
+    "18-25": 13220
+  },
+  "average_age": 45.1,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Kshetri": 75532,
+      "Rai": 55616,
+      "Magar": 45312,
+      "Tharu": 25806,
+      "Tamang": 23304,
+      "Bishwokarma": 18628,
+      "Brahman - Hill": 15890,
+      "Newa: (Newar)": 11937,
+      "Danuwar": 10098,
+      "Pariyar": 9868,
+      "Mijar": 4660,
+      "Sunuwar": 2609,
+      "Majhi": 1656,
+      "Thakuri": 1590,
+      "Gharti/Bhujel": 551,
+      "Sherpa": 175
+    },
+    "religion": {
+      "hindu": 238383,
+      "kirat": 44128,
+      "bouddha": 39731,
+      "christian": 10040,
+      "prakriti": 4166,
+      "islam": 2716,
+      "bahai": 12,
+      "bon": 6,
+      "jain": 4,
+      "sikha": 3
+    },
+    "mother_tongue": {
+      "Nepali": 173894,
+      "Magar Dhut": 37525,
+      "Tharu": 26918,
+      "Chamling": 22821,
+      "Tamang": 18521,
+      "Maithili": 12946,
+      "Bantawa": 11429,
+      "Rai": 5797,
+      "Danuwar": 4808,
+      "Nepalbhasha (Newari)": 4759,
+      "Puma": 1868,
+      "Sunuwar": 1284,
+      "Done": 1120,
+      "Thulung": 982,
+      "Wambule": 296,
+      "Sherpa": 168,
+      "Tilung": 156,
+      "Majhi": 93,
+      "Others": 43,
+      "Koyee": 37
+    },
+    "literacy": {
+      "read_write": 240063,
+      "read_only": 768,
+      "cannot_read_write": 70632,
+      "total": 311470
+    },
+    "marital_status": {
+      "never_married": 92516,
+      "married": 172287,
+      "widow": 11950,
+      "divorced": 442,
+      "separated": 1459
+    },
+    "total_ethnic_groups": 16,
+    "census_population": 340721,
+    "census_pop_male": 163738,
+    "census_pop_female": 176983
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 72527,
+    "total_parties": 47,
+    "winner_party": "CPN-ML",
+    "winner_party_np": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+    "winner_votes": 23836,
+    "rsp_votes": 7337,
+    "rsp_vote_share": 10.12,
+    "rsp_rank": 4,
+    "rsp_gap_to_winner": 16499,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 23836,
+        "vote_share": 32.87
+      },
+      {
+        "rank": 2,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 19476,
+        "vote_share": 26.85
+      },
+      {
+        "rank": 3,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 9739,
+        "vote_share": 13.43
+      },
+      {
+        "rank": 4,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 7337,
+        "vote_share": 10.12
+      },
+      {
+        "rank": 5,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 4375,
+        "vote_share": 6.03
+      },
+      {
+        "rank": 6,
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 1879,
+        "vote_share": 2.59
+      },
+      {
+        "rank": 7,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 1628,
+        "vote_share": 2.24
+      },
+      {
+        "rank": 8,
+        "party": "नागरिक उन्मुक्ति पार्टी",
+        "party_abbrev": "NUP",
+        "votes": 1336,
+        "vote_share": 1.84
+      },
+      {
+        "rank": 9,
+        "party": "मंगोल नेशनल अर्गनाइजेशन",
+        "party_abbrev": "MNO",
+        "votes": 521,
+        "vote_share": 0.72
+      },
+      {
+        "rank": 10,
+        "party": "नेपाल कम्युनिष्ट पार्टी(मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 430,
+        "vote_share": 0.59
+      }
+    ]
+  }
+}

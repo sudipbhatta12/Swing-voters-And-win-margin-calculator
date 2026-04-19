@@ -1,0 +1,1444 @@
+{
+  "province": "Lumbini Province",
+  "district": "Bardiya",
+  "constituency": 1,
+  "local_levels": [
+    "गुलरिया नगरपालिका",
+    "बढैयाताल गाउँपालिका",
+    "बाँसगढी नगरपालिका",
+    "बारबर्दिया नगरपालिका"
+  ],
+  "rsp_members": {
+    "total": 2404,
+    "members": []
+  },
+  "election_2079": {
+    "margin_absolute": 4456,
+    "margin_pct": 4.55,
+    "winner_party": "NC",
+    "runner_up_party": "UML",
+    "winner_party_np": "नेपाली काँग्रेस",
+    "runner_up_party_np": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+    "rsp_candidate": "प्रवेश भुसाल",
+    "rsp_votes": 11004,
+    "rsp_vote_share": 11.23,
+    "rsp_rank": 4,
+    "winner_votes": 30611,
+    "winner_name": "संजय कुमार गौतम",
+    "total_valid_votes": 97981,
+    "total_candidates": 10,
+    "runner_up_name": "लक्ष्मणराज ज्ञवाली",
+    "runner_up_votes": 26155,
+    "gap_to_winner_abs": 19607,
+    "gap_to_winner_pct": 20.01,
+    "candidates": [
+      {
+        "name": "संजय कुमार गौतम",
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 30611,
+        "rank": 1
+      },
+      {
+        "name": "लक्ष्मणराज ज्ञवाली",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "party_abbrev": "UML",
+        "votes": 26155,
+        "rank": 2
+      },
+      {
+        "name": "ठाकुर सिंह थारु",
+        "party": "नागरिक उन्मुक्ति पार्टी",
+        "party_abbrev": "NUP",
+        "votes": 23993,
+        "rank": 3
+      },
+      {
+        "name": "प्रवेश भुसाल",
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 11004,
+        "rank": 4
+      },
+      {
+        "name": "सोहराव पठान",
+        "party": "जनमत पार्टी",
+        "party_abbrev": "Janmat",
+        "votes": 2355,
+        "rank": 5
+      },
+      {
+        "name": "सूर्य बहादुर सिंह",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 2266,
+        "rank": 6
+      },
+      {
+        "name": "रेशम बहादुर खत्री",
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 1000,
+        "rank": 7
+      },
+      {
+        "name": "देवी प्रसाद तिवारी",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 224,
+        "rank": 8
+      },
+      {
+        "name": "रामरतन थारु",
+        "party": "नेश्नलिष्ट पिपल्स पार्टी",
+        "party_abbrev": "नेश्नलिष्ट पिपल्स पार्टी",
+        "votes": 207,
+        "rank": 9
+      },
+      {
+        "name": "हरिलाल न्यौपाने",
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "नेपाल मजदुर किसान पार्टी",
+        "votes": 166,
+        "rank": 10
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 168030,
+    "estimated_turnout": 105861,
+    "turnout_rate": 0.63,
+    "win_target": 26019,
+    "rsp_base_votes": 11004,
+    "swing_pool": 157026,
+    "votes_needed": 15015,
+    "required_capture_rate": 44.5,
+    "difficulty": "challenging",
+    "enp": 4.1,
+    "rsp_2079_votes": 11004,
+    "rsp_2079_share": 11.23
+  },
+  "total_voters": 168030,
+  "total_male": 83803,
+  "total_female": 84227,
+  "polling_stations": [
+    {
+      "name": "जगन्नाथ गुरुबाबा आधारभूत विद्यालय., पन्द्र नं.",
+      "municipality": "गुलरिया नगरपालिका",
+      "ward": "1",
+      "total": 2959,
+      "male": 1445,
+      "female": 1514,
+      "swing_voters": 466,
+      "first_time": 88,
+      "top_community": {
+        "चौधरी": 518,
+        "थारु": 486,
+        "थरुनी": 149
+      }
+    },
+    {
+      "name": "हेल्थपोष्ट खैरापुर",
+      "municipality": "गुलरिया नगरपालिका",
+      "ward": "1",
+      "total": 1505,
+      "male": 819,
+      "female": 686,
+      "swing_voters": 258,
+      "first_time": 51,
+      "top_community": {
+        "यादव": 650,
+        "वन्जारा": 98,
+        "चमार": 75
+      }
+    },
+    {
+      "name": "क्षेत्रपाल मेवालाल बबई आ.वि. रत्नापुर",
+      "municipality": "गुलरिया नगरपालिका",
+      "ward": "10",
+      "total": 1840,
+      "male": 1062,
+      "female": 778,
+      "swing_voters": 275,
+      "first_time": 72,
+      "top_community": {
+        "मल्लाह": 330,
+        "लोध": 248,
+        "पासी": 138
+      }
+    },
+    {
+      "name": "ने.रा.मा.बि. प्रयागपुर",
+      "municipality": "गुलरिया नगरपालिका",
+      "ward": "10",
+      "total": 1852,
+      "male": 1012,
+      "female": 840,
+      "swing_voters": 317,
+      "first_time": 51,
+      "top_community": {
+        "थारु": 438,
+        "बेहना": 151,
+        "लोध": 136
+      }
+    },
+    {
+      "name": "गौरीशंकर मा.वि., डल्लापुर",
+      "municipality": "गुलरिया नगरपालिका",
+      "ward": "11",
+      "total": 1393,
+      "male": 751,
+      "female": 642,
+      "swing_voters": 281,
+      "first_time": 64,
+      "top_community": {
+        "खाँ": 190,
+        "खटिक": 160,
+        "यादव": 147
+      }
+    },
+    {
+      "name": "लालपुर मदरसा आ.वि.",
+      "municipality": "गुलरिया नगरपालिका",
+      "ward": "11",
+      "total": 2166,
+      "male": 1193,
+      "female": 973,
+      "swing_voters": 417,
+      "first_time": 82,
+      "top_community": {
+        "थारु": 292,
+        "रैदास": 154,
+        "खाँ": 153
+      }
+    },
+    {
+      "name": "आ.वि. दुधा",
+      "municipality": "गुलरिया नगरपालिका",
+      "ward": "12",
+      "total": 1185,
+      "male": 633,
+      "female": 552,
+      "swing_voters": 216,
+      "first_time": 43,
+      "top_community": {
+        "खाँ": 346,
+        "चमार": 144,
+        "थारु": 124
+      }
+    },
+    {
+      "name": "ने.रा.मा.बि. भैंसाही",
+      "municipality": "गुलरिया नगरपालिका",
+      "ward": "12",
+      "total": 2743,
+      "male": 1349,
+      "female": 1394,
+      "swing_voters": 447,
+      "first_time": 79,
+      "top_community": {
+        "थारु": 1623,
+        "थरुनी": 230,
+        "चौधरी": 228
+      }
+    },
+    {
+      "name": "ने.रा. शम्भुशरण मा.वि. खैरापुर",
+      "municipality": "गुलरिया नगरपालिका",
+      "ward": "2",
+      "total": 3493,
+      "male": 1759,
+      "female": 1734,
+      "swing_voters": 582,
+      "first_time": 148,
+      "top_community": {
+        "थारु": 338,
+        "यादव": 222,
+        "खैराहा": 193
+      }
+    },
+    {
+      "name": "ने.रा.आ.वि. तेजिपुर",
+      "municipality": "गुलरिया नगरपालिका",
+      "ward": "3",
+      "total": 3098,
+      "male": 1754,
+      "female": 1344,
+      "swing_voters": 541,
+      "first_time": 107,
+      "top_community": {
+        "गोडिया": 853,
+        "यादव": 631,
+        "चमार": 186
+      }
+    },
+    {
+      "name": "ध्रुब मा.वि. तुल्सीपुर",
+      "municipality": "गुलरिया नगरपालिका",
+      "ward": "4",
+      "total": 3396,
+      "male": 1647,
+      "female": 1749,
+      "swing_voters": 549,
+      "first_time": 93,
+      "top_community": {
+        "थारु": 763,
+        "चौधरी": 536,
+        "थरुनी": 210
+      }
+    },
+    {
+      "name": "बबई क्याम्पस तुलापुर",
+      "municipality": "गुलरिया नगरपालिका",
+      "ward": "4",
+      "total": 2466,
+      "male": 1225,
+      "female": 1241,
+      "swing_voters": 411,
+      "first_time": 95,
+      "top_community": {
+        "गोडिया": 480,
+        "ज्ञवाली": 90,
+        "लोध": 80
+      }
+    },
+    {
+      "name": "वालमन्दिर आ.वि., गुलरिया",
+      "municipality": "गुलरिया नगरपालिका",
+      "ward": "5",
+      "total": 3437,
+      "male": 1669,
+      "female": 1768,
+      "swing_voters": 588,
+      "first_time": 127,
+      "top_community": {
+        "थारु": 906,
+        "चौधरी": 590,
+        "थरुनी": 234
+      }
+    },
+    {
+      "name": "बंगलामुखी राधाकृष्ण थारू मा.वि.",
+      "municipality": "गुलरिया नगरपालिका",
+      "ward": "6",
+      "total": 3347,
+      "male": 1653,
+      "female": 1694,
+      "swing_voters": 625,
+      "first_time": 163,
+      "top_community": {
+        "गोडिया": 194,
+        "शर्मा": 134,
+        "मनिहार": 112
+      }
+    },
+    {
+      "name": "कृषि भवन गुलरिया",
+      "municipality": "गुलरिया नगरपालिका",
+      "ward": "7",
+      "total": 2924,
+      "male": 1553,
+      "female": 1371,
+      "swing_voters": 567,
+      "first_time": 139,
+      "top_community": {
+        "यादव": 651,
+        "गोडिया": 366,
+        "धोवी": 144
+      }
+    },
+    {
+      "name": "कोठिया आ.वि. कोठिया",
+      "municipality": "गुलरिया नगरपालिका",
+      "ward": "8",
+      "total": 1663,
+      "male": 812,
+      "female": 851,
+      "swing_voters": 315,
+      "first_time": 40,
+      "top_community": {
+        "थारु": 986,
+        "चौधरी": 198,
+        "थरुनी": 167
+      }
+    },
+    {
+      "name": "महाकबि देबकोटा माध्यमिक बिद्यालय",
+      "municipality": "गुलरिया नगरपालिका",
+      "ward": "8",
+      "total": 2176,
+      "male": 1209,
+      "female": 967,
+      "swing_voters": 389,
+      "first_time": 79,
+      "top_community": {
+        "लोध": 848,
+        "पासी": 190,
+        "श्रीवास्तव": 71
+      }
+    },
+    {
+      "name": "‌‍ॐ शान्ति आधारभूत विद्यालय पदमपुर डब्बा",
+      "municipality": "गुलरिया नगरपालिका",
+      "ward": "9",
+      "total": 3839,
+      "male": 2077,
+      "female": 1762,
+      "swing_voters": 589,
+      "first_time": 129,
+      "top_community": {
+        "गोडिया": 519,
+        "लोध": 438,
+        "थारु": 264
+      }
+    },
+    {
+      "name": "जगदम्बिका मा.वि., शान्तिपुर",
+      "municipality": "बढैयाताल गाउँपालिका",
+      "ward": "1",
+      "total": 1487,
+      "male": 701,
+      "female": 786,
+      "swing_voters": 221,
+      "first_time": 37,
+      "top_community": {
+        "सुनार": 234,
+        "मगर": 215,
+        "ठकुरी": 91
+      }
+    },
+    {
+      "name": "दीपज्योती मा.बि. डाँफे",
+      "municipality": "बढैयाताल गाउँपालिका",
+      "ward": "1",
+      "total": 3065,
+      "male": 1413,
+      "female": 1651,
+      "swing_voters": 519,
+      "first_time": 95,
+      "top_community": {
+        "सुनार": 425,
+        "क्षेत्री": 158,
+        "खत्री": 130
+      }
+    },
+    {
+      "name": "जागृती आधारभूत विद्यालय शिवशक्तिपुर",
+      "municipality": "बढैयाताल गाउँपालिका",
+      "ward": "2",
+      "total": 2690,
+      "male": 1304,
+      "female": 1386,
+      "swing_voters": 484,
+      "first_time": 93,
+      "top_community": {
+        "सुनार": 353,
+        "क्षेत्री": 144,
+        "पौडेल": 140
+      }
+    },
+    {
+      "name": "वडा नं. २ को कार्यालय, सीतापुर",
+      "municipality": "बढैयाताल गाउँपालिका",
+      "ward": "2",
+      "total": 2187,
+      "male": 1071,
+      "female": 1116,
+      "swing_voters": 345,
+      "first_time": 67,
+      "top_community": {
+        "सुनार": 151,
+        "मगर": 128,
+        "क्षेत्री": 85
+      }
+    },
+    {
+      "name": "ने. रा. आधारभूत विद्यालय गोब्रेपुर",
+      "municipality": "बढैयाताल गाउँपालिका",
+      "ward": "3",
+      "total": 1228,
+      "male": 644,
+      "female": 584,
+      "swing_voters": 165,
+      "first_time": 29,
+      "top_community": {
+        "थारु": 293,
+        "खटिक": 160,
+        "यादव": 57
+      }
+    },
+    {
+      "name": "ने. रा. सरस्वती आधारभूत विद्यालय सोरहवा",
+      "municipality": "बढैयाताल गाउँपालिका",
+      "ward": "3",
+      "total": 1152,
+      "male": 581,
+      "female": 571,
+      "swing_voters": 181,
+      "first_time": 46,
+      "top_community": {
+        "थारु": 552,
+        "थरुनी": 83,
+        "सुनार": 41
+      }
+    },
+    {
+      "name": "भवानी मा.बि. सिमरा",
+      "municipality": "बढैयाताल गाउँपालिका",
+      "ward": "3",
+      "total": 2119,
+      "male": 1107,
+      "female": 1012,
+      "swing_voters": 350,
+      "first_time": 66,
+      "top_community": {
+        "पौडेल": 155,
+        "कुर्मी": 136,
+        "थारु": 129
+      }
+    },
+    {
+      "name": "जनता आ.वि. भकारी",
+      "municipality": "बढैयाताल गाउँपालिका",
+      "ward": "4",
+      "total": 1210,
+      "male": 615,
+      "female": 595,
+      "swing_voters": 183,
+      "first_time": 33,
+      "top_community": {
+        "थारु": 733,
+        "थरुनी": 81,
+        "मंगता": 56
+      }
+    },
+    {
+      "name": "ज्ञानज्योती मा.बि. क्षेत्रनगर",
+      "municipality": "बढैयाताल गाउँपालिका",
+      "ward": "4",
+      "total": 2832,
+      "male": 1432,
+      "female": 1400,
+      "swing_voters": 469,
+      "first_time": 88,
+      "top_community": {
+        "थारु": 1139,
+        "चौधरी": 199,
+        "थरुनी": 175
+      }
+    },
+    {
+      "name": "ने.रा.इन्दिरा भुसाल मा.बि. बढैया",
+      "municipality": "बढैयाताल गाउँपालिका",
+      "ward": "5",
+      "total": 1721,
+      "male": 886,
+      "female": 835,
+      "swing_voters": 263,
+      "first_time": 44,
+      "top_community": {
+        "थारु": 1042,
+        "थरुनी": 159,
+        "पठान": 77
+      }
+    },
+    {
+      "name": "सरस्वती मा.बि. जगतिया",
+      "municipality": "बढैयाताल गाउँपालिका",
+      "ward": "5",
+      "total": 1731,
+      "male": 866,
+      "female": 865,
+      "swing_voters": 251,
+      "first_time": 46,
+      "top_community": {
+        "थारु": 810,
+        "थरुनी": 126,
+        "सुनार": 83
+      }
+    },
+    {
+      "name": "जनता आ.वि. भदोही",
+      "municipality": "बढैयाताल गाउँपालिका",
+      "ward": "6",
+      "total": 796,
+      "male": 375,
+      "female": 421,
+      "swing_voters": 130,
+      "first_time": 14,
+      "top_community": {
+        "थारु": 448,
+        "थरुनी": 46,
+        "चौधरी": 43
+      }
+    },
+    {
+      "name": "शारदा बहुमुखि क्याम्पस, मैनापोखर",
+      "municipality": "बढैयाताल गाउँपालिका",
+      "ward": "6",
+      "total": 1502,
+      "male": 729,
+      "female": 773,
+      "swing_voters": 224,
+      "first_time": 45,
+      "top_community": {
+        "थारु": 923,
+        "थरुनी": 91,
+        "पौडेल": 72
+      }
+    },
+    {
+      "name": "शारदा मा.वि. मैनापोखर",
+      "municipality": "बढैयाताल गाउँपालिका",
+      "ward": "6",
+      "total": 2258,
+      "male": 1111,
+      "female": 1147,
+      "swing_voters": 369,
+      "first_time": 74,
+      "top_community": {
+        "थारु": 1247,
+        "थरुनी": 242,
+        "चौधरी": 229
+      }
+    },
+    {
+      "name": "जोधा पशुपती आ.वि. सुरेन्द्रनगर",
+      "municipality": "बढैयाताल गाउँपालिका",
+      "ward": "7",
+      "total": 1198,
+      "male": 573,
+      "female": 625,
+      "swing_voters": 186,
+      "first_time": 39,
+      "top_community": {
+        "थारु": 363,
+        "सुनार": 106,
+        "थरुनी": 64
+      }
+    },
+    {
+      "name": "ने. रा. आधारभूत विद्यालय, पडरिया",
+      "municipality": "बढैयाताल गाउँपालिका",
+      "ward": "7",
+      "total": 1766,
+      "male": 890,
+      "female": 876,
+      "swing_voters": 291,
+      "first_time": 63,
+      "top_community": {
+        "थारु": 356,
+        "रैदास": 96,
+        "रानाभाट": 93
+      }
+    },
+    {
+      "name": "युबक आ.वि. बोकटिया",
+      "municipality": "बढैयाताल गाउँपालिका",
+      "ward": "7",
+      "total": 1172,
+      "male": 584,
+      "female": 588,
+      "swing_voters": 200,
+      "first_time": 34,
+      "top_community": {
+        "थारु": 674,
+        "थरुनी": 112,
+        "चौधरी": 76
+      }
+    },
+    {
+      "name": "ने.रा.मयूर आ.वि. मयूरवस्ती",
+      "municipality": "बढैयाताल गाउँपालिका",
+      "ward": "8",
+      "total": 1293,
+      "male": 606,
+      "female": 687,
+      "swing_voters": 237,
+      "first_time": 51,
+      "top_community": {
+        "थारु": 281,
+        "चौधरी": 222,
+        "थरुनी": 70
+      }
+    },
+    {
+      "name": "विद्याज्योती मा. वि. स्याउलीबजार",
+      "municipality": "बढैयाताल गाउँपालिका",
+      "ward": "8",
+      "total": 2023,
+      "male": 984,
+      "female": 1039,
+      "swing_voters": 340,
+      "first_time": 76,
+      "top_community": {
+        "पौडेल": 132,
+        "क्षेत्री": 107,
+        "सुनार": 98
+      }
+    },
+    {
+      "name": "सितला महिला नमुना आ.वि.. सितलाबजार",
+      "municipality": "बढैयाताल गाउँपालिका",
+      "ward": "8",
+      "total": 1537,
+      "male": 723,
+      "female": 814,
+      "swing_voters": 264,
+      "first_time": 59,
+      "top_community": {
+        "श्रेष्ठ": 118,
+        "सार्की": 110,
+        "सुनार": 70
+      }
+    },
+    {
+      "name": "जयकालिका मा.बि. मुनालवस्ती",
+      "municipality": "बढैयाताल गाउँपालिका",
+      "ward": "9",
+      "total": 3073,
+      "male": 1541,
+      "female": 1531,
+      "swing_voters": 463,
+      "first_time": 85,
+      "top_community": {
+        "थारु": 1379,
+        "चौधरी": 227,
+        "थरुनी": 174
+      }
+    },
+    {
+      "name": "लक्ष्मी मा.बि. चेपाङ",
+      "municipality": "बाँसगढी नगरपालिका",
+      "ward": "1",
+      "total": 1717,
+      "male": 824,
+      "female": 893,
+      "swing_voters": 353,
+      "first_time": 96,
+      "top_community": {
+        "जैसी": 162,
+        "वि.क.": 114,
+        "कामी": 108
+      }
+    },
+    {
+      "name": "जनता मा.बि. बनमुढुवा",
+      "municipality": "बाँसगढी नगरपालिका",
+      "ward": "2",
+      "total": 2436,
+      "male": 1205,
+      "female": 1231,
+      "swing_voters": 460,
+      "first_time": 99,
+      "top_community": {
+        "थारु": 626,
+        "खत्री": 141,
+        "वली": 98
+      }
+    },
+    {
+      "name": "जीवनज्योती मा.बि. राँझा",
+      "municipality": "बाँसगढी नगरपालिका",
+      "ward": "2",
+      "total": 1716,
+      "male": 837,
+      "female": 879,
+      "swing_voters": 256,
+      "first_time": 37,
+      "top_community": {
+        "शाही": 160,
+        "चन्द": 140,
+        "मल्ल": 133
+      }
+    },
+    {
+      "name": "सरस्वती आ.वि. बेतहनी",
+      "municipality": "बाँसगढी नगरपालिका",
+      "ward": "2",
+      "total": 1273,
+      "male": 655,
+      "female": 618,
+      "swing_voters": 234,
+      "first_time": 56,
+      "top_community": {
+        "थारु": 480,
+        "थरुनी": 90,
+        "चन्द": 63
+      }
+    },
+    {
+      "name": "नव प्रभात आ.वि., बेलवा",
+      "municipality": "बाँसगढी नगरपालिका",
+      "ward": "3",
+      "total": 2632,
+      "male": 1322,
+      "female": 1310,
+      "swing_voters": 377,
+      "first_time": 65,
+      "top_community": {
+        "थारु": 1178,
+        "थरुनी": 164,
+        "खत्री": 106
+      }
+    },
+    {
+      "name": "पृथ्वी मा.वि., लखना",
+      "municipality": "बाँसगढी नगरपालिका",
+      "ward": "3",
+      "total": 3250,
+      "male": 1599,
+      "female": 1651,
+      "swing_voters": 526,
+      "first_time": 109,
+      "top_community": {
+        "थारु": 1526,
+        "थरुनी": 256,
+        "खत्री": 92
+      }
+    },
+    {
+      "name": "अ.स.द.च.आ.वि. मटेरिया",
+      "municipality": "बाँसगढी नगरपालिका",
+      "ward": "4",
+      "total": 2452,
+      "male": 1216,
+      "female": 1236,
+      "swing_voters": 436,
+      "first_time": 83,
+      "top_community": {
+        "थारु": 515,
+        "पौडेल": 144,
+        "अधिकारी": 136
+      }
+    },
+    {
+      "name": "ने.रा.मा.बि. लक्ष्मणपुर",
+      "municipality": "बाँसगढी नगरपालिका",
+      "ward": "4",
+      "total": 2210,
+      "male": 1102,
+      "female": 1108,
+      "swing_voters": 436,
+      "first_time": 90,
+      "top_community": {
+        "थारु": 706,
+        "चौधरी": 664,
+        "थरुनी": 189
+      }
+    },
+    {
+      "name": "प्रभात आ.वि. मदाहा",
+      "municipality": "बाँसगढी नगरपालिका",
+      "ward": "4",
+      "total": 2298,
+      "male": 1120,
+      "female": 1178,
+      "swing_voters": 372,
+      "first_time": 67,
+      "top_community": {
+        "थारु": 797,
+        "चौधरी": 160,
+        "थरुनी": 159
+      }
+    },
+    {
+      "name": "ने.रा.मा.वि. बाँसगढी",
+      "municipality": "बाँसगढी नगरपालिका",
+      "ward": "5",
+      "total": 5119,
+      "male": 2508,
+      "female": 2611,
+      "swing_voters": 876,
+      "first_time": 178,
+      "top_community": {
+        "थारु": 1574,
+        "थरुनी": 298,
+        "पौडेल": 201
+      }
+    },
+    {
+      "name": "आदर्श मा. वि. मोतीपुर",
+      "municipality": "बाँसगढी नगरपालिका",
+      "ward": "6",
+      "total": 911,
+      "male": 475,
+      "female": 436,
+      "swing_voters": 172,
+      "first_time": 29,
+      "top_community": {
+        "थारु": 542,
+        "थरुनी": 98,
+        "चौधरी": 46
+      }
+    },
+    {
+      "name": "जनप्रिय मा.बि. बिजयनगर",
+      "municipality": "बाँसगढी नगरपालिका",
+      "ward": "6",
+      "total": 4674,
+      "male": 2282,
+      "female": 2392,
+      "swing_voters": 708,
+      "first_time": 159,
+      "top_community": {
+        "थारु": 1579,
+        "चौधरी": 656,
+        "थरुनी": 421
+      }
+    },
+    {
+      "name": "कालीगण्डकी आ.वि. बसन्ता",
+      "municipality": "बाँसगढी नगरपालिका",
+      "ward": "7",
+      "total": 1855,
+      "male": 959,
+      "female": 896,
+      "swing_voters": 309,
+      "first_time": 51,
+      "top_community": {
+        "थारु": 818,
+        "यादव": 240,
+        "अहिर": 205
+      }
+    },
+    {
+      "name": "भृकुटी मा.वि. डेउढाकला",
+      "municipality": "बाँसगढी नगरपालिका",
+      "ward": "7",
+      "total": 1625,
+      "male": 815,
+      "female": 810,
+      "swing_voters": 282,
+      "first_time": 68,
+      "top_community": {
+        "थारु": 956,
+        "थरुनी": 126,
+        "चौधरी": 68
+      }
+    },
+    {
+      "name": "त्रि.मा.वि. ककौरा",
+      "municipality": "बाँसगढी नगरपालिका",
+      "ward": "8",
+      "total": 3983,
+      "male": 1922,
+      "female": 2061,
+      "swing_voters": 694,
+      "first_time": 144,
+      "top_community": {
+        "थारु": 1339,
+        "चौधरी": 225,
+        "थरुनी": 205
+      }
+    },
+    {
+      "name": "रामजानकी मा.बि. भैंसासुर",
+      "municipality": "बाँसगढी नगरपालिका",
+      "ward": "8",
+      "total": 2204,
+      "male": 1034,
+      "female": 1170,
+      "swing_voters": 416,
+      "first_time": 114,
+      "top_community": {
+        "थारु": 243,
+        "खत्री": 165,
+        "मगर": 113
+      }
+    },
+    {
+      "name": "बिश्वज्योती आधारभुत बिद्यालय ,कुइनेठी",
+      "municipality": "बाँसगढी नगरपालिका",
+      "ward": "9",
+      "total": 1777,
+      "male": 836,
+      "female": 941,
+      "swing_voters": 240,
+      "first_time": 49,
+      "top_community": {
+        "थारु": 966,
+        "थरुनी": 171,
+        "चौधरी": 93
+      }
+    },
+    {
+      "name": "लालिगुराँस मा.वि. माछागढ",
+      "municipality": "बाँसगढी नगरपालिका",
+      "ward": "9",
+      "total": 4485,
+      "male": 2164,
+      "female": 2320,
+      "swing_voters": 865,
+      "first_time": 194,
+      "top_community": {
+        "थारु": 942,
+        "शाही": 275,
+        "रावत": 211
+      }
+    },
+    {
+      "name": "गाविस भवन वैदी",
+      "municipality": "बारबर्दिया नगरपालिका",
+      "ward": "10",
+      "total": 3088,
+      "male": 1527,
+      "female": 1560,
+      "swing_voters": 496,
+      "first_time": 96,
+      "top_community": {
+        "थारु": 1399,
+        "चौधरी": 576,
+        "थरुनी": 245
+      }
+    },
+    {
+      "name": "बाल विद्या आधारभूत विद्यालय, सिमरहवा",
+      "municipality": "बारबर्दिया नगरपालिका",
+      "ward": "10",
+      "total": 2042,
+      "male": 1034,
+      "female": 1008,
+      "swing_voters": 345,
+      "first_time": 72,
+      "top_community": {
+        "थारु": 976,
+        "चौधरी": 620,
+        "थरुनी": 213
+      }
+    },
+    {
+      "name": "किसान मा.बि. फचकहवा",
+      "municipality": "बारबर्दिया नगरपालिका",
+      "ward": "11",
+      "total": 1217,
+      "male": 623,
+      "female": 594,
+      "swing_voters": 185,
+      "first_time": 18,
+      "top_community": {
+        "थारु": 626,
+        "चौधरी": 304,
+        "थरुनी": 129
+      }
+    },
+    {
+      "name": "नेपाल प्राज्ञिक आ.वि. जब्दी",
+      "municipality": "बारबर्दिया नगरपालिका",
+      "ward": "11",
+      "total": 1351,
+      "male": 652,
+      "female": 699,
+      "swing_voters": 214,
+      "first_time": 37,
+      "top_community": {
+        "थारु": 826,
+        "चौधरी": 244,
+        "थरुनी": 165
+      }
+    },
+    {
+      "name": "सिन्हा मा.वि., बेलभार",
+      "municipality": "बारबर्दिया नगरपालिका",
+      "ward": "11",
+      "total": 1659,
+      "male": 842,
+      "female": 817,
+      "swing_voters": 238,
+      "first_time": 58,
+      "top_community": {
+        "थारु": 810,
+        "चौधरी": 529,
+        "थरुनी": 160
+      }
+    },
+    {
+      "name": "कुश्मादेबी आ.वि. रानीपुर",
+      "municipality": "बारबर्दिया नगरपालिका",
+      "ward": "4",
+      "total": 2547,
+      "male": 1271,
+      "female": 1276,
+      "swing_voters": 317,
+      "first_time": 44,
+      "top_community": {
+        "थारु": 1942,
+        "थरुनी": 296,
+        "चौधरी": 94
+      }
+    },
+    {
+      "name": "पन्चजन्य मा.वि. पदनाह",
+      "municipality": "बारबर्दिया नगरपालिका",
+      "ward": "4",
+      "total": 2239,
+      "male": 1092,
+      "female": 1147,
+      "swing_voters": 400,
+      "first_time": 76,
+      "top_community": {
+        "थारु": 1571,
+        "थरुनी": 265,
+        "चौधरी": 99
+      }
+    },
+    {
+      "name": "जनप्रिय आ.वि. जब्दहवा",
+      "municipality": "बारबर्दिया नगरपालिका",
+      "ward": "5",
+      "total": 1418,
+      "male": 697,
+      "female": 721,
+      "swing_voters": 238,
+      "first_time": 25,
+      "top_community": {
+        "थारु": 890,
+        "चौधरी": 331,
+        "थरुनी": 182
+      }
+    },
+    {
+      "name": "जनशक्ति आ.वि. बनघुस्री",
+      "municipality": "बारबर्दिया नगरपालिका",
+      "ward": "5",
+      "total": 1278,
+      "male": 600,
+      "female": 678,
+      "swing_voters": 191,
+      "first_time": 28,
+      "top_community": {
+        "थारु": 915,
+        "थरुनी": 73,
+        "चौधरी": 31
+      }
+    },
+    {
+      "name": "ने.रा.आ.वि. तर्कापुर",
+      "municipality": "बारबर्दिया नगरपालिका",
+      "ward": "5",
+      "total": 1537,
+      "male": 764,
+      "female": 773,
+      "swing_voters": 239,
+      "first_time": 36,
+      "top_community": {
+        "थारु": 760,
+        "चौधरी": 274,
+        "थरुनी": 166
+      }
+    },
+    {
+      "name": "अंशुवर्मा मा.वि. जयनगर",
+      "municipality": "बारबर्दिया नगरपालिका",
+      "ward": "6",
+      "total": 1663,
+      "male": 764,
+      "female": 899,
+      "swing_voters": 292,
+      "first_time": 68,
+      "top_community": {
+        "थारु": 404,
+        "चौधरी": 152,
+        "गिरी": 135
+      }
+    },
+    {
+      "name": "सदाशिव बहुमुखी क्याम्पस, धामपुर",
+      "municipality": "बारबर्दिया नगरपालिका",
+      "ward": "6",
+      "total": 2983,
+      "male": 1464,
+      "female": 1519,
+      "swing_voters": 415,
+      "first_time": 57,
+      "top_community": {
+        "थारु": 1309,
+        "थरुनी": 256,
+        "चौधरी": 241
+      }
+    },
+    {
+      "name": "जनता मा.वि. रम्भापुर",
+      "municipality": "बारबर्दिया नगरपालिका",
+      "ward": "7",
+      "total": 1782,
+      "male": 878,
+      "female": 904,
+      "swing_voters": 325,
+      "first_time": 70,
+      "top_community": {
+        "थारु": 347,
+        "चौधरी": 264,
+        "मगर": 113
+      }
+    },
+    {
+      "name": "भानुभक्त मा.बि. सिउनिया",
+      "municipality": "बारबर्दिया नगरपालिका",
+      "ward": "7",
+      "total": 3356,
+      "male": 1637,
+      "female": 1719,
+      "swing_voters": 577,
+      "first_time": 107,
+      "top_community": {
+        "थारु": 1132,
+        "चौधरी": 442,
+        "थरुनी": 258
+      }
+    },
+    {
+      "name": "जनज्योती आ.वि. औरी",
+      "municipality": "बारबर्दिया नगरपालिका",
+      "ward": "8",
+      "total": 2421,
+      "male": 1149,
+      "female": 1272,
+      "swing_voters": 405,
+      "first_time": 77,
+      "top_community": {
+        "थारु": 574,
+        "चौधरी": 217,
+        "सुनार": 137
+      }
+    },
+    {
+      "name": "युवक मा.वि., दुधा",
+      "municipality": "बारबर्दिया नगरपालिका",
+      "ward": "8",
+      "total": 2218,
+      "male": 1101,
+      "female": 1117,
+      "swing_voters": 365,
+      "first_time": 62,
+      "top_community": {
+        "थारु": 845,
+        "चौधरी": 490,
+        "थरुनी": 140
+      }
+    },
+    {
+      "name": "अ.श.द.च. मा.वि. खैरहनी",
+      "municipality": "बारबर्दिया नगरपालिका",
+      "ward": "9",
+      "total": 2995,
+      "male": 1452,
+      "female": 1543,
+      "swing_voters": 479,
+      "first_time": 84,
+      "top_community": {
+        "थारु": 725,
+        "चौधरी": 448,
+        "थरुनी": 178
+      }
+    },
+    {
+      "name": "धर्मभक्त मा.बि. कतर्निया",
+      "municipality": "बारबर्दिया नगरपालिका",
+      "ward": "9",
+      "total": 2101,
+      "male": 1023,
+      "female": 1078,
+      "swing_voters": 390,
+      "first_time": 92,
+      "top_community": {
+        "थारु": 851,
+        "चौधरी": 219,
+        "थरुनी": 136
+      }
+    }
+  ],
+  "swing_voters": 28091,
+  "female_ratio": 50.1,
+  "first_time_voters": 5629,
+  "top_communities": {
+    "थारु": 48278,
+    "चौधरी": 10553,
+    "थरुनी": 7452,
+    "यादव": 2598,
+    "गोडिया": 2412,
+    "लोध": 1750,
+    "सुनार": 1698,
+    "पौडेल": 844,
+    "खाँ": 689,
+    "खत्री": 634,
+    "मगर": 569,
+    "क्षेत्री": 494,
+    "शाही": 435,
+    "चमार": 405,
+    "मल्लाह": 330,
+    "पासी": 328,
+    "खटिक": 320,
+    "रैदास": 250,
+    "रावत": 211,
+    "अहिर": 205
+  },
+  "age_distribution": {
+    "36-50": 55334,
+    "26-35": 43562,
+    "51-65": 33815,
+    "65+": 21118,
+    "18-25": 14205
+  },
+  "average_age": 44.6,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Tharu": 232481,
+      "Kshetri": 58068,
+      "Brahman - Hill": 32608,
+      "Bishwokarma": 28780,
+      "Musalman": 12852,
+      "Magar": 12163,
+      "Thakuri": 9579,
+      "Yadav": 9042,
+      "Pariyar": 7604,
+      "Lodh": 4529,
+      "Chamar/Harijan/Ram": 3324,
+      "Brahman - Tarai": 3090,
+      "Kewat": 2963,
+      "Mallaha": 2138,
+      "Sanyasi/Dasnami": 1503,
+      "Gurung": 1385,
+      "Mijar": 1224,
+      "Tamang": 521,
+      "Patharkatt/ Kushwadiya": 459,
+      "Sunuwar": 202,
+      "Newa: (Newar)": 102
+    },
+    "religion": {
+      "hindu": 427376,
+      "islam": 14326,
+      "christian": 12420,
+      "bouddha": 3243,
+      "prakriti": 142,
+      "bon": 66,
+      "bahai": 28,
+      "kirat": 11,
+      "jain": 0,
+      "sikha": 0
+    },
+    "mother_tongue": {
+      "Tharu": 231367,
+      "Nepali": 165144,
+      "Avadhi": 45155,
+      "Magar Dhut": 2889,
+      "Hindi": 2775,
+      "Bhojpuri": 1829,
+      "Achhami": 1418,
+      "Urdu": 930,
+      "Gurung": 784,
+      "Nepalbhasha (Newari)": 714,
+      "Raji": 667,
+      "Sonaha": 638,
+      "Dailekhi": 494,
+      "Tamang": 433,
+      "Magar Kham": 153,
+      "Jumli": 134,
+      "Others": 108,
+      "Musalman": 107,
+      "Maithili": 97,
+      "Khash": 60,
+      "Doteli": 37
+    },
+    "literacy": {
+      "read_write": 322595,
+      "read_only": 4675,
+      "cannot_read_write": 92965,
+      "total": 420368
+    },
+    "marital_status": {
+      "never_married": 112095,
+      "married": 248527,
+      "widow": 17995,
+      "divorced": 477,
+      "separated": 1270
+    },
+    "total_ethnic_groups": 21,
+    "census_population": 459900,
+    "census_pop_male": 216766,
+    "census_pop_female": 243134
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 98450,
+    "total_parties": 47,
+    "winner_party": "CPN-ML",
+    "winner_party_np": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+    "winner_votes": 22904,
+    "rsp_votes": 11009,
+    "rsp_vote_share": 11.18,
+    "rsp_rank": 5,
+    "rsp_gap_to_winner": 11895,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 22904,
+        "vote_share": 23.26
+      },
+      {
+        "rank": 2,
+        "party": "नागरिक उन्मुक्ति पार्टी",
+        "party_abbrev": "NUP",
+        "votes": 22871,
+        "vote_share": 23.23
+      },
+      {
+        "rank": 3,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 18230,
+        "vote_share": 18.52
+      },
+      {
+        "rank": 4,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 11939,
+        "vote_share": 12.13
+      },
+      {
+        "rank": 5,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 11009,
+        "vote_share": 11.18
+      },
+      {
+        "rank": 6,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 4007,
+        "vote_share": 4.07
+      },
+      {
+        "rank": 7,
+        "party": "जनमत पार्टी",
+        "party_abbrev": "Janmat",
+        "votes": 2555,
+        "vote_share": 2.6
+      },
+      {
+        "rank": 8,
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 1428,
+        "vote_share": 1.45
+      },
+      {
+        "rank": 9,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 894,
+        "vote_share": 0.91
+      },
+      {
+        "rank": 10,
+        "party": "लोकतान्त्रिक समाजवादी पार्टी नेपाल",
+        "party_abbrev": "LSP",
+        "votes": 606,
+        "vote_share": 0.62
+      }
+    ]
+  }
+}

@@ -1,0 +1,1050 @@
+{
+  "green": [
+    {
+      "ward": 16,
+      "municipality": "Kathmandu",
+      "rsp_members": 375,
+      "total_voters": 23163,
+      "swing_voters_pct": 10.7,
+      "first_time_voters_pct": 2.9,
+      "young_voters_pct": 20.2,
+      "female_voters_pct": 0.0,
+      "senior_voters_pct": 20.9,
+      "communities": {
+        "श्रेष्ठ": 2083,
+        "महर्जन": 1865,
+        "श्रेष्‍ठ": 1509,
+        "मानन्धर": 891,
+        "थापा": 580
+      },
+      "opposition": {
+        "party": "UML",
+        "party_nepali": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "dominance": 37.1,
+        "fragmented": true,
+        "total_candidates": 29,
+        "second_party_share": 35.9
+      },
+      "total_score": 60.0,
+      "confidence": 81.0,
+      "zone": "green",
+      "strategy": {
+        "strategies": [
+          "Voter turnout maximization - ensure all RSP supporters vote",
+          "Defense strategy - protect against opponent negative campaigns",
+          "Expand base by targeting swing voters with door-to-door campaigns"
+        ],
+        "key_actions": [
+          "Mobilize 375 RSP members as campaign volunteers",
+          "Organize 2-3 large public rallies to show strength",
+          "Target 10.7% swing voters with personalized outreach"
+        ],
+        "data_needs": [
+          "Voter contact database with phone numbers",
+          "Previous voting history per polling station",
+          "Local community leader endorsements"
+        ],
+        "priority_level": "High",
+        "resource_allocation": "40%"
+      }
+    },
+    {
+      "ward": 3,
+      "municipality": "Tarakeshwor",
+      "rsp_members": 214,
+      "total_voters": 4321,
+      "swing_voters_pct": 15.6,
+      "first_time_voters_pct": 3.3,
+      "young_voters_pct": 30.1,
+      "female_voters_pct": 0.0,
+      "senior_voters_pct": 14.2,
+      "communities": {
+        "अर्याल": 752,
+        "घिमिरे": 535,
+        "गजुरेल": 208,
+        "फुयाल": 196,
+        "देवकोटा": 195
+      },
+      "opposition": {
+        "party": "UML",
+        "party_nepali": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "dominance": 37.9,
+        "fragmented": true,
+        "total_candidates": 52,
+        "second_party_share": 30.8
+      },
+      "total_score": 50.9,
+      "confidence": 77.8,
+      "zone": "green",
+      "strategy": {
+        "strategies": [
+          "Voter turnout maximization - ensure all RSP supporters vote",
+          "Defense strategy - protect against opponent negative campaigns",
+          "Expand base by targeting swing voters with door-to-door campaigns"
+        ],
+        "key_actions": [
+          "Mobilize 214 RSP members as campaign volunteers",
+          "Organize 2-3 large public rallies to show strength",
+          "Target 15.6% swing voters with personalized outreach"
+        ],
+        "data_needs": [
+          "Voter contact database with phone numbers",
+          "Previous voting history per polling station",
+          "Local community leader endorsements"
+        ],
+        "priority_level": "High",
+        "resource_allocation": "40%"
+      }
+    }
+  ],
+  "yellow": [
+    {
+      "ward": 4,
+      "municipality": "Tarakeshwor",
+      "rsp_members": 125,
+      "total_voters": 2899,
+      "swing_voters_pct": 13.5,
+      "first_time_voters_pct": 3.1,
+      "young_voters_pct": 25.8,
+      "female_voters_pct": 0.0,
+      "senior_voters_pct": 10.9,
+      "communities": {
+        "पुतुवार": 431,
+        "श्रेष्ठ": 205,
+        "श्रेष्‍ठ": 171,
+        "महर्जन": 134,
+        "अधिकारी": 90
+      },
+      "opposition": {
+        "party": "UML",
+        "party_nepali": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "dominance": 43.1,
+        "fragmented": true,
+        "total_candidates": 22,
+        "second_party_share": 34.3
+      },
+      "total_score": 40.8,
+      "confidence": 56.2,
+      "zone": "yellow",
+      "strategy": {
+        "strategies": [
+          "Aggressive voter persuasion - convert undecided voters",
+          "Exploit opposition fragmentation",
+          "Focus on young and first-time voters who are more open to change"
+        ],
+        "key_actions": [
+          "Increase RSP membership from 125 to 187",
+          "Target 3.1% first-time voters with education campaigns",
+          "Hold small community gatherings in each neighborhood"
+        ],
+        "data_needs": [
+          "Community-wise voter preferences",
+          "Local influencer and leader mapping",
+          "Issue-based polling data (what matters to voters)",
+          "Opponent campaign tracking"
+        ],
+        "priority_level": "Medium",
+        "resource_allocation": "45%"
+      }
+    },
+    {
+      "ward": 5,
+      "municipality": "Tarakeshwor",
+      "rsp_members": 164,
+      "total_voters": 4753,
+      "swing_voters_pct": 14.0,
+      "first_time_voters_pct": 3.6,
+      "young_voters_pct": 26.4,
+      "female_voters_pct": 0.0,
+      "senior_voters_pct": 12.8,
+      "communities": {
+        "फुयाल": 457,
+        "अर्याल": 339,
+        "धिताल": 262,
+        "आचार्य": 258,
+        "पुतुवार": 241
+      },
+      "opposition": {
+        "party": "UML",
+        "party_nepali": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "dominance": 45.1,
+        "fragmented": false,
+        "total_candidates": 22,
+        "second_party_share": 39.8
+      },
+      "total_score": 38.9,
+      "confidence": 53.3,
+      "zone": "yellow",
+      "strategy": {
+        "strategies": [
+          "Aggressive voter persuasion - convert undecided voters",
+          "Counter opponent strengths",
+          "Focus on young and first-time voters who are more open to change"
+        ],
+        "key_actions": [
+          "Increase RSP membership from 164 to 246",
+          "Target 3.6% first-time voters with education campaigns",
+          "Hold small community gatherings in each neighborhood"
+        ],
+        "data_needs": [
+          "Community-wise voter preferences",
+          "Local influencer and leader mapping",
+          "Issue-based polling data (what matters to voters)",
+          "Opponent campaign tracking"
+        ],
+        "priority_level": "Medium",
+        "resource_allocation": "45%"
+      }
+    },
+    {
+      "ward": 1,
+      "municipality": "Nagarjun",
+      "rsp_members": 152,
+      "total_voters": 3769,
+      "swing_voters_pct": 12.9,
+      "first_time_voters_pct": 3.1,
+      "young_voters_pct": 24.0,
+      "female_voters_pct": 0.0,
+      "senior_voters_pct": 13.8,
+      "communities": {
+        "लामा": 722,
+        "अधिकारी": 126,
+        "मगर": 119,
+        "थापा": 113,
+        "तामाङ": 106
+      },
+      "opposition": {
+        "party": "NC",
+        "party_nepali": "नेपाली काँग्रेस",
+        "dominance": 50.1,
+        "fragmented": false,
+        "total_candidates": 26,
+        "second_party_share": 34.9
+      },
+      "total_score": 35.6,
+      "confidence": 48.4,
+      "zone": "yellow",
+      "strategy": {
+        "strategies": [
+          "Aggressive voter persuasion - convert undecided voters",
+          "Counter opponent strengths",
+          "Focus on young and first-time voters who are more open to change"
+        ],
+        "key_actions": [
+          "Increase RSP membership from 152 to 228",
+          "Target 3.1% first-time voters with education campaigns",
+          "Hold small community gatherings in each neighborhood"
+        ],
+        "data_needs": [
+          "Community-wise voter preferences",
+          "Local influencer and leader mapping",
+          "Issue-based polling data (what matters to voters)",
+          "Opponent campaign tracking"
+        ],
+        "priority_level": "Medium",
+        "resource_allocation": "45%"
+      }
+    },
+    {
+      "ward": 25,
+      "municipality": "Kathmandu",
+      "rsp_members": 90,
+      "total_voters": 7458,
+      "swing_voters_pct": 12.0,
+      "first_time_voters_pct": 3.5,
+      "young_voters_pct": 19.7,
+      "female_voters_pct": 0.0,
+      "senior_voters_pct": 24.4,
+      "communities": {
+        "श्रेष्‍ठ": 1056,
+        "श्रेष्ठ": 855,
+        "महर्जन": 654,
+        "शाक्य": 525,
+        "तुलाधर": 477
+      },
+      "opposition": {
+        "party": "NC",
+        "party_nepali": "नेपाली काँग्रेस",
+        "dominance": 29.8,
+        "fragmented": false,
+        "total_candidates": 24,
+        "second_party_share": 23.3
+      },
+      "total_score": 34.8,
+      "confidence": 47.1,
+      "zone": "yellow",
+      "strategy": {
+        "strategies": [
+          "Aggressive voter persuasion - convert undecided voters",
+          "Counter opponent strengths",
+          "Focus on young and first-time voters who are more open to change"
+        ],
+        "key_actions": [
+          "Increase RSP membership from 90 to 135",
+          "Target 3.5% first-time voters with education campaigns",
+          "Hold small community gatherings in each neighborhood"
+        ],
+        "data_needs": [
+          "Community-wise voter preferences",
+          "Local influencer and leader mapping",
+          "Issue-based polling data (what matters to voters)",
+          "Opponent campaign tracking"
+        ],
+        "priority_level": "Medium",
+        "resource_allocation": "45%"
+      }
+    },
+    {
+      "ward": 17,
+      "municipality": "Kathmandu",
+      "rsp_members": 114,
+      "total_voters": 9211,
+      "swing_voters_pct": 11.4,
+      "first_time_voters_pct": 3.0,
+      "young_voters_pct": 20.6,
+      "female_voters_pct": 0.0,
+      "senior_voters_pct": 21.2,
+      "communities": {
+        "महर्जन": 1194,
+        "श्रेष्‍ठ": 850,
+        "मानन्धर": 578,
+        "श्रेष्ठ": 564,
+        "पोडे": 339
+      },
+      "opposition": {
+        "party": "NC",
+        "party_nepali": "नेपाली काँग्रेस",
+        "dominance": 52.3,
+        "fragmented": false,
+        "total_candidates": 28,
+        "second_party_share": 32.5
+      },
+      "total_score": 30.7,
+      "confidence": 41.1,
+      "zone": "yellow",
+      "strategy": {
+        "strategies": [
+          "Aggressive voter persuasion - convert undecided voters",
+          "Counter opponent strengths",
+          "Focus on young and first-time voters who are more open to change"
+        ],
+        "key_actions": [
+          "Increase RSP membership from 114 to 171",
+          "Target 3.0% first-time voters with education campaigns",
+          "Hold small community gatherings in each neighborhood"
+        ],
+        "data_needs": [
+          "Community-wise voter preferences",
+          "Local influencer and leader mapping",
+          "Issue-based polling data (what matters to voters)",
+          "Opponent campaign tracking"
+        ],
+        "priority_level": "Medium",
+        "resource_allocation": "45%"
+      }
+    }
+  ],
+  "red": [
+    {
+      "ward": 2,
+      "municipality": "Nagarjun",
+      "rsp_members": 86,
+      "total_voters": 3426,
+      "swing_voters_pct": 11.4,
+      "first_time_voters_pct": 2.3,
+      "young_voters_pct": 22.9,
+      "female_voters_pct": 0.0,
+      "senior_voters_pct": 15.7,
+      "communities": {
+        "नगरकोटी": 345,
+        "लामा": 217,
+        "महर्जन": 175,
+        "श्रेष्‍ठ": 151,
+        "श्रेष्ठ": 116
+      },
+      "opposition": {
+        "party": "UML",
+        "party_nepali": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "dominance": 52.0,
+        "fragmented": false,
+        "total_candidates": 22,
+        "second_party_share": 38.8
+      },
+      "total_score": 28.7,
+      "confidence": 37.3,
+      "zone": "red",
+      "strategy": {
+        "strategies": [
+          "Resource-efficient presence - maintain visibility without overinvesting",
+          "Target specific communities where RSP has potential",
+          "Build long-term grassroots presence for future elections"
+        ],
+        "key_actions": [
+          "Focus on communities where RSP has presence: ['नगरकोटी', 'लामा']",
+          "Partner with local civil society organizations",
+          "Use digital campaigns to reach young voters cost-effectively"
+        ],
+        "data_needs": [
+          "Community-level sentiment analysis",
+          "Opponent voter base mapping",
+          "Transferable voter identification (from other parties)",
+          "Local issues and grievances database"
+        ],
+        "priority_level": "Low",
+        "resource_allocation": "15%"
+      }
+    },
+    {
+      "ward": 18,
+      "municipality": "Kathmandu",
+      "rsp_members": 84,
+      "total_voters": 4319,
+      "swing_voters_pct": 11.2,
+      "first_time_voters_pct": 3.0,
+      "young_voters_pct": 19.9,
+      "female_voters_pct": 0.0,
+      "senior_voters_pct": 22.9,
+      "communities": {
+        "महर्जन": 1039,
+        "श्रेष्‍ठ": 349,
+        "तुलाधर": 271,
+        "श्रेष्ठ": 257,
+        "शाही": 200
+      },
+      "opposition": {
+        "party": "UML",
+        "party_nepali": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "dominance": 58.9,
+        "fragmented": false,
+        "total_candidates": 17,
+        "second_party_share": 30.6
+      },
+      "total_score": 26.5,
+      "confidence": 34.4,
+      "zone": "red",
+      "strategy": {
+        "strategies": [
+          "Resource-efficient presence - maintain visibility without overinvesting",
+          "Target specific communities where RSP has potential",
+          "Build long-term grassroots presence for future elections"
+        ],
+        "key_actions": [
+          "Focus on communities where RSP has presence: ['महर्जन', 'श्रेष्\\u200dठ']",
+          "Partner with local civil society organizations",
+          "Use digital campaigns to reach young voters cost-effectively"
+        ],
+        "data_needs": [
+          "Community-level sentiment analysis",
+          "Opponent voter base mapping",
+          "Transferable voter identification (from other parties)",
+          "Local issues and grievances database"
+        ],
+        "priority_level": "Low",
+        "resource_allocation": "15%"
+      }
+    },
+    {
+      "ward": 3,
+      "municipality": "Nagarjun",
+      "rsp_members": 65,
+      "total_voters": 2890,
+      "swing_voters_pct": 10.2,
+      "first_time_voters_pct": 2.8,
+      "young_voters_pct": 21.5,
+      "female_voters_pct": 49.8,
+      "senior_voters_pct": 14.0,
+      "communities": {
+        "तामाङ": 400,
+        "लामा": 350,
+        "श्रेष्ठ": 280
+      },
+      "opposition": {
+        "party": "UML",
+        "party_nepali": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "dominance": 55.0,
+        "fragmented": false,
+        "total_candidates": 20,
+        "second_party_share": 30.0
+      },
+      "total_score": 28.5,
+      "confidence": 36.0,
+      "zone": "red",
+      "strategy": {
+        "strategies": [
+          "Increase grassroots presence through community engagement",
+          "Target young voters with development messaging",
+          "Partner with local civil society organizations"
+        ],
+        "key_actions": [
+          "Focus on communities where RSP has presence",
+          "Partner with local civil society organizations",
+          "Use digital campaigns to reach young voters cost-effectively"
+        ],
+        "data_needs": [
+          "Community-level sentiment analysis",
+          "Opponent voter base mapping",
+          "Local issues and grievances database"
+        ],
+        "priority_level": "Low",
+        "resource_allocation": "10%"
+      }
+    }
+  ],
+  "all_wards": [
+    {
+      "ward": 1,
+      "municipality": "Nagarjun",
+      "rsp_members": 152,
+      "total_voters": 3769,
+      "swing_voters_pct": 12.9,
+      "first_time_voters_pct": 3.1,
+      "young_voters_pct": 24.0,
+      "female_voters_pct": 0.0,
+      "senior_voters_pct": 13.8,
+      "communities": {
+        "लामा": 722,
+        "अधिकारी": 126,
+        "मगर": 119,
+        "थापा": 113,
+        "तामाङ": 106
+      },
+      "opposition": {
+        "party": "NC",
+        "party_nepali": "नेपाली काँग्रेस",
+        "dominance": 50.1,
+        "fragmented": false,
+        "total_candidates": 26,
+        "second_party_share": 34.9
+      },
+      "total_score": 35.6,
+      "confidence": 48.4,
+      "zone": "yellow",
+      "strategy": {
+        "strategies": [
+          "Aggressive voter persuasion - convert undecided voters",
+          "Counter opponent strengths",
+          "Focus on young and first-time voters who are more open to change"
+        ],
+        "key_actions": [
+          "Increase RSP membership from 152 to 228",
+          "Target 3.1% first-time voters with education campaigns",
+          "Hold small community gatherings in each neighborhood"
+        ],
+        "data_needs": [
+          "Community-wise voter preferences",
+          "Local influencer and leader mapping",
+          "Issue-based polling data (what matters to voters)",
+          "Opponent campaign tracking"
+        ],
+        "priority_level": "Medium",
+        "resource_allocation": "45%"
+      }
+    },
+    {
+      "ward": 2,
+      "municipality": "Nagarjun",
+      "rsp_members": 86,
+      "total_voters": 3426,
+      "swing_voters_pct": 11.4,
+      "first_time_voters_pct": 2.3,
+      "young_voters_pct": 22.9,
+      "female_voters_pct": 0.0,
+      "senior_voters_pct": 15.7,
+      "communities": {
+        "नगरकोटी": 345,
+        "लामा": 217,
+        "महर्जन": 175,
+        "श्रेष्‍ठ": 151,
+        "श्रेष्ठ": 116
+      },
+      "opposition": {
+        "party": "UML",
+        "party_nepali": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "dominance": 52.0,
+        "fragmented": false,
+        "total_candidates": 22,
+        "second_party_share": 38.8
+      },
+      "total_score": 28.7,
+      "confidence": 37.3,
+      "zone": "red",
+      "strategy": {
+        "strategies": [
+          "Resource-efficient presence - maintain visibility without overinvesting",
+          "Target specific communities where RSP has potential",
+          "Build long-term grassroots presence for future elections"
+        ],
+        "key_actions": [
+          "Focus on communities where RSP has presence: ['नगरकोटी', 'लामा']",
+          "Partner with local civil society organizations",
+          "Use digital campaigns to reach young voters cost-effectively"
+        ],
+        "data_needs": [
+          "Community-level sentiment analysis",
+          "Opponent voter base mapping",
+          "Transferable voter identification (from other parties)",
+          "Local issues and grievances database"
+        ],
+        "priority_level": "Low",
+        "resource_allocation": "15%"
+      }
+    },
+    {
+      "ward": 3,
+      "municipality": "Tarakeshwor",
+      "rsp_members": 214,
+      "total_voters": 4321,
+      "swing_voters_pct": 15.6,
+      "first_time_voters_pct": 3.3,
+      "young_voters_pct": 30.1,
+      "female_voters_pct": 0.0,
+      "senior_voters_pct": 14.2,
+      "communities": {
+        "अर्याल": 752,
+        "घिमिरे": 535,
+        "गजुरेल": 208,
+        "फुयाल": 196,
+        "देवकोटा": 195
+      },
+      "opposition": {
+        "party": "UML",
+        "party_nepali": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "dominance": 37.9,
+        "fragmented": true,
+        "total_candidates": 52,
+        "second_party_share": 30.8
+      },
+      "total_score": 50.9,
+      "confidence": 77.8,
+      "zone": "green",
+      "strategy": {
+        "strategies": [
+          "Voter turnout maximization - ensure all RSP supporters vote",
+          "Defense strategy - protect against opponent negative campaigns",
+          "Expand base by targeting swing voters with door-to-door campaigns"
+        ],
+        "key_actions": [
+          "Mobilize 214 RSP members as campaign volunteers",
+          "Organize 2-3 large public rallies to show strength",
+          "Target 15.6% swing voters with personalized outreach"
+        ],
+        "data_needs": [
+          "Voter contact database with phone numbers",
+          "Previous voting history per polling station",
+          "Local community leader endorsements"
+        ],
+        "priority_level": "High",
+        "resource_allocation": "40%"
+      }
+    },
+    {
+      "ward": 4,
+      "municipality": "Tarakeshwor",
+      "rsp_members": 125,
+      "total_voters": 2899,
+      "swing_voters_pct": 13.5,
+      "first_time_voters_pct": 3.1,
+      "young_voters_pct": 25.8,
+      "female_voters_pct": 0.0,
+      "senior_voters_pct": 10.9,
+      "communities": {
+        "पुतुवार": 431,
+        "श्रेष्ठ": 205,
+        "श्रेष्‍ठ": 171,
+        "महर्जन": 134,
+        "अधिकारी": 90
+      },
+      "opposition": {
+        "party": "UML",
+        "party_nepali": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "dominance": 43.1,
+        "fragmented": true,
+        "total_candidates": 22,
+        "second_party_share": 34.3
+      },
+      "total_score": 40.8,
+      "confidence": 56.2,
+      "zone": "yellow",
+      "strategy": {
+        "strategies": [
+          "Aggressive voter persuasion - convert undecided voters",
+          "Exploit opposition fragmentation",
+          "Focus on young and first-time voters who are more open to change"
+        ],
+        "key_actions": [
+          "Increase RSP membership from 125 to 187",
+          "Target 3.1% first-time voters with education campaigns",
+          "Hold small community gatherings in each neighborhood"
+        ],
+        "data_needs": [
+          "Community-wise voter preferences",
+          "Local influencer and leader mapping",
+          "Issue-based polling data (what matters to voters)",
+          "Opponent campaign tracking"
+        ],
+        "priority_level": "Medium",
+        "resource_allocation": "45%"
+      }
+    },
+    {
+      "ward": 5,
+      "municipality": "Tarakeshwor",
+      "rsp_members": 164,
+      "total_voters": 4753,
+      "swing_voters_pct": 14.0,
+      "first_time_voters_pct": 3.6,
+      "young_voters_pct": 26.4,
+      "female_voters_pct": 0.0,
+      "senior_voters_pct": 12.8,
+      "communities": {
+        "फुयाल": 457,
+        "अर्याल": 339,
+        "धिताल": 262,
+        "आचार्य": 258,
+        "पुतुवार": 241
+      },
+      "opposition": {
+        "party": "UML",
+        "party_nepali": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "dominance": 45.1,
+        "fragmented": false,
+        "total_candidates": 22,
+        "second_party_share": 39.8
+      },
+      "total_score": 38.9,
+      "confidence": 53.3,
+      "zone": "yellow",
+      "strategy": {
+        "strategies": [
+          "Aggressive voter persuasion - convert undecided voters",
+          "Counter opponent strengths",
+          "Focus on young and first-time voters who are more open to change"
+        ],
+        "key_actions": [
+          "Increase RSP membership from 164 to 246",
+          "Target 3.6% first-time voters with education campaigns",
+          "Hold small community gatherings in each neighborhood"
+        ],
+        "data_needs": [
+          "Community-wise voter preferences",
+          "Local influencer and leader mapping",
+          "Issue-based polling data (what matters to voters)",
+          "Opponent campaign tracking"
+        ],
+        "priority_level": "Medium",
+        "resource_allocation": "45%"
+      }
+    },
+    {
+      "ward": 16,
+      "municipality": "Kathmandu",
+      "rsp_members": 375,
+      "total_voters": 23163,
+      "swing_voters_pct": 10.7,
+      "first_time_voters_pct": 2.9,
+      "young_voters_pct": 20.2,
+      "female_voters_pct": 0.0,
+      "senior_voters_pct": 20.9,
+      "communities": {
+        "श्रेष्ठ": 2083,
+        "महर्जन": 1865,
+        "श्रेष्‍ठ": 1509,
+        "मानन्धर": 891,
+        "थापा": 580
+      },
+      "opposition": {
+        "party": "UML",
+        "party_nepali": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "dominance": 37.1,
+        "fragmented": true,
+        "total_candidates": 29,
+        "second_party_share": 35.9
+      },
+      "total_score": 60.0,
+      "confidence": 81.0,
+      "zone": "green",
+      "strategy": {
+        "strategies": [
+          "Voter turnout maximization - ensure all RSP supporters vote",
+          "Defense strategy - protect against opponent negative campaigns",
+          "Expand base by targeting swing voters with door-to-door campaigns"
+        ],
+        "key_actions": [
+          "Mobilize 375 RSP members as campaign volunteers",
+          "Organize 2-3 large public rallies to show strength",
+          "Target 10.7% swing voters with personalized outreach"
+        ],
+        "data_needs": [
+          "Voter contact database with phone numbers",
+          "Previous voting history per polling station",
+          "Local community leader endorsements"
+        ],
+        "priority_level": "High",
+        "resource_allocation": "40%"
+      }
+    },
+    {
+      "ward": 17,
+      "municipality": "Kathmandu",
+      "rsp_members": 114,
+      "total_voters": 9211,
+      "swing_voters_pct": 11.4,
+      "first_time_voters_pct": 3.0,
+      "young_voters_pct": 20.6,
+      "female_voters_pct": 0.0,
+      "senior_voters_pct": 21.2,
+      "communities": {
+        "महर्जन": 1194,
+        "श्रेष्‍ठ": 850,
+        "मानन्धर": 578,
+        "श्रेष्ठ": 564,
+        "पोडे": 339
+      },
+      "opposition": {
+        "party": "NC",
+        "party_nepali": "नेपाली काँग्रेस",
+        "dominance": 52.3,
+        "fragmented": false,
+        "total_candidates": 28,
+        "second_party_share": 32.5
+      },
+      "total_score": 30.7,
+      "confidence": 41.1,
+      "zone": "yellow",
+      "strategy": {
+        "strategies": [
+          "Aggressive voter persuasion - convert undecided voters",
+          "Counter opponent strengths",
+          "Focus on young and first-time voters who are more open to change"
+        ],
+        "key_actions": [
+          "Increase RSP membership from 114 to 171",
+          "Target 3.0% first-time voters with education campaigns",
+          "Hold small community gatherings in each neighborhood"
+        ],
+        "data_needs": [
+          "Community-wise voter preferences",
+          "Local influencer and leader mapping",
+          "Issue-based polling data (what matters to voters)",
+          "Opponent campaign tracking"
+        ],
+        "priority_level": "Medium",
+        "resource_allocation": "45%"
+      }
+    },
+    {
+      "ward": 18,
+      "municipality": "Kathmandu",
+      "rsp_members": 84,
+      "total_voters": 4319,
+      "swing_voters_pct": 11.2,
+      "first_time_voters_pct": 3.0,
+      "young_voters_pct": 19.9,
+      "female_voters_pct": 0.0,
+      "senior_voters_pct": 22.9,
+      "communities": {
+        "महर्जन": 1039,
+        "श्रेष्‍ठ": 349,
+        "तुलाधर": 271,
+        "श्रेष्ठ": 257,
+        "शाही": 200
+      },
+      "opposition": {
+        "party": "UML",
+        "party_nepali": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "dominance": 58.9,
+        "fragmented": false,
+        "total_candidates": 17,
+        "second_party_share": 30.6
+      },
+      "total_score": 26.5,
+      "confidence": 34.4,
+      "zone": "red",
+      "strategy": {
+        "strategies": [
+          "Resource-efficient presence - maintain visibility without overinvesting",
+          "Target specific communities where RSP has potential",
+          "Build long-term grassroots presence for future elections"
+        ],
+        "key_actions": [
+          "Focus on communities where RSP has presence: ['महर्जन', 'श्रेष्\\u200dठ']",
+          "Partner with local civil society organizations",
+          "Use digital campaigns to reach young voters cost-effectively"
+        ],
+        "data_needs": [
+          "Community-level sentiment analysis",
+          "Opponent voter base mapping",
+          "Transferable voter identification (from other parties)",
+          "Local issues and grievances database"
+        ],
+        "priority_level": "Low",
+        "resource_allocation": "15%"
+      }
+    },
+    {
+      "ward": 25,
+      "municipality": "Kathmandu",
+      "rsp_members": 90,
+      "total_voters": 7458,
+      "swing_voters_pct": 12.0,
+      "first_time_voters_pct": 3.5,
+      "young_voters_pct": 19.7,
+      "female_voters_pct": 0.0,
+      "senior_voters_pct": 24.4,
+      "communities": {
+        "श्रेष्‍ठ": 1056,
+        "श्रेष्ठ": 855,
+        "महर्जन": 654,
+        "शाक्य": 525,
+        "तुलाधर": 477
+      },
+      "opposition": {
+        "party": "NC",
+        "party_nepali": "नेपाली काँग्रेस",
+        "dominance": 29.8,
+        "fragmented": false,
+        "total_candidates": 24,
+        "second_party_share": 23.3
+      },
+      "total_score": 34.8,
+      "confidence": 47.1,
+      "zone": "yellow",
+      "strategy": {
+        "strategies": [
+          "Aggressive voter persuasion - convert undecided voters",
+          "Counter opponent strengths",
+          "Focus on young and first-time voters who are more open to change"
+        ],
+        "key_actions": [
+          "Increase RSP membership from 90 to 135",
+          "Target 3.5% first-time voters with education campaigns",
+          "Hold small community gatherings in each neighborhood"
+        ],
+        "data_needs": [
+          "Community-wise voter preferences",
+          "Local influencer and leader mapping",
+          "Issue-based polling data (what matters to voters)",
+          "Opponent campaign tracking"
+        ],
+        "priority_level": "Medium",
+        "resource_allocation": "45%"
+      }
+    },
+    {
+      "ward": 3,
+      "municipality": "Nagarjun",
+      "rsp_members": 65,
+      "total_voters": 2890,
+      "swing_voters_pct": 10.2,
+      "first_time_voters_pct": 2.8,
+      "young_voters_pct": 21.5,
+      "female_voters_pct": 49.8,
+      "opposition_dominance": 55.0,
+      "zone": "red",
+      "total_score": 28.5,
+      "key_communities": [
+        "तामाङ",
+        "लामा",
+        "श्रेष्ठ"
+      ],
+      "strategies": [
+        "Increase grassroots presence through community engagement",
+        "Target young voters with development messaging",
+        "Partner with local civil society organizations"
+      ],
+      "data_needs": [
+        "Community-level sentiment analysis",
+        "Opponent voter base mapping",
+        "Local issues and grievances database"
+      ],
+      "priority_level": "Low",
+      "resource_allocation": "10%"
+    }
+  ],
+  "election_history": {
+    "general_2079": {
+      "rsp_candidate": "गणेश पराजुली",
+      "rsp_votes": 8743,
+      "result": "WON",
+      "margin": 1943,
+      "insight": "RSP won despite not having local election base - shows strong appeal"
+    },
+    "local_2079": {
+      "note": "RSP did not exist during local elections",
+      "party_summary": {
+        "UML": 26,
+        "NC": 13
+      },
+      "insight": "Opposition is divided between UML and NC, creating opportunity for RSP"
+    }
+  },
+  "overall_strategy": {
+    "resource_split": {
+      "green_zones": "40%",
+      "yellow_zones": "45%",
+      "red_zones": "15%"
+    },
+    "priority_order": [
+      "Ward 16 (Kathmandu) - Highest RSP presence, maximize turnout",
+      "Ward 3 (Tarakeshwor) - Strong base, need to expand",
+      "Ward 5 (Tarakeshwor) - Competitive, target swing voters",
+      "Ward 1 (Nagarjun) - NC territory but fragmented",
+      "Ward 4 (Tarakeshwor) - Yellow zone potential",
+      "Ward 17, 25 (Kathmandu) - Need more ground work",
+      "Ward 2, 18 - Maintain presence only"
+    ],
+    "key_focus_areas": [
+      "Swing voter conversion in Yellow zones",
+      "Turnout maximization in Green zones",
+      "Youth engagement across all wards",
+      "Community-specific messaging"
+    ]
+  },
+  "data_needs_summary": [
+    {
+      "category": "Voter Contact Data",
+      "items": [
+        "Phone numbers for all voters",
+        "Updated address verification",
+        "Email/WhatsApp contacts"
+      ],
+      "priority": "Critical"
+    },
+    {
+      "category": "Community Intelligence",
+      "items": [
+        "Local leader endorsements",
+        "Community organization mapping",
+        "Religious/cultural institution data"
+      ],
+      "priority": "High"
+    },
+    {
+      "category": "Campaign Analytics",
+      "items": [
+        "Issue-based voter preferences",
+        "Opponent campaign tracking",
+        "Social media sentiment"
+      ],
+      "priority": "High"
+    },
+    {
+      "category": "Historical Analysis",
+      "items": [
+        "Polling station level past results",
+        "Voter turnout patterns",
+        "Migration data"
+      ],
+      "priority": "Medium"
+    },
+    {
+      "category": "Field Intelligence",
+      "items": [
+        "Booth-level worker mapping",
+        "Opposition agent identification",
+        "Complaint/grievance database"
+      ],
+      "priority": "Medium"
+    }
+  ]
+}

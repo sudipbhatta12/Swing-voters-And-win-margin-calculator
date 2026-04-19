@@ -1,0 +1,294 @@
+{
+    "meta": {
+        "constituency": "Kathmandu-7",
+        "election_year": "2082 (2026)",
+        "total_candidates": 27,
+        "total_voters": 55653,
+        "source": "Election Commission Nepal - result.election.gov.np"
+    },
+    "candidates": [
+        {
+            "id": "rsp_parajuli",
+            "name": "गणेश पराजुली",
+            "name_en": "Ganesh Parajuli",
+            "party": "RSP",
+            "party_full": "राष्ट्रिय स्वतन्त्र पार्टी",
+            "symbol": "घण्टी",
+            "age": 46,
+            "gender": "Male",
+            "qualification": "स्नातक",
+            "address": "नागार्जुन नगरपालिका देवनगर",
+            "is_incumbent": true,
+            "win_probability": 42.5,
+            "trend": "Strongly Positive",
+            "trend_factors": [
+                "Massive youth shift toward Rabi Lamichhane",
+                "Benefit from 'GRN Z' protest sentiment against old structures",
+                "Proven winner synergy with Balen's urban governance"
+            ],
+            "projected_wards": [
+                "Tarakeshwor_3",
+                "Kathmandu_16",
+                "Tarakeshwor_5"
+            ],
+            "history": {
+                "2079": "WON Federal HoR (8,743 votes)",
+                "experience": "Incumbent Member of Parliament"
+            },
+            "swot": {
+                "strengths": [
+                    "Incumbent winner — proven electability & name recognition",
+                    "Strong alignment with Rabi Lamichhane's national popularity",
+                    "Beneficiary of youth 'Balen-factor' anti-establishment wave",
+                    "1,000+ RSP party cadre network across 10 wards",
+                    "Strong Green Zone base: Tarakeshwor W3, KMC W16"
+                ],
+                "weaknesses": [
+                    "No local-level elected representatives in any ward",
+                    "Vulnerability in UML-loyal Nagarjun strongholds",
+                    "Limited financial resources compared to NC/UML machines"
+                ],
+                "opportunities": [
+                    "Capitalizing on 'GRN Z' protest hate toward traditional parties",
+                    "Consolidating 12,500+ identified swing voters",
+                    "First-time voter capture (18-22 age group)"
+                ],
+                "threats": [
+                    "UML-NC tactic to focus on local service delivery",
+                    "Vote splitting with independent candidates"
+                ]
+            },
+            "ward_strategy": {
+                "Kathmandu_16": "Solidify base — RSP's strongest KMC ward. Maximize turnout.",
+                "Kathmandu_17": "Competitive — target youth events. Leverages GRN Z sentiment.",
+                "Tarakeshwor_3": "Strongest ward overall. Project dominance here."
+            }
+        },
+        {
+            "id": "uml_shrestha",
+            "name": "प्रकाश श्रेष्ठ",
+            "name_en": "Prakash Shrestha",
+            "party": "UML",
+            "party_full": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+            "symbol": "सुर्य",
+            "age": 47,
+            "gender": "Male",
+            "qualification": "स्नातक अध्ययनरत",
+            "address": "नागार्जुन नगरपालिका नारायणथान",
+            "is_incumbent": false,
+            "win_probability": 31.2,
+            "trend": "Stable but Challenged",
+            "trend_factors": [
+                "Strong local infrastructure record",
+                "Facing friction from 'GRN Z' youth protest sentiment",
+                "Solid cadre-based traditional voter base"
+            ],
+            "projected_wards": [
+                "Nagarjun_2",
+                "Nagarjun_3",
+                "Kathmandu_18"
+            ],
+            "history": {
+                "2074": "WON Provincial Assembly KTM-7(2) (6,022 votes)",
+                "2079": "WON Provincial Assembly KTM-7(2) (5,218 votes)",
+                "experience": "Two-time Bagmati Province Minister"
+            },
+            "swot": {
+                "strengths": [
+                    "Largest party machinery with ward-level chair presence",
+                    "Deep local roots in Nagarjun wards",
+                    "Demonstrated performance as former Minister"
+                ],
+                "weaknesses": [
+                    "Struggling to counter 'Old Party' label among youth",
+                    "Direct target of 'GRN Z' protest narratives",
+                    "High win-margin deficit from 2079 Federal loss"
+                ],
+                "opportunities": [
+                    "Focusing on senior citizens and established business community",
+                    "Highlighting RSP's lack of local government presence"
+                ],
+                "threats": [
+                    "Youth migration to RSP/Independent blocks",
+                    "Consolidation of anti-UML votes by NC/Maoist"
+                ]
+            },
+            "ward_strategy": {
+                "Nagarjun_2": "UML stronghold. Maintain dominance through infrastructure.",
+                "Nagarjun_3": "Nagarjun base alignment. Strong Tamang community support.",
+                "Kathmandu_18": "UML's best KMC ward. Dominate with party infrastructure."
+            }
+        },
+        {
+            "id": "nc_guragai",
+            "name": "प्रमोद हरि गुरागाई",
+            "name_en": "Pramod Hari Guragai",
+            "party": "NC",
+            "party_full": "नेपाली काँग्रेस",
+            "symbol": "रुख",
+            "age": 51,
+            "gender": "Male",
+            "qualification": "स्नताकोत्तर",
+            "address": "काठमाडौँ महानगरपालिका योगाम्‍बर मार्ग",
+            "is_incumbent": false,
+            "win_probability": 15.8,
+            "trend": "Neutral",
+            "trend_factors": [
+                "Legacy voter loyalty",
+                "Effort to reclaim urban base from RSP",
+                "Target of 'Old Party' sentiment"
+            ],
+            "projected_wards": [
+                "Kathmandu_25",
+                "Kathmandu_17"
+            ],
+            "history": {
+                "experience": "NC Central Member, Former VP of Nepal Student Union",
+                "note": "First time NC is fielding its own Federal candidate in KTM-7 since 2013"
+            },
+            "swot": {
+                "strengths": [
+                    "High party position ensures full central resource access",
+                    "Postgraduate qualification appeals to educated KMC heartland"
+                ],
+                "weaknesses": [
+                    "NC brand severely impacted by 'Old Party' hate sentiment",
+                    "Youth voters see NC as part of the systemic failure"
+                ],
+                "opportunities": [
+                    "Positioning as the moderate middle path",
+                    "Reclaiming traditional NC families in KMC wards"
+                ],
+                "threats": [
+                    "Binary RSP-UML fight making NC look irrelevant here"
+                ]
+            },
+            "ward_strategy": {
+                "Kathmandu_25": "NC's best potential — urban educated base.",
+                "Kathmandu_17": "Target government employee demographics."
+            }
+        },
+        {
+            "id": "basanta_manandhar",
+            "name": "वसन्त प्रसाद मानन्धर",
+            "name_en": "Basant Manandhar",
+            "party": "NCP",
+            "party_full": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+            "symbol": "पाँचकुने तारा",
+            "age": 54,
+            "gender": "Male",
+            "qualification": "स्नातक (बि.कम)",
+            "address": "काठमाडौँ महानगरपालिका सोर्‍हखुट्टे",
+            "is_incumbent": false,
+            "win_probability": 6.5,
+            "trend": "Declining",
+            "trend_factors": [
+                "Eroding base due to party split",
+                "Strong personal connections but weak party brand",
+                "Hardest hit by youth shift to independents"
+            ],
+            "projected_wards": [],
+            "history": {
+                "2074": "WON Provincial Assembly KTM-7(1) (8,800 votes)",
+                "2079": "Contested Provincial Assembly KTM-7(1) (5,866 votes, Lost)",
+                "experience": "Former Provincial Assembly Member"
+            },
+            "swot": {
+                "strengths": [
+                    "Deep local roots in KMC wards (Sohrakhute area)",
+                    "Established reputation from previous tenure"
+                ],
+                "weaknesses": [
+                    "Party lacks the organizational strength for Federal race",
+                    "Perceived as part of the establishment under GRN Z pressure"
+                ],
+                "opportunities": [
+                    "Personal loyalty of older Newar voter base"
+                ],
+                "threats": [
+                    "Tactical voting shifting away to bigger parties"
+                ]
+            }
+        },
+        {
+            "id": "maoist_manandhar",
+            "name": "दिपक मानन्धर",
+            "name_en": "Dipak Manandhar",
+            "party": "Maoist",
+            "party_full": "नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)",
+            "symbol": "गोलो घेराभित्र दुई पात भएको गुलाफको फूल",
+            "age": 60,
+            "gender": "Male",
+            "qualification": "कक्षा दस पास",
+            "address": "काठमाडौँ महानगरपालिका ठहिटी",
+            "is_incumbent": false,
+            "win_probability": 3.2,
+            "trend": "Weak",
+            "trend_factors": [
+                "Traditional cadre loyalty",
+                "Severe youth hostility toward Maoist brand"
+            ],
+            "projected_wards": [],
+            "history": {
+                "experience": "Long-term party activist in Kathmandu urban areas"
+            },
+            "swot": {
+                "strengths": [
+                    "Dedicated core cadre in labor pockets"
+                ],
+                "weaknesses": [
+                    "Brand identity crisis in capital city urban zones",
+                    "Direct target of anti-old leadership rhetoric"
+                ],
+                "opportunities": [
+                    "Traditional labor union voter base"
+                ],
+                "threats": [
+                    "Irrelevance in urban Kathmandu political landscape"
+                ]
+            }
+        },
+        {
+            "id": "rpp_lama",
+            "name": "लाल कुमार लामा",
+            "name_en": "Lal Kumar Lama",
+            "party": "RPP",
+            "party_full": "राष्ट्रिय प्रजातन्त्र पार्टी",
+            "symbol": "हलो",
+            "age": 65,
+            "gender": "Male",
+            "qualification": "10",
+            "address": "नागार्जुन नगरपालिका रानीवन",
+            "is_incumbent": false,
+            "win_probability": 0.8,
+            "trend": "Niche",
+            "trend_factors": [
+                "Loyal monarchist base",
+                "Tamang community support in Nagarjun"
+            ],
+            "projected_wards": [
+                "Nagarjun_1"
+            ],
+            "history": {
+                "2079": "3rd Place in PA KTM-7(2) (2,797 votes)",
+                "experience": "Active RPP figure in the Nagarjun area"
+            },
+            "swot": {
+                "strengths": [
+                    "Loyal monarchist voter base in Nagarjun",
+                    "Tamang community support"
+                ],
+                "weaknesses": [
+                    "RPP brand has limited appeal in urban Kathmandu",
+                    "Minimal party infrastructure"
+                ],
+                "opportunities": [
+                    "Niche vote bank in Nagarjun W1"
+                ],
+                "threats": [
+                    "Complete marginalization by RSP-UML fight"
+                ]
+            }
+        }
+    ]
+}

@@ -1,0 +1,1029 @@
+{
+  "province": "Madhesh Province",
+  "district": "Parsa",
+  "constituency": 3,
+  "local_levels": [
+    "जगरनाथपुर गाउँपालिका",
+    "पकाहा मैनपुर गाउँपालिका",
+    "पटेर्वा सुगौली गाउँपालिका",
+    "पोखरिया नगरपालिका",
+    "बहुदरमाई नगरपालिका",
+    "बिन्दबासिनी गाउँपालिका",
+    "सखुवा प्रसौनी गाउँपालिका"
+  ],
+  "election_2079": {
+    "margin_absolute": 167,
+    "margin_pct": 0.27,
+    "winner_party": "UML",
+    "runner_up_party": "NC",
+    "winner_party_np": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+    "runner_up_party_np": "नेपाली काँग्रेस",
+    "rsp_candidate": "अशोक कडेल",
+    "rsp_votes": 923,
+    "rsp_vote_share": 1.5,
+    "rsp_rank": 5,
+    "winner_votes": 24319,
+    "winner_name": "राज कुमार गुप्ता",
+    "total_valid_votes": 61673,
+    "total_candidates": 11,
+    "runner_up_name": "सुरेन्‍द्र प्रसाद चौधरी",
+    "runner_up_votes": 24152,
+    "gap_to_winner_abs": 23396,
+    "gap_to_winner_pct": 37.94,
+    "candidates": [
+      {
+        "name": "राज कुमार गुप्ता",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "party_abbrev": "UML",
+        "votes": 24319,
+        "rank": 1
+      },
+      {
+        "name": "सुरेन्‍द्र प्रसाद चौधरी",
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 24152,
+        "rank": 2
+      },
+      {
+        "name": "राज कुमार यादव",
+        "party": "नेपाल सुशासन पार्टी(एकल चुनाव चिन्ह)",
+        "party_abbrev": "नेपाल सुशासन पार्टी(एकल चुनाव ",
+        "votes": 10503,
+        "rank": 3
+      },
+      {
+        "name": "अंगद ठाकुर",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 1458,
+        "rank": 4
+      },
+      {
+        "name": "अशोक कडेल",
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 923,
+        "rank": 5
+      },
+      {
+        "name": "सुमिर कुमार साह",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 108,
+        "rank": 6
+      },
+      {
+        "name": "धुरेन्द्र पटेल",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 69,
+        "rank": 7
+      },
+      {
+        "name": "आशा काजी वनमाला",
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "नेपाल मजदुर किसान पार्टी",
+        "votes": 66,
+        "rank": 8
+      },
+      {
+        "name": "महमद अली अकबर अंसारी",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 35,
+        "rank": 9
+      },
+      {
+        "name": "प्रदिप कुमार रौनियार",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 25,
+        "rank": 10
+      },
+      {
+        "name": "रामप्रसाद महतेा चाई",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 15,
+        "rank": 11
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 96538,
+    "estimated_turnout": 55029,
+    "turnout_rate": 0.57,
+    "win_target": 20671,
+    "rsp_base_votes": 923,
+    "swing_pool": 95615,
+    "votes_needed": 19748,
+    "required_capture_rate": 117.9,
+    "difficulty": "uphill",
+    "enp": 3.0,
+    "rsp_2079_votes": 923,
+    "rsp_2079_share": 1.5
+  },
+  "total_voters": 96538,
+  "total_male": 54894,
+  "total_female": 41644,
+  "polling_stations": [
+    {
+      "name": "ने.रा.प्रा.बि., प्रसौनी",
+      "municipality": "जगरनाथपुर गाउँपालिका",
+      "ward": "6",
+      "total": 4553,
+      "male": 2626,
+      "female": 1927,
+      "swing_voters": 505,
+      "first_time": 129,
+      "top_community": {
+        "देवी": 523,
+        "कुर्मी": 343,
+        "यादव": 249
+      }
+    },
+    {
+      "name": "ने.रा.मा.बि., संठी",
+      "municipality": "जगरनाथपुर गाउँपालिका",
+      "ward": "6",
+      "total": 1396,
+      "male": 780,
+      "female": 616,
+      "swing_voters": 160,
+      "first_time": 51,
+      "top_community": {
+        "कुर्मी": 145,
+        "देवी": 138,
+        "यादव": 131
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि., धोरे",
+      "municipality": "पकाहा मैनपुर गाउँपालिका",
+      "ward": "1",
+      "total": 2943,
+      "male": 1682,
+      "female": 1261,
+      "swing_voters": 449,
+      "first_time": 97,
+      "top_community": {
+        "देवी": 466,
+        "सहनी": 257,
+        "मेहता": 207
+      }
+    },
+    {
+      "name": "श्री संसारी माइ आ.वि., सुर्जाहा",
+      "municipality": "पकाहा मैनपुर गाउँपालिका",
+      "ward": "2",
+      "total": 2483,
+      "male": 1470,
+      "female": 1013,
+      "swing_voters": 349,
+      "first_time": 105,
+      "top_community": {
+        "देवी": 511,
+        "चौहान": 237,
+        "सहनी": 224
+      }
+    },
+    {
+      "name": "रामचरित्र मा.वि., पकाहा मैनापुर",
+      "municipality": "पकाहा मैनपुर गाउँपालिका",
+      "ward": "3",
+      "total": 2189,
+      "male": 1237,
+      "female": 952,
+      "swing_voters": 299,
+      "first_time": 82,
+      "top_community": {
+        "देवी": 217,
+        "चौहान": 201,
+        "पटेल": 179
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि., लहावरथकरी",
+      "municipality": "पकाहा मैनपुर गाउँपालिका",
+      "ward": "4",
+      "total": 1227,
+      "male": 702,
+      "female": 525,
+      "swing_voters": 199,
+      "first_time": 63,
+      "top_community": {
+        "यादव": 136,
+        "देवी": 132,
+        "खातुन": 125
+      }
+    },
+    {
+      "name": "हरिराज उपाध्याय प्रा.बि., खेस्राह",
+      "municipality": "पकाहा मैनपुर गाउँपालिका",
+      "ward": "4",
+      "total": 1350,
+      "male": 775,
+      "female": 575,
+      "swing_voters": 158,
+      "first_time": 41,
+      "top_community": {
+        "देवी": 203,
+        "चौहान": 106,
+        "खातुन": 91
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि., रामभौरीभाठा",
+      "municipality": "पटेर्वा सुगौली गाउँपालिका",
+      "ward": "1",
+      "total": 1744,
+      "male": 1109,
+      "female": 635,
+      "swing_voters": 236,
+      "first_time": 50,
+      "top_community": {
+        "खातुन": 190,
+        "अंसारी": 179,
+        "देवी": 152
+      }
+    },
+    {
+      "name": "थारु सेव सदन सामुदायिक भवन, बेल्वा",
+      "municipality": "पटेर्वा सुगौली गाउँपालिका",
+      "ward": "2",
+      "total": 832,
+      "male": 436,
+      "female": 396,
+      "swing_voters": 105,
+      "first_time": 30,
+      "top_community": {
+        "थारु": 342,
+        "थरुनी": 99,
+        "देवी": 60
+      }
+    },
+    {
+      "name": "ने.रा.मा.वि. रंगपुर",
+      "municipality": "पटेर्वा सुगौली गाउँपालिका",
+      "ward": "2",
+      "total": 1825,
+      "male": 948,
+      "female": 877,
+      "swing_voters": 220,
+      "first_time": 40,
+      "top_community": {
+        "थारु": 218,
+        "थरुनी": 96,
+        "उराव": 81
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि, सोनवर्षा",
+      "municipality": "पटेर्वा सुगौली गाउँपालिका",
+      "ward": "3",
+      "total": 1834,
+      "male": 876,
+      "female": 958,
+      "swing_voters": 226,
+      "first_time": 58,
+      "top_community": {
+        "देवी": 319,
+        "थारु": 260,
+        "थरुनी": 147
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि., कन्चनपुर बैरीया (नयाँ भवनमा)",
+      "municipality": "पटेर्वा सुगौली गाउँपालिका",
+      "ward": "3",
+      "total": 541,
+      "male": 340,
+      "female": 201,
+      "swing_voters": 53,
+      "first_time": 19,
+      "top_community": {
+        "थारु": 87,
+        "देवी": 55,
+        "थरुनी": 47
+      }
+    },
+    {
+      "name": "ने.रा.मा.वि, दक्षिणटोल सुगौली",
+      "municipality": "पटेर्वा सुगौली गाउँपालिका",
+      "ward": "4",
+      "total": 3933,
+      "male": 2114,
+      "female": 1819,
+      "swing_voters": 498,
+      "first_time": 133,
+      "top_community": {
+        "थारु": 907,
+        "थरुनी": 692,
+        "देवी": 306
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि. मनिअर्वा",
+      "municipality": "पटेर्वा सुगौली गाउँपालिका",
+      "ward": "5",
+      "total": 567,
+      "male": 310,
+      "female": 257,
+      "swing_voters": 61,
+      "first_time": 20,
+      "top_community": {
+        "देवी": 99,
+        "थारु": 54,
+        "कानु": 49
+      }
+    },
+    {
+      "name": "श्री ने.रा.मा.बि. निचुटा, निचुटा",
+      "municipality": "पटेर्वा सुगौली गाउँपालिका",
+      "ward": "5",
+      "total": 3468,
+      "male": 1940,
+      "female": 1528,
+      "swing_voters": 443,
+      "first_time": 121,
+      "top_community": {
+        "देवी": 478,
+        "थारु": 353,
+        "चौधरी": 212
+      }
+    },
+    {
+      "name": "नेपाल राष्ट्रिय शशिधर आ.वि., बनकटवा",
+      "municipality": "पोखरिया नगरपालिका",
+      "ward": "1",
+      "total": 1487,
+      "male": 841,
+      "female": 646,
+      "swing_voters": 209,
+      "first_time": 74,
+      "top_community": {
+        "गिरी": 202,
+        "कुर्मी": 189,
+        "देवी": 150
+      }
+    },
+    {
+      "name": "बर्थिङ सेन्टर वडा नं १०, शि-वर्वा",
+      "municipality": "पोखरिया नगरपालिका",
+      "ward": "10",
+      "total": 1285,
+      "male": 763,
+      "female": 522,
+      "swing_voters": 149,
+      "first_time": 39,
+      "top_community": {
+        "देवी": 217,
+        "कुर्मी": 122,
+        "गोढ": 85
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि., झखरा लमरीया",
+      "municipality": "पोखरिया नगरपालिका",
+      "ward": "2",
+      "total": 2191,
+      "male": 1266,
+      "female": 925,
+      "swing_voters": 248,
+      "first_time": 84,
+      "top_community": {
+        "देवी": 390,
+        "यादव": 169,
+        "तेली": 117
+      }
+    },
+    {
+      "name": "श्री जि.मा.वि., पोखरिया",
+      "municipality": "पोखरिया नगरपालिका",
+      "ward": "4",
+      "total": 1895,
+      "male": 1075,
+      "female": 819,
+      "swing_voters": 293,
+      "first_time": 78,
+      "top_community": {
+        "देवी": 170,
+        "चौहान": 165,
+        "कानु": 148
+      }
+    },
+    {
+      "name": "श्री राधाकृष्ण ने.रा.प्रावि सतवरिया",
+      "municipality": "पोखरिया नगरपालिका",
+      "ward": "5",
+      "total": 1385,
+      "male": 778,
+      "female": 607,
+      "swing_voters": 187,
+      "first_time": 41,
+      "top_community": {
+        "चौहान": 160,
+        "देवी": 145,
+        "रौनियार": 109
+      }
+    },
+    {
+      "name": "सिर्सिया मठ सिर्सिया",
+      "municipality": "पोखरिया नगरपालिका",
+      "ward": "6",
+      "total": 2268,
+      "male": 1283,
+      "female": 985,
+      "swing_voters": 286,
+      "first_time": 67,
+      "top_community": {
+        "देवी": 285,
+        "चौहान": 249,
+        "खातुन": 192
+      }
+    },
+    {
+      "name": "गा.वि.स. भवन, गोविन्दपुर",
+      "municipality": "पोखरिया नगरपालिका",
+      "ward": "7",
+      "total": 1932,
+      "male": 1078,
+      "female": 854,
+      "swing_voters": 286,
+      "first_time": 83,
+      "top_community": {
+        "देवी": 328,
+        "कुर्मी": 220,
+        "खातुन": 109
+      }
+    },
+    {
+      "name": "ने. रा. प्रा.वि, जगतपुर",
+      "municipality": "पोखरिया नगरपालिका",
+      "ward": "8",
+      "total": 2186,
+      "male": 1230,
+      "female": 956,
+      "swing_voters": 269,
+      "first_time": 88,
+      "top_community": {
+        "देवी": 337,
+        "मलाह": 141,
+        "खातुन": 105
+      }
+    },
+    {
+      "name": "दलित ने.रा.प्रा.वि, सिबर्वा टोल",
+      "municipality": "पोखरिया नगरपालिका",
+      "ward": "9",
+      "total": 946,
+      "male": 541,
+      "female": 405,
+      "swing_voters": 102,
+      "first_time": 31,
+      "top_community": {
+        "देवी": 159,
+        "कुर्मी": 93,
+        "वीन": 77
+      }
+    },
+    {
+      "name": "श्री दलित ने.रा.प्रा.बि.सिबर्वाटोल",
+      "municipality": "पोखरिया नगरपालिका",
+      "ward": "9",
+      "total": 2493,
+      "male": 1479,
+      "female": 1014,
+      "swing_voters": 322,
+      "first_time": 114,
+      "top_community": {
+        "देवी": 420,
+        "कानु": 258,
+        "चौहान": 159
+      }
+    },
+    {
+      "name": "रामजानकी मन्दिर, पिप्रा",
+      "municipality": "बहुदरमाई नगरपालिका",
+      "ward": "1",
+      "total": 2094,
+      "male": 1206,
+      "female": 888,
+      "swing_voters": 286,
+      "first_time": 94,
+      "top_community": {
+        "देवी": 353,
+        "यादव": 162,
+        "खातुन": 105
+      }
+    },
+    {
+      "name": "जनमुखी ने.रा.प्रा.बि. पटनी भरौटार",
+      "municipality": "बहुदरमाई नगरपालिका",
+      "ward": "5",
+      "total": 2198,
+      "male": 1299,
+      "female": 899,
+      "swing_voters": 273,
+      "first_time": 97,
+      "top_community": {
+        "देवी": 450,
+        "यादव": 188,
+        "कुशवाहा": 133
+      }
+    },
+    {
+      "name": "ने.रा.आ.वि., भौराटार",
+      "municipality": "बहुदरमाई नगरपालिका",
+      "ward": "5",
+      "total": 953,
+      "male": 573,
+      "female": 380,
+      "swing_voters": 214,
+      "first_time": 75,
+      "top_community": {
+        "देवी": 141,
+        "नुनिया": 129,
+        "कुशवाहा": 114
+      }
+    },
+    {
+      "name": "ने.रा आधारभूत विद्यालय भौराटार, छपकैया",
+      "municipality": "बहुदरमाई नगरपालिका",
+      "ward": "7",
+      "total": 2549,
+      "male": 1532,
+      "female": 1016,
+      "swing_voters": 385,
+      "first_time": 127,
+      "top_community": {
+        "देवी": 373,
+        "यादव": 259,
+        "खातुन": 137
+      }
+    },
+    {
+      "name": "देबनन्दन देवराज मा.बि., रामनगरी",
+      "municipality": "बहुदरमाई नगरपालिका",
+      "ward": "8",
+      "total": 2318,
+      "male": 1319,
+      "female": 999,
+      "swing_voters": 371,
+      "first_time": 132,
+      "top_community": {
+        "देवी": 450,
+        "साह": 248,
+        "तेली": 154
+      }
+    },
+    {
+      "name": "भंगिसाह मा.वि., विश्रामपुर",
+      "municipality": "बहुदरमाई नगरपालिका",
+      "ward": "9",
+      "total": 2877,
+      "male": 1678,
+      "female": 1198,
+      "swing_voters": 405,
+      "first_time": 123,
+      "top_community": {
+        "देवी": 404,
+        "खातुन": 242,
+        "कलवार": 236
+      }
+    },
+    {
+      "name": "श्री ज्ञान सागर दलित आधारभूत विद्यालय गर्दौल",
+      "municipality": "बिन्दबासिनी गाउँपालिका",
+      "ward": "1",
+      "total": 1293,
+      "male": 756,
+      "female": 537,
+      "swing_voters": 177,
+      "first_time": 74,
+      "top_community": {
+        "देवी": 131,
+        "चमार": 79,
+        "तेली": 74
+      }
+    },
+    {
+      "name": "ने.रा. आ.वि., गर्दौल",
+      "municipality": "बिन्दबासिनी गाउँपालिका",
+      "ward": "2",
+      "total": 1585,
+      "male": 917,
+      "female": 668,
+      "swing_voters": 194,
+      "first_time": 77,
+      "top_community": {
+        "देवी": 216,
+        "कुर्मी": 160,
+        "तेली": 88
+      }
+    },
+    {
+      "name": "राधाकृष्ण चौरासिया मा.बि., बहुअर्वाभाठा",
+      "municipality": "बिन्दबासिनी गाउँपालिका",
+      "ward": "2",
+      "total": 1997,
+      "male": 1119,
+      "female": 878,
+      "swing_voters": 312,
+      "first_time": 103,
+      "top_community": {
+        "चौरसिया": 317,
+        "चौहान": 233,
+        "देवी": 180
+      }
+    },
+    {
+      "name": "नेपाल स्काउट प्रा.बि., इटियाही",
+      "municipality": "बिन्दबासिनी गाउँपालिका",
+      "ward": "3",
+      "total": 1375,
+      "male": 780,
+      "female": 595,
+      "swing_voters": 209,
+      "first_time": 58,
+      "top_community": {
+        "देवी": 328,
+        "चौरसिया": 223,
+        "कानु": 105
+      }
+    },
+    {
+      "name": "श्रीरामस्वरुप रामपृत मा.बि., झौवागुठी",
+      "municipality": "बिन्दबासिनी गाउँपालिका",
+      "ward": "3",
+      "total": 2496,
+      "male": 1432,
+      "female": 1064,
+      "swing_voters": 390,
+      "first_time": 140,
+      "top_community": {
+        "देवी": 412,
+        "चौरसिया": 316,
+        "कानु": 291
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि. मधवल, झौवागुठी",
+      "municipality": "बिन्दबासिनी गाउँपालिका",
+      "ward": "4",
+      "total": 1375,
+      "male": 765,
+      "female": 610,
+      "swing_voters": 225,
+      "first_time": 75,
+      "top_community": {
+        "देवी": 215,
+        "चौरसिया": 121,
+        "तेली": 97
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि., अमरपट्टी",
+      "municipality": "बिन्दबासिनी गाउँपालिका",
+      "ward": "4",
+      "total": 2310,
+      "male": 1318,
+      "female": 992,
+      "swing_voters": 314,
+      "first_time": 101,
+      "top_community": {
+        "देवी": 514,
+        "चौरसिया": 402,
+        "तत्वा": 119
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि. मंगलपुर, वरसौरा",
+      "municipality": "बिन्दबासिनी गाउँपालिका",
+      "ward": "5",
+      "total": 1992,
+      "male": 1184,
+      "female": 808,
+      "swing_voters": 269,
+      "first_time": 73,
+      "top_community": {
+        "देवी": 392,
+        "कुर्मी": 153,
+        "विन": 92
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि., पसौनीभाठा",
+      "municipality": "बिन्दबासिनी गाउँपालिका",
+      "ward": "5",
+      "total": 1709,
+      "male": 988,
+      "female": 721,
+      "swing_voters": 271,
+      "first_time": 85,
+      "top_community": {
+        "देवी": 193,
+        "खातुन": 166,
+        "गदी": 151
+      }
+    },
+    {
+      "name": "ने.रा.(प्रा.) मा.बि., सिरही सथवल खजुरी",
+      "municipality": "सखुवा प्रसौनी गाउँपालिका",
+      "ward": "1",
+      "total": 4255,
+      "male": 2247,
+      "female": 2008,
+      "swing_voters": 446,
+      "first_time": 80,
+      "top_community": {
+        "थारु": 985,
+        "थरुनी": 496,
+        "उराव": 313
+      }
+    },
+    {
+      "name": "श्री दिपनारायण आ.मा.वि., औराहा पंचगावा",
+      "municipality": "सखुवा प्रसौनी गाउँपालिका",
+      "ward": "2",
+      "total": 1956,
+      "male": 1067,
+      "female": 889,
+      "swing_voters": 243,
+      "first_time": 36,
+      "top_community": {
+        "थारु": 395,
+        "देवी": 257,
+        "थरुनी": 248
+      }
+    },
+    {
+      "name": "ने. रा. माध्यामिक विद्यालय, कौवावनकटैया",
+      "municipality": "सखुवा प्रसौनी गाउँपालिका",
+      "ward": "3",
+      "total": 2809,
+      "male": 1624,
+      "female": 1185,
+      "swing_voters": 413,
+      "first_time": 119,
+      "top_community": {
+        "अंसारी": 613,
+        "खातुन": 558,
+        "कुर्मी": 205
+      }
+    },
+    {
+      "name": "गाबिस भवन, देउरवाना",
+      "municipality": "सखुवा प्रसौनी गाउँपालिका",
+      "ward": "4",
+      "total": 3134,
+      "male": 1743,
+      "female": 1390,
+      "swing_voters": 433,
+      "first_time": 107,
+      "top_community": {
+        "अंसारी": 539,
+        "खातुन": 475,
+        "देवी": 205
+      }
+    },
+    {
+      "name": "ने.रा.मा.बि., महुवन",
+      "municipality": "सखुवा प्रसौनी गाउँपालिका",
+      "ward": "5",
+      "total": 3293,
+      "male": 1881,
+      "female": 1412,
+      "swing_voters": 423,
+      "first_time": 113,
+      "top_community": {
+        "देवी": 438,
+        "यादव": 379,
+        "चमार": 327
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि., एकडरवा लखनपुर",
+      "municipality": "सखुवा प्रसौनी गाउँपालिका",
+      "ward": "6",
+      "total": 3021,
+      "male": 1787,
+      "female": 1234,
+      "swing_voters": 416,
+      "first_time": 144,
+      "top_community": {
+        "देवी": 550,
+        "तेली": 246,
+        "कानु": 224
+      }
+    }
+  ],
+  "rsp_members": {
+    "total": 789,
+    "members": []
+  },
+  "swing_voters": 12981,
+  "female_ratio": 43.1,
+  "first_time_voters": 3771,
+  "top_communities": {
+    "देवी": 12462,
+    "थारु": 3601,
+    "खातुन": 2495,
+    "थरुनी": 1825,
+    "यादव": 1673,
+    "कुर्मी": 1630,
+    "चौहान": 1510,
+    "चौरसिया": 1379,
+    "अंसारी": 1331,
+    "कानु": 1075,
+    "तेली": 776,
+    "सहनी": 481,
+    "चमार": 406,
+    "उराव": 394,
+    "साह": 248,
+    "कुशवाहा": 247,
+    "कलवार": 236,
+    "चौधरी": 212,
+    "मेहता": 207,
+    "गिरी": 202
+  },
+  "age_distribution": {
+    "36-50": 31122,
+    "51-65": 21228,
+    "26-35": 20011,
+    "65+": 15586,
+    "18-25": 8595
+  },
+  "average_age": 46.5,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Musalman": 111838,
+      "Kurmi": 57367,
+      "Tharu": 44713,
+      "Yadav": 43280,
+      "Kanu": 39551,
+      "Chamar/Harijan/Ram": 33386,
+      "Teli": 27726,
+      "Dusadh/Pasawan/Pasi": 10641,
+      "Dhanuk": 10589,
+      "Bin": 8627,
+      "Sonar": 8348,
+      "Brahman - Tarai": 8240,
+      "Koiri/Kushwaha": 7821,
+      "Tamang": 7518,
+      "Baraee": 6739,
+      "Musahar": 6550,
+      "Nuniya": 5053,
+      "Mallaha": 4497,
+      "Tatma/Tatwa": 3681,
+      "Kshetri": 3188,
+      "Newa: (Newar)": 3181,
+      "Brahman - Hill": 2249,
+      "Chai/Khulaut": 2094,
+      "Gondh/Gond": 1936,
+      "Baniyan": 1511,
+      "Kewat": 1284,
+      "Kumhar": 1219,
+      "Dhobi": 1206,
+      "Oraon/Kudukh": 1016,
+      "Bishwokarma": 755,
+      "Magar": 643,
+      "Majhi": 533,
+      "Gurung": 469,
+      "Pariyar": 316
+    },
+    "religion": {
+      "hindu": 526526,
+      "islam": 116008,
+      "bouddha": 7827,
+      "christian": 754,
+      "sikha": 96,
+      "kirat": 49,
+      "bon": 17,
+      "jain": 7,
+      "prakriti": 6,
+      "bahai": 0
+    },
+    "mother_tongue": {
+      "Bhojpuri": 552824,
+      "Nepali": 30360,
+      "Tharu": 24467,
+      "Urdu": 13512,
+      "Maithili": 7172,
+      "Tamang": 7030,
+      "Hindi": 3246,
+      "Nepalbhasha (Newari)": 2936,
+      "Marwadi": 2514,
+      "Bajjika": 1831,
+      "Oraon/Kudukh": 1410,
+      "Magar Dhut": 511,
+      "Gurung": 272,
+      "Others": 171,
+      "Majhi": 144,
+      "Bote": 93,
+      "Chepang": 58,
+      "Pahari": 58
+    },
+    "literacy": {
+      "read_write": 407161,
+      "read_only": 1721,
+      "cannot_read_write": 180465,
+      "total": 589428
+    },
+    "marital_status": {
+      "never_married": 179256,
+      "married": 318376,
+      "widow": 17855,
+      "divorced": 187,
+      "separated": 435
+    },
+    "total_ethnic_groups": 34,
+    "census_population": 654471,
+    "census_pop_male": 338286,
+    "census_pop_female": 316185
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 61559,
+    "total_parties": 47,
+    "winner_party": "NC",
+    "winner_party_np": "नेपाली काँग्रेस",
+    "winner_votes": 17443,
+    "rsp_votes": 1364,
+    "rsp_vote_share": 2.22,
+    "rsp_rank": 10,
+    "rsp_gap_to_winner": 16079,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 17443,
+        "vote_share": 28.34
+      },
+      {
+        "rank": 2,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 15254,
+        "vote_share": 24.78
+      },
+      {
+        "rank": 3,
+        "party": "एकल चिन्ह  बच्चा काखमा लिएकी आमा (नेपाल आमा पार्टी/नेपाल नौलो जनवादी पार्टी/सचेत नेपाली पार्टी/नेपाल सुशासन पार्टी )",
+        "party_abbrev": "SNP",
+        "votes": 5580,
+        "vote_share": 9.06
+      },
+      {
+        "rank": 4,
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 4450,
+        "vote_share": 7.23
+      },
+      {
+        "rank": 5,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 3846,
+        "vote_share": 6.25
+      },
+      {
+        "rank": 6,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 3273,
+        "vote_share": 5.32
+      },
+      {
+        "rank": 7,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 3143,
+        "vote_share": 5.11
+      },
+      {
+        "rank": 8,
+        "party": "जनमत पार्टी",
+        "party_abbrev": "Janmat",
+        "votes": 1683,
+        "vote_share": 2.73
+      },
+      {
+        "rank": 9,
+        "party": "नागरिक उन्मुक्ति पार्टी",
+        "party_abbrev": "NUP",
+        "votes": 1634,
+        "vote_share": 2.65
+      },
+      {
+        "rank": 10,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 1364,
+        "vote_share": 2.22
+      }
+    ]
+  }
+}

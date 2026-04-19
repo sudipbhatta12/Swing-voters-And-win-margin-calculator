@@ -1,0 +1,903 @@
+{
+  "province": "Sudurpashchim Province",
+  "district": "Kailali",
+  "constituency": 5,
+  "local_levels": [
+    "कैलारी गाउँपालिका",
+    "धनगढी उपमहानगरपालिका"
+  ],
+  "rsp_members": {
+    "total": 1154,
+    "members": []
+  },
+  "election_2079": {
+    "margin_absolute": 1074,
+    "margin_pct": 1.74,
+    "winner_party": "NC",
+    "runner_up_party": "UML",
+    "winner_party_np": "नेपाली काँग्रेस",
+    "runner_up_party_np": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+    "rsp_candidate": "इश्वरी विष्ट",
+    "rsp_votes": 3405,
+    "rsp_vote_share": 5.51,
+    "rsp_rank": 5,
+    "winner_votes": 21392,
+    "winner_name": "डिल्ली राज पन्त",
+    "total_valid_votes": 61766,
+    "total_candidates": 10,
+    "runner_up_name": "नारद मुनि राना",
+    "runner_up_votes": 20318,
+    "gap_to_winner_abs": 17987,
+    "gap_to_winner_pct": 29.12,
+    "candidates": [
+      {
+        "name": "डिल्ली राज पन्त",
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 21392,
+        "rank": 1
+      },
+      {
+        "name": "नारद मुनि राना",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "party_abbrev": "UML",
+        "votes": 20318,
+        "rank": 2
+      },
+      {
+        "name": "पुष्कर नाथ ओझा",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 8349,
+        "rank": 3
+      },
+      {
+        "name": "जगदीश चौधरी",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 7460,
+        "rank": 4
+      },
+      {
+        "name": "इश्वरी विष्ट",
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 3405,
+        "rank": 5
+      },
+      {
+        "name": "सत्य राज उपाध्याय",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 290,
+        "rank": 6
+      },
+      {
+        "name": "दान बहादुर विश्‍‍वकर्मा",
+        "party": "लोकतान्त्रिक समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "LSP",
+        "votes": 264,
+        "rank": 7
+      },
+      {
+        "name": "राम बहादुर सिंह",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 129,
+        "rank": 8
+      },
+      {
+        "name": "गगन बहादुर धामी",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 117,
+        "rank": 9
+      },
+      {
+        "name": "नन्दा कुमारी दर्लामीमगर (राना)",
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "नेपाल मजदुर किसान पार्टी",
+        "votes": 42,
+        "rank": 10
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 110536,
+    "estimated_turnout": 69640,
+    "turnout_rate": 0.63,
+    "win_target": 18183,
+    "rsp_base_votes": 3405,
+    "swing_pool": 107131,
+    "votes_needed": 14778,
+    "required_capture_rate": 64.1,
+    "difficulty": "uphill",
+    "enp": 3.8,
+    "rsp_2079_votes": 3405,
+    "rsp_2079_share": 5.51
+  },
+  "total_voters": 110536,
+  "total_male": 54632,
+  "total_female": 55904,
+  "polling_stations": [
+    {
+      "name": "अपरम्पार आधरभुत विद्यालय बेनौली",
+      "municipality": "कैलारी गाउँपालिका",
+      "ward": "6",
+      "total": 1155,
+      "male": 584,
+      "female": 571,
+      "swing_voters": 145,
+      "first_time": 24,
+      "top_community": {
+        "चौधरी": 683,
+        "थारु": 162,
+        "थरुनी": 98
+      }
+    },
+    {
+      "name": "जानकी मा.वि., बनकट्टा",
+      "municipality": "कैलारी गाउँपालिका",
+      "ward": "6",
+      "total": 2327,
+      "male": 1185,
+      "female": 1142,
+      "swing_voters": 353,
+      "first_time": 48,
+      "top_community": {
+        "चौधरी": 1714,
+        "थरुनी": 186,
+        "थारु": 158
+      }
+    },
+    {
+      "name": "सरस्वती मा.वि. खरुवाखेडा",
+      "municipality": "कैलारी गाउँपालिका",
+      "ward": "6",
+      "total": 1304,
+      "male": 625,
+      "female": 679,
+      "swing_voters": 212,
+      "first_time": 29,
+      "top_community": {
+        "चौधरी": 918,
+        "थरुनी": 93,
+        "थारु": 51
+      }
+    },
+    {
+      "name": "जनता मा.वि. गदरिया",
+      "municipality": "कैलारी गाउँपालिका",
+      "ward": "9",
+      "total": 1596,
+      "male": 827,
+      "female": 769,
+      "swing_voters": 292,
+      "first_time": 47,
+      "top_community": {
+        "चौधरी": 919,
+        "राना": 250,
+        "थारु": 147
+      }
+    },
+    {
+      "name": "लक्ष्मी आधारभूत विद्यालय सिमराना",
+      "municipality": "कैलारी गाउँपालिका",
+      "ward": "9",
+      "total": 2222,
+      "male": 1087,
+      "female": 1135,
+      "swing_voters": 342,
+      "first_time": 48,
+      "top_community": {
+        "चौधरी": 1609,
+        "थरुनी": 173,
+        "थारु": 166
+      }
+    },
+    {
+      "name": "त्रिनगर मा.वि., धनगढी, कैलाली",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "1",
+      "total": 7684,
+      "male": 3802,
+      "female": 3879,
+      "swing_voters": 1310,
+      "first_time": 287,
+      "top_community": {
+        "चौधरी": 915,
+        "जोशी": 255,
+        "श्रेष्ठ": 222
+      }
+    },
+    {
+      "name": "जनकल्याण मा.वि.जुगेडा",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "10",
+      "total": 1579,
+      "male": 819,
+      "female": 760,
+      "swing_voters": 266,
+      "first_time": 44,
+      "top_community": {
+        "राना": 1192,
+        "रानाथारु": 225,
+        "थारु": 105
+      }
+    },
+    {
+      "name": "वि.पि. आधारभूत विद्यालय घुइयाघाट",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "10",
+      "total": 1312,
+      "male": 637,
+      "female": 675,
+      "swing_voters": 240,
+      "first_time": 29,
+      "top_community": {
+        "राना": 991,
+        "थारु": 166,
+        "चौधरी": 30
+      }
+    },
+    {
+      "name": "11 नं. वडा कार्यालयको भवन",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "11",
+      "total": 1881,
+      "male": 909,
+      "female": 972,
+      "swing_voters": 348,
+      "first_time": 77,
+      "top_community": {
+        "चौधरी": 588,
+        "राना": 446,
+        "भट्ट": 140
+      }
+    },
+    {
+      "name": "वेला आधारभूत विद्यालय वेला",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "11",
+      "total": 1933,
+      "male": 942,
+      "female": 991,
+      "swing_voters": 368,
+      "first_time": 58,
+      "top_community": {
+        "राना": 790,
+        "चौधरी": 242,
+        "भट्ट": 89
+      }
+    },
+    {
+      "name": "दूर्गा आधारभुत विद्यालय ए गाउँ सेन्टरप्लट",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "12",
+      "total": 7180,
+      "male": 3506,
+      "female": 3674,
+      "swing_voters": 1220,
+      "first_time": 240,
+      "top_community": {
+        "चौधरी": 872,
+        "सिंह": 532,
+        "थापा": 487
+      }
+    },
+    {
+      "name": "जनता राष्ट्रिय मा.वि. कैलाली गाउँ",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "13",
+      "total": 2627,
+      "male": 1332,
+      "female": 1295,
+      "swing_voters": 531,
+      "first_time": 90,
+      "top_community": {
+        "राना": 703,
+        "चौधरी": 390,
+        "भट्ट": 208
+      }
+    },
+    {
+      "name": "जनता राष्ट्रिय माध्यामिक विद्यालय राजपुर",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "13",
+      "total": 3215,
+      "male": 1601,
+      "female": 1614,
+      "swing_voters": 555,
+      "first_time": 124,
+      "top_community": {
+        "राना": 757,
+        "चौधरी": 592,
+        "भट्ट": 198
+      }
+    },
+    {
+      "name": "जनजागृति मा.वि.डि. गाउ",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "14",
+      "total": 993,
+      "male": 493,
+      "female": 500,
+      "swing_voters": 201,
+      "first_time": 31,
+      "top_community": {
+        "क्षेत्री": 106,
+        "चौधरी": 69,
+        "सुनार": 60
+      }
+    },
+    {
+      "name": "पञ्चोदय मा.वि वि गाँउ",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "14",
+      "total": 2106,
+      "male": 1030,
+      "female": 1076,
+      "swing_voters": 422,
+      "first_time": 60,
+      "top_community": {
+        "ओझा": 246,
+        "चौधरी": 142,
+        "मगर": 136
+      }
+    },
+    {
+      "name": "सर्बोदय माध्यामिक विद्यालय सि गाउ",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "14",
+      "total": 1462,
+      "male": 715,
+      "female": 747,
+      "swing_voters": 216,
+      "first_time": 45,
+      "top_community": {
+        "चौधरी": 540,
+        "थारु": 86,
+        "भट्ट": 71
+      }
+    },
+    {
+      "name": "सिद्धार्थ आ.वि. एच गाउँ",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "14",
+      "total": 1368,
+      "male": 663,
+      "female": 705,
+      "swing_voters": 155,
+      "first_time": 32,
+      "top_community": {
+        "चौधरी": 213,
+        "मगर": 118,
+        "तामाङ्ग": 76
+      }
+    },
+    {
+      "name": "15 नं. वडा कार्यालयको भवन",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "15",
+      "total": 2403,
+      "male": 1198,
+      "female": 1205,
+      "swing_voters": 446,
+      "first_time": 85,
+      "top_community": {
+        "राना": 1074,
+        "चौधरी": 616,
+        "थारु": 124
+      }
+    },
+    {
+      "name": "उर्मा आयूर्वेदिक औषधालय कनरी",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "15",
+      "total": 1252,
+      "male": 606,
+      "female": 646,
+      "swing_voters": 222,
+      "first_time": 33,
+      "top_community": {
+        "चौधरी": 721,
+        "राना": 56,
+        "थारु": 56
+      }
+    },
+    {
+      "name": "दिपेन्द्र चारपाते मा.वि. भादा",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "16",
+      "total": 1189,
+      "male": 584,
+      "female": 605,
+      "swing_voters": 205,
+      "first_time": 33,
+      "top_community": {
+        "चौधरी": 1032,
+        "थारु": 64,
+        "डगौरा": 45
+      }
+    },
+    {
+      "name": "वेहडावावा मा.वि. घसिटा उर्मा",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "16",
+      "total": 2204,
+      "male": 1098,
+      "female": 1106,
+      "swing_voters": 417,
+      "first_time": 77,
+      "top_community": {
+        "चौधरी": 893,
+        "राना": 175,
+        "बोहरा": 114
+      }
+    },
+    {
+      "name": "शिव माध्यामिक विद्यालय रामपुर",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "16",
+      "total": 1017,
+      "male": 481,
+      "female": 536,
+      "swing_voters": 206,
+      "first_time": 39,
+      "top_community": {
+        "चौधरी": 522,
+        "थारु": 54,
+        "चन्द": 44
+      }
+    },
+    {
+      "name": "न्यू कालिका आ.वि., धुरजन्ना",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "17",
+      "total": 3575,
+      "male": 1793,
+      "female": 1782,
+      "swing_voters": 601,
+      "first_time": 98,
+      "top_community": {
+        "चौधरी": 1834,
+        "राना": 199,
+        "थारु": 128
+      }
+    },
+    {
+      "name": "ईन्द्रोदय आधारभुत विद्यालय ई गाउ",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "18",
+      "total": 2180,
+      "male": 1060,
+      "female": 1120,
+      "swing_voters": 369,
+      "first_time": 87,
+      "top_community": {
+        "चौधरी": 477,
+        "कामी": 68,
+        "पौडेल": 63
+      }
+    },
+    {
+      "name": "खप्तडी आधारभुत विद्यालय एफ गाउ",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "18",
+      "total": 1342,
+      "male": 637,
+      "female": 705,
+      "swing_voters": 230,
+      "first_time": 38,
+      "top_community": {
+        "चौधरी": 366,
+        "वि.क.": 88,
+        "कामी": 66
+      }
+    },
+    {
+      "name": "चन्द्रोदय मा.वि. ए गाउ",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "18",
+      "total": 1095,
+      "male": 515,
+      "female": 580,
+      "swing_voters": 183,
+      "first_time": 39,
+      "top_community": {
+        "चौधरी": 188,
+        "पौडेल": 73,
+        "थापा": 48
+      }
+    },
+    {
+      "name": "जनप्रीय आधारभुत विद्यालय आई गाउ",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "19",
+      "total": 2146,
+      "male": 1079,
+      "female": 1067,
+      "swing_voters": 346,
+      "first_time": 50,
+      "top_community": {
+        "चौधरी": 1103,
+        "डगौरा": 158,
+        "थारु": 87
+      }
+    },
+    {
+      "name": "फुलवारी माध्यामिक विद्यालय फुलवारी",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "19",
+      "total": 2480,
+      "male": 1218,
+      "female": 1262,
+      "swing_voters": 416,
+      "first_time": 84,
+      "top_community": {
+        "चौधरी": 1432,
+        "थारु": 72,
+        "डगौरा": 71
+      }
+    },
+    {
+      "name": "शंकर सरस्वती अन्नपूर्ण आधारभुत विद्यालय जे गाउँ",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "19",
+      "total": 962,
+      "male": 498,
+      "female": 464,
+      "swing_voters": 140,
+      "first_time": 21,
+      "top_community": {
+        "चौधरी": 180,
+        "रानाभाट": 143,
+        "रोकाया": 61
+      }
+    },
+    {
+      "name": "शारदा मा.वि. बैयया वेहडी",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "2",
+      "total": 7158,
+      "male": 3529,
+      "female": 3629,
+      "swing_voters": 1141,
+      "first_time": 261,
+      "top_community": {
+        "चौधरी": 611,
+        "जोशी": 455,
+        "सिंह": 274
+      }
+    },
+    {
+      "name": "वडा नं. ३ को वडा कार्यालय, चटकपुर",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "3",
+      "total": 9110,
+      "male": 4504,
+      "female": 4606,
+      "swing_voters": 1677,
+      "first_time": 424,
+      "top_community": {
+        "चौधरी": 876,
+        "राना": 739,
+        "भट्ट": 370
+      }
+    },
+    {
+      "name": "राष्ट्रिय तुलसीराम मा.वि.उत्तरवेहडी",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "4",
+      "total": 5002,
+      "male": 2521,
+      "female": 2481,
+      "swing_voters": 895,
+      "first_time": 204,
+      "top_community": {
+        "चौधरी": 806,
+        "भट्ट": 396,
+        "जोशी": 284
+      }
+    },
+    {
+      "name": "पञ्चोदय मा.वि. हसनपुर",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "5",
+      "total": 8288,
+      "male": 4096,
+      "female": 4192,
+      "swing_voters": 1350,
+      "first_time": 295,
+      "top_community": {
+        "चौधरी": 1392,
+        "जोशी": 765,
+        "भट्ट": 709
+      }
+    },
+    {
+      "name": "वासुदेवी मा.वि.रघुनगर",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "6",
+      "total": 4289,
+      "male": 2087,
+      "female": 2202,
+      "swing_voters": 855,
+      "first_time": 181,
+      "top_community": {
+        "चौधरी": 1459,
+        "राना": 326,
+        "भट्ट": 210
+      }
+    },
+    {
+      "name": "राष्ट्रिय मा.वि. वेली",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "7",
+      "total": 1581,
+      "male": 811,
+      "female": 770,
+      "swing_voters": 309,
+      "first_time": 29,
+      "top_community": {
+        "चौधरी": 801,
+        "राना": 261,
+        "थारु": 80
+      }
+    },
+    {
+      "name": "सरस्वती मा.वि. मनेहरा",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "7",
+      "total": 4441,
+      "male": 2188,
+      "female": 2253,
+      "swing_voters": 783,
+      "first_time": 155,
+      "top_community": {
+        "चौधरी": 1023,
+        "राना": 977,
+        "थारु": 395
+      }
+    },
+    {
+      "name": "धनगढी मा.वि. धनगढी गाउ",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "8",
+      "total": 4305,
+      "male": 2130,
+      "female": 2175,
+      "swing_voters": 820,
+      "first_time": 163,
+      "top_community": {
+        "चौधरी": 988,
+        "राना": 929,
+        "जोशी": 248
+      }
+    },
+    {
+      "name": "राष्ट्रिय भवानी माध्यामिक विद्यालय सालघारी",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "9",
+      "total": 1359,
+      "male": 660,
+      "female": 699,
+      "swing_voters": 223,
+      "first_time": 48,
+      "top_community": {
+        "पार्की": 344,
+        "लुहार": 91,
+        "कोली": 90
+      }
+    },
+    {
+      "name": "सरस्वती आधारभूत विद्यालय वंगराकटान",
+      "municipality": "धनगढी उपमहानगरपालिका",
+      "ward": "9",
+      "total": 1217,
+      "male": 582,
+      "female": 635,
+      "swing_voters": 235,
+      "first_time": 53,
+      "top_community": {
+        "चौधरी": 345,
+        "ठकुल्ला": 95,
+        "बोहरा": 51
+      }
+    }
+  ],
+  "swing_voters": 19245,
+  "female_ratio": 50.6,
+  "first_time_voters": 3810,
+  "top_communities": {
+    "चौधरी": 28101,
+    "राना": 9865,
+    "भट्ट": 2391,
+    "थारु": 2101,
+    "जोशी": 2007,
+    "सिंह": 806,
+    "थरुनी": 550,
+    "थापा": 535,
+    "पार्की": 344,
+    "डगौरा": 274,
+    "मगर": 254,
+    "ओझा": 246,
+    "रानाथारु": 225,
+    "श्रेष्ठ": 222,
+    "बोहरा": 165,
+    "रानाभाट": 143,
+    "पौडेल": 136,
+    "कामी": 134,
+    "क्षेत्री": 106,
+    "ठकुल्ला": 95
+  },
+  "age_distribution": {
+    "36-50": 37000,
+    "26-35": 29007,
+    "51-65": 21385,
+    "65+": 14338,
+    "18-25": 8809
+  },
+  "average_age": 44.7,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Tharu": 324993,
+      "Kshetri": 213412,
+      "Brahman - Hill": 116244,
+      "Bishwokarma": 78950,
+      "Thakuri": 41021,
+      "Magar": 31037,
+      "Pariyar": 25620,
+      "Ranatharu": 21695,
+      "Mijar": 13295,
+      "Foreigner": 3656,
+      "Raji": 2123,
+      "Sanyasi/Dasnami": 2041,
+      "Musalman": 1762,
+      "Nuniya": 1281,
+      "Badi": 944,
+      "Kumal": 404,
+      "Gurung": 376,
+      "Tamang": 277,
+      "Newa: (Newar)": 93
+    },
+    "religion": {
+      "hindu": 862725,
+      "christian": 18562,
+      "bouddha": 11807,
+      "islam": 5749,
+      "prakriti": 427,
+      "kirat": 187,
+      "sikha": 41,
+      "jain": 27,
+      "bahai": 23,
+      "bon": 10
+    },
+    "mother_tongue": {
+      "Nepali": 326195,
+      "Tharu": 323833,
+      "Doteli": 127611,
+      "Achhami": 39126,
+      "Ranatharu": 20128,
+      "Magar Dhut": 8295,
+      "Bajhangi": 8039,
+      "Baitadeli": 7261,
+      "Hindi": 4566,
+      "Bajureli": 3001,
+      "Avadhi": 2711,
+      "Maithili": 2321,
+      "Magar Kham": 2025,
+      "Jumli": 1886,
+      "Raji": 1751,
+      "Dadeldhuri": 1571,
+      "Dailekhi": 1499,
+      "Khash": 824,
+      "Bhojpuri": 332,
+      "Darchuleli": 178,
+      "Kumal": 97,
+      "Tamang": 67,
+      "Musalman": 51,
+      "Urdu": 39
+    },
+    "literacy": {
+      "read_write": 642730,
+      "read_only": 5965,
+      "cannot_read_write": 180270,
+      "total": 829317
+    },
+    "marital_status": {
+      "never_married": 254637,
+      "married": 457223,
+      "widow": 33157,
+      "divorced": 498,
+      "separated": 1645
+    },
+    "total_ethnic_groups": 19,
+    "census_population": 904666,
+    "census_pop_male": 433456,
+    "census_pop_female": 471210
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 61589,
+    "total_parties": 47,
+    "winner_party": "NC",
+    "winner_party_np": "नेपाली काँग्रेस",
+    "winner_votes": 15617,
+    "rsp_votes": 4455,
+    "rsp_vote_share": 7.23,
+    "rsp_rank": 6,
+    "rsp_gap_to_winner": 11162,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 15617,
+        "vote_share": 25.36
+      },
+      {
+        "rank": 2,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 14321,
+        "vote_share": 23.25
+      },
+      {
+        "rank": 3,
+        "party": "नागरिक उन्मुक्ति पार्टी",
+        "party_abbrev": "NUP",
+        "votes": 11697,
+        "vote_share": 18.99
+      },
+      {
+        "rank": 4,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 6947,
+        "vote_share": 11.28
+      },
+      {
+        "rank": 5,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 5736,
+        "vote_share": 9.31
+      },
+      {
+        "rank": 6,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 4455,
+        "vote_share": 7.23
+      },
+      {
+        "rank": 7,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 916,
+        "vote_share": 1.49
+      },
+      {
+        "rank": 8,
+        "party": "राष्ट्रिय जनमोर्चा",
+        "party_abbrev": "RJM",
+        "votes": 203,
+        "vote_share": 0.33
+      },
+      {
+        "rank": 9,
+        "party": "राष्ट्रिय नागरिक पार्टी",
+        "party_abbrev": "राष्ट्रिय नागरिक पार्टी",
+        "votes": 173,
+        "vote_share": 0.28
+      },
+      {
+        "rank": 10,
+        "party": "नेपाल कम्युनिष्ट पार्टी(मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 169,
+        "vote_share": 0.27
+      }
+    ]
+  }
+}

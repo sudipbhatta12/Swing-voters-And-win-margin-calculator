@@ -1,0 +1,977 @@
+{
+  "province": "Bagmati Province",
+  "district": "Lalitpur",
+  "constituency": 2,
+  "local_levels": [
+    "महालक्ष्मी नगरपालिका",
+    "ललितपुर महानगरपालिका"
+  ],
+  "rsp_members": {
+    "total": 1253,
+    "members": []
+  },
+  "election_2079": {
+    "margin_absolute": 6139,
+    "margin_pct": 11.95,
+    "winner_party": "UML",
+    "runner_up_party": "HNP",
+    "winner_party_np": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+    "runner_up_party_np": "हाम्रो नेपाली पार्टी",
+    "rsp_candidate": "बुद्ध रत्न महर्जन",
+    "rsp_votes": 8666,
+    "rsp_vote_share": 16.87,
+    "rsp_rank": 3,
+    "gap_to_winner_abs": 6359,
+    "gap_to_winner_pct": 12.38,
+    "winner_votes": 15025,
+    "winner_name": "प्रेम बहादुर महर्जन",
+    "total_valid_votes": 51355,
+    "total_candidates": 22,
+    "runner_up_name": "सुदिन शाक्य",
+    "runner_up_votes": 8886,
+    "candidates": [
+      {
+        "name": "प्रेम बहादुर महर्जन",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "party_abbrev": "UML",
+        "votes": 15025,
+        "rank": 1
+      },
+      {
+        "name": "सुदिन शाक्य",
+        "party": "हाम्रो नेपाली पार्टी",
+        "party_abbrev": "HNP",
+        "votes": 8886,
+        "rank": 2
+      },
+      {
+        "name": "बुद्ध रत्न महर्जन",
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 8666,
+        "rank": 3
+      },
+      {
+        "name": "कृष्ण लाल महर्जन",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकिकृत समाजबादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 8264,
+        "rank": 4
+      },
+      {
+        "name": "रघुवर राज थापा",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 6646,
+        "rank": 5
+      },
+      {
+        "name": "दीपेश कुमार के.सी.",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 1392,
+        "rank": 6
+      },
+      {
+        "name": "सुरेश महर्जन",
+        "party": "एकीकृत शक्ति नेपाल",
+        "party_abbrev": "एकीकृत शक्ति नेपाल",
+        "votes": 912,
+        "rank": 7
+      },
+      {
+        "name": "राज वीर डंगोल",
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "नेपाल मजदुर किसान पार्टी",
+        "votes": 596,
+        "rank": 8
+      },
+      {
+        "name": "जय बहादुर खत्री",
+        "party": "नेपाल सुशासन पार्टी(एकल चुनाव चिन्ह)",
+        "party_abbrev": "नेपाल सुशासन पार्टी(एकल चुनाव ",
+        "votes": 139,
+        "rank": 9
+      },
+      {
+        "name": "बिकास शाक्य",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 129,
+        "rank": 10
+      },
+      {
+        "name": "निरज भक्त माथेमा",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 111,
+        "rank": 11
+      },
+      {
+        "name": "सुरोज अवाले",
+        "party": "राष्ट्रिय जनमुक्ति पार्टी",
+        "party_abbrev": "RJP",
+        "votes": 104,
+        "rank": 12
+      },
+      {
+        "name": "हेरा काजी अवाले",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 70,
+        "rank": 13
+      },
+      {
+        "name": "शिव पौडेल",
+        "party": "जनसमाजवादी पार्टी नेपाल",
+        "party_abbrev": "JanaSam",
+        "votes": 68,
+        "rank": 14
+      },
+      {
+        "name": "संजीव चौधरी",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 63,
+        "rank": 15
+      },
+      {
+        "name": "निरञ्जन गणेश",
+        "party": "नेश्नलिष्ट पिपल्स पार्टी",
+        "party_abbrev": "नेश्नलिष्ट पिपल्स पार्टी",
+        "votes": 58,
+        "rank": 16
+      },
+      {
+        "name": "लक्ष्मण शाही",
+        "party": "लोकतान्त्रिक समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "LSP",
+        "votes": 46,
+        "rank": 17
+      },
+      {
+        "name": "भुवान सिं लिम्बु",
+        "party": "संघीय लोकतान्त्रिक राष्ट्रिय मञ्च",
+        "party_abbrev": "SLRM",
+        "votes": 43,
+        "rank": 18
+      },
+      {
+        "name": "राधिका सुवेदी",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 43,
+        "rank": 19
+      },
+      {
+        "name": "खेम प्रसाद श्रेष्ठ",
+        "party": "मंगोल नेशनल अर्गनाइजेसन",
+        "party_abbrev": "MNO",
+        "votes": 40,
+        "rank": 20
+      },
+      {
+        "name": "सरिना लाखे (श्रेष्‍ठ)",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 35,
+        "rank": 21
+      },
+      {
+        "name": "ऋषि राज भेटवाल",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 19,
+        "rank": 22
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 89082,
+    "estimated_turnout": 57903,
+    "turnout_rate": 0.65,
+    "win_target": 12771,
+    "rsp_base_votes": 8666,
+    "swing_pool": 14561,
+    "votes_needed": 4105,
+    "required_capture_rate": 28.2,
+    "difficulty": "competitive",
+    "enp": 5.3,
+    "rsp_2079_votes": 8666,
+    "rsp_2079_share": 16.87
+  },
+  "total_voters": 89082,
+  "total_male": 43298,
+  "total_female": 45784,
+  "polling_stations": [
+    {
+      "name": "वडा नं. १ को कार्यालय भवन, इमाडोल",
+      "municipality": "महालक्ष्मी नगरपालिका",
+      "ward": "1",
+      "total": 3421,
+      "male": 1606,
+      "female": 1815,
+      "swing_voters": 487,
+      "first_time": 113,
+      "top_community": {
+        "श्रेष्ठ": 368,
+        "के.सी.": 143,
+        "महर्जन": 123
+      }
+    },
+    {
+      "name": "कालीदेवी मा.वि कार्तिकेडोल",
+      "municipality": "महालक्ष्मी नगरपालिका",
+      "ward": "10",
+      "total": 1133,
+      "male": 591,
+      "female": 542,
+      "swing_voters": 183,
+      "first_time": 24,
+      "top_community": {
+        "तामाङ्ग": 411,
+        "तामाङ": 360,
+        "लामा": 171
+      }
+    },
+    {
+      "name": "वडा नं. २ को कार्यालय भवन, भगवानस्‍थान",
+      "municipality": "महालक्ष्मी नगरपालिका",
+      "ward": "2",
+      "total": 2179,
+      "male": 1051,
+      "female": 1128,
+      "swing_voters": 308,
+      "first_time": 78,
+      "top_community": {
+        "सुवेदी": 289,
+        "के.सी.": 118,
+        "श्रेष्ठ": 112
+      }
+    },
+    {
+      "name": "बोझेपोखरी महादेव मन्‍दिर परिसर,बोझेपोखरी",
+      "municipality": "महालक्ष्मी नगरपालिका",
+      "ward": "3",
+      "total": 3054,
+      "male": 1472,
+      "female": 1582,
+      "swing_voters": 442,
+      "first_time": 111,
+      "top_community": {
+        "थापा": 394,
+        "श्रेष्ठ": 192,
+        "के.सी.": 126
+      }
+    },
+    {
+      "name": "महेन्‍द्र आदर्श मा.वि., पृथ्‍वीचोक",
+      "municipality": "महालक्ष्मी नगरपालिका",
+      "ward": "4",
+      "total": 3283,
+      "male": 1592,
+      "female": 1691,
+      "swing_voters": 473,
+      "first_time": 129,
+      "top_community": {
+        "श्रेष्ठ": 342,
+        "थापा": 221,
+        "मगर": 140
+      }
+    },
+    {
+      "name": "सुर्योदय बाल विकास आधारभूत विद्यालय वचु",
+      "municipality": "महालक्ष्मी नगरपालिका",
+      "ward": "4",
+      "total": 2509,
+      "male": 1214,
+      "female": 1295,
+      "swing_voters": 347,
+      "first_time": 101,
+      "top_community": {
+        "श्रेष्ठ": 292,
+        "थापा": 202,
+        "रोक्का": 108
+      }
+    },
+    {
+      "name": "हाई भ्‍यू बोडिङ्ग स्कूल, टिकाथली",
+      "municipality": "महालक्ष्मी नगरपालिका",
+      "ward": "5",
+      "total": 4301,
+      "male": 2066,
+      "female": 2235,
+      "swing_voters": 598,
+      "first_time": 170,
+      "top_community": {
+        "थापा": 377,
+        "महर्जन": 366,
+        "श्रेष्ठ": 271
+      }
+    },
+    {
+      "name": "वडा नं. ६ को कार्यालय भवन, सिद्धिपुर",
+      "municipality": "महालक्ष्मी नगरपालिका",
+      "ward": "6",
+      "total": 2762,
+      "male": 1322,
+      "female": 1440,
+      "swing_voters": 382,
+      "first_time": 100,
+      "top_community": {
+        "महर्जन": 2006,
+        "नेम्कुल": 159,
+        "श्रेष्ठ": 144
+      }
+    },
+    {
+      "name": "स्‍वास्‍थ्‍य चौकी भवन, तधननी",
+      "municipality": "महालक्ष्मी नगरपालिका",
+      "ward": "6",
+      "total": 2566,
+      "male": 1188,
+      "female": 1378,
+      "swing_voters": 236,
+      "first_time": 37,
+      "top_community": {
+        "महर्जन": 1999,
+        "नेम्कुल": 186,
+        "श्रेष्ठ": 138
+      }
+    },
+    {
+      "name": "हाम्रो पाठशाला, चाङ्गाथली",
+      "municipality": "महालक्ष्मी नगरपालिका",
+      "ward": "7",
+      "total": 3021,
+      "male": 1456,
+      "female": 1565,
+      "swing_voters": 437,
+      "first_time": 103,
+      "top_community": {
+        "महर्जन": 401,
+        "बस्नेत": 239,
+        "श्रेष्ठ": 224
+      }
+    },
+    {
+      "name": "महालक्ष्मी क्याम्पस देवीस्थान, लुभू",
+      "municipality": "महालक्ष्मी नगरपालिका",
+      "ward": "8",
+      "total": 2003,
+      "male": 955,
+      "female": 1048,
+      "swing_voters": 294,
+      "first_time": 75,
+      "top_community": {
+        "श्रेष्ठ": 332,
+        "श्रेष्‍ठ": 202,
+        "राजथला": 198
+      }
+    },
+    {
+      "name": "महालक्ष्मी मा.वि., लुभू",
+      "municipality": "महालक्ष्मी नगरपालिका",
+      "ward": "8",
+      "total": 2229,
+      "male": 1082,
+      "female": 1147,
+      "swing_voters": 300,
+      "first_time": 61,
+      "top_community": {
+        "श्रेष्ठ": 1096,
+        "महर्जन": 332,
+        "राजथला": 185
+      }
+    },
+    {
+      "name": "महेन्‍दग्राम सँखादेवी मन्‍दिर प्राङगण, सँखादेवी",
+      "municipality": "महालक्ष्मी नगरपालिका",
+      "ward": "8",
+      "total": 2020,
+      "male": 992,
+      "female": 1028,
+      "swing_voters": 277,
+      "first_time": 69,
+      "top_community": {
+        "थापा": 322,
+        "खड्का": 313,
+        "खत्री": 280
+      }
+    },
+    {
+      "name": "लुभु मा.वि नासल",
+      "municipality": "महालक्ष्मी नगरपालिका",
+      "ward": "8",
+      "total": 2090,
+      "male": 1021,
+      "female": 1069,
+      "swing_voters": 258,
+      "first_time": 39,
+      "top_community": {
+        "श्रेष्ठ": 712,
+        "महर्जन": 575,
+        "श्रेष्‍ठ": 101
+      }
+    },
+    {
+      "name": "ज्ञानज्योती आ.वि. लक्ष्मीचा",
+      "municipality": "महालक्ष्मी नगरपालिका",
+      "ward": "9",
+      "total": 833,
+      "male": 417,
+      "female": 416,
+      "swing_voters": 150,
+      "first_time": 21,
+      "top_community": {
+        "पोखरेल": 109,
+        "सिलवाल": 109,
+        "खड्का": 100
+      }
+    },
+    {
+      "name": "वडा नं. ९ को कार्यालय भवन, लामाटार",
+      "municipality": "महालक्ष्मी नगरपालिका",
+      "ward": "9",
+      "total": 1749,
+      "male": 848,
+      "female": 901,
+      "swing_voters": 308,
+      "first_time": 75,
+      "top_community": {
+        "पौडेल": 238,
+        "श्रेष्ठ": 236,
+        "पोखरेल": 132
+      }
+    },
+    {
+      "name": "विश्‍वामित्र गणेश मा.वि., धाराचौर",
+      "municipality": "महालक्ष्मी नगरपालिका",
+      "ward": "9",
+      "total": 1209,
+      "male": 613,
+      "female": 596,
+      "swing_voters": 150,
+      "first_time": 41,
+      "top_community": {
+        "थापा": 222,
+        "श्रेष्ठ": 95,
+        "खत्री": 86
+      }
+    },
+    {
+      "name": "सिस्नेरी मा.वि. लामाटार",
+      "municipality": "महालक्ष्मी नगरपालिका",
+      "ward": "9",
+      "total": 1835,
+      "male": 901,
+      "female": 934,
+      "swing_voters": 286,
+      "first_time": 58,
+      "top_community": {
+        "घिमिरे": 446,
+        "पौडेल": 171,
+        "श्रेष्ठ": 133
+      }
+    },
+    {
+      "name": "कुम्भेश्वर, बंगलामुखी",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "11",
+      "total": 3078,
+      "male": 1476,
+      "female": 1602,
+      "swing_voters": 428,
+      "first_time": 94,
+      "top_community": {
+        "महर्जन": 596,
+        "खड्गी": 445,
+        "शाक्य": 376
+      }
+    },
+    {
+      "name": "पाटन ह्यईस्कूल, पाटनढोका",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "11",
+      "total": 1562,
+      "male": 776,
+      "female": 786,
+      "swing_voters": 174,
+      "first_time": 45,
+      "top_community": {
+        "महर्जन": 426,
+        "शाक्य": 252,
+        "बज्राचार्य": 110
+      }
+    },
+    {
+      "name": "आदर्श कन्या निकेतन मा.वि., मंगलबजार",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "12",
+      "total": 2273,
+      "male": 1122,
+      "female": 1151,
+      "swing_voters": 312,
+      "first_time": 76,
+      "top_community": {
+        "अवाले": 795,
+        "महर्जन": 468,
+        "श्रेष्ठ": 172
+      }
+    },
+    {
+      "name": "कोतपाटी, मंगलबजार",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "12",
+      "total": 1011,
+      "male": 479,
+      "female": 532,
+      "swing_voters": 121,
+      "first_time": 26,
+      "top_community": {
+        "महर्जन": 237,
+        "शाक्य": 204,
+        "जोशी": 119
+      }
+    },
+    {
+      "name": "मिननाथ वहाल, टंगल",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "12",
+      "total": 3247,
+      "male": 1596,
+      "female": 1651,
+      "swing_voters": 368,
+      "first_time": 104,
+      "top_community": {
+        "शाक्य": 890,
+        "ताम्राकार": 557,
+        "महर्जन": 465
+      }
+    },
+    {
+      "name": "आदर्श सरल गुठीघर. नागबहाल",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "16",
+      "total": 2210,
+      "male": 1077,
+      "female": 1133,
+      "swing_voters": 352,
+      "first_time": 86,
+      "top_community": {
+        "शाक्य": 1145,
+        "वज्राचार्य": 259,
+        "बज्राचार्य": 155
+      }
+    },
+    {
+      "name": "योंकुली महाविहार, दौवहाननी",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "16",
+      "total": 3123,
+      "male": 1545,
+      "female": 1578,
+      "swing_voters": 374,
+      "first_time": 86,
+      "top_community": {
+        "बज्राचार्य": 1189,
+        "महर्जन": 454,
+        "शाक्य": 348
+      }
+    },
+    {
+      "name": "लोकाकृती महाविहार नकबहिल",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "16",
+      "total": 1808,
+      "male": 860,
+      "female": 948,
+      "swing_voters": 193,
+      "first_time": 54,
+      "top_community": {
+        "शाक्य": 439,
+        "महर्जन": 351,
+        "श्रेष्‍ठ": 259
+      }
+    },
+    {
+      "name": "विश्वशान्ती विहार, मंगलबजार",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "16",
+      "total": 2237,
+      "male": 1116,
+      "female": 1121,
+      "swing_voters": 256,
+      "first_time": 80,
+      "top_community": {
+        "श्रेष्ठ": 351,
+        "शाक्य": 216,
+        "महर्जन": 145
+      }
+    },
+    {
+      "name": "प्रभात मा.वि. त्यागल",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "17",
+      "total": 3549,
+      "male": 1744,
+      "female": 1805,
+      "swing_voters": 409,
+      "first_time": 107,
+      "top_community": {
+        "महर्जन": 1459,
+        "श्रेष्ठ": 506,
+        "शाक्य": 231
+      }
+    },
+    {
+      "name": "मच्छिन्द्रवहाल, टबाहाल",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "19",
+      "total": 1981,
+      "male": 970,
+      "female": 1011,
+      "swing_voters": 276,
+      "first_time": 56,
+      "top_community": {
+        "ताम्राकार": 290,
+        "श्रेष्ठ": 252,
+        "महर्जन": 150
+      }
+    },
+    {
+      "name": "वलमलाछी, अग्नीसाल",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "19",
+      "total": 1783,
+      "male": 852,
+      "female": 931,
+      "swing_voters": 167,
+      "first_time": 43,
+      "top_community": {
+        "महर्जन": 350,
+        "श्रेष्ठ": 285,
+        "बज्राचार्य": 118
+      }
+    },
+    {
+      "name": "वडा समितिको भवन, छ वडा, कनिबहाल",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "6",
+      "total": 2120,
+      "male": 1050,
+      "female": 1070,
+      "swing_voters": 281,
+      "first_time": 93,
+      "top_community": {
+        "शाक्य": 934,
+        "महर्जन": 264,
+        "श्रेष्ठ": 112
+      }
+    },
+    {
+      "name": "श्री यशोधरा बौद्ध माध्यमिक विद्यालय, थैना",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "6",
+      "total": 1551,
+      "male": 758,
+      "female": 793,
+      "swing_voters": 225,
+      "first_time": 34,
+      "top_community": {
+        "शाक्य": 824,
+        "श्रेष्ठ": 221,
+        "महर्जन": 121
+      }
+    },
+    {
+      "name": "मयूरवर्ण महाविहार, भिन्छेवहाल",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "7",
+      "total": 4401,
+      "male": 2136,
+      "female": 2265,
+      "swing_voters": 551,
+      "first_time": 141,
+      "top_community": {
+        "महर्जन": 2762,
+        "बज्राचार्य": 382,
+        "शाक्य": 194
+      }
+    },
+    {
+      "name": "गुइटोल, नाथेश्‍वर मन्‍दिर चोक",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "8",
+      "total": 2862,
+      "male": 1406,
+      "female": 1456,
+      "swing_voters": 376,
+      "first_time": 87,
+      "top_community": {
+        "महर्जन": 1971,
+        "शाक्य": 271,
+        "श्रेष्‍ठ": 96
+      }
+    },
+    {
+      "name": "चपट गणेशस्थान",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "8",
+      "total": 1213,
+      "male": 595,
+      "female": 618,
+      "swing_voters": 123,
+      "first_time": 33,
+      "top_community": {
+        "महर्जन": 717,
+        "श्रेष्ठ": 86,
+        "खड्गी": 62
+      }
+    },
+    {
+      "name": "नासल चोक",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "8",
+      "total": 509,
+      "male": 240,
+      "female": 269,
+      "swing_voters": 20,
+      "first_time": 6,
+      "top_community": {
+        "महर्जन": 223,
+        "श्रेष्ठ": 91,
+        "शाक्य": 53
+      }
+    },
+    {
+      "name": "सौगल",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "8",
+      "total": 607,
+      "male": 306,
+      "female": 301,
+      "swing_voters": 103,
+      "first_time": 28,
+      "top_community": {
+        "श्रेष्ठ": 134,
+        "महर्जन": 93,
+        "स्थापित": 35
+      }
+    },
+    {
+      "name": "वैलाछे",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "9",
+      "total": 2326,
+      "male": 1126,
+      "female": 1200,
+      "swing_voters": 307,
+      "first_time": 63,
+      "top_community": {
+        "महर्जन": 729,
+        "श्रेष्ठ": 413,
+        "शाक्य": 276
+      }
+    },
+    {
+      "name": "श्रमिक शान्ति मा.वि., च्यासल",
+      "municipality": "ललितपुर महानगरपालिका",
+      "ward": "9",
+      "total": 3434,
+      "male": 1681,
+      "female": 1753,
+      "swing_voters": 381,
+      "first_time": 101,
+      "top_community": {
+        "महर्जन": 742,
+        "ब्यञ्जनकार": 740,
+        "अवाले": 387
+      }
+    }
+  ],
+  "swing_voters": 15002,
+  "female_ratio": 51.0,
+  "first_time_voters": 3477,
+  "top_communities": {
+    "महर्जन": 18525,
+    "श्रेष्ठ": 8128,
+    "शाक्य": 6653,
+    "थापा": 2461,
+    "बज्राचार्य": 1954,
+    "अवाले": 1182,
+    "पौडेल": 1072,
+    "मगर": 871,
+    "ताम्राकार": 847,
+    "ब्यञ्जनकार": 740,
+    "श्रेष्‍ठ": 683,
+    "तामाङ्ग": 606,
+    "खड्का": 534,
+    "खड्गी": 507,
+    "भण्डारी": 454,
+    "घिमिरे": 446,
+    "गुरुङ": 397,
+    "के.सी.": 387,
+    "राजथला": 383,
+    "खत्री": 366
+  },
+  "age_distribution": {
+    "36-50": 66517,
+    "51-65": 51284,
+    "26-35": 46636,
+    "65+": 34446,
+    "18-25": 16177
+  },
+  "average_age": 46.9,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Newa: (Newar)": 162573,
+      "Kshetri": 100322,
+      "Brahman - Hill": 71180,
+      "Tamang": 70984,
+      "Magar": 27555,
+      "Rai": 18298,
+      "Tharu": 7574,
+      "Yakthung/Limbu": 5966,
+      "Bishwokarma": 5058,
+      "Foreigner": 4825,
+      "Gurung": 4613,
+      "Pahari": 4106,
+      "Pariyar": 1617,
+      "Mijar": 1555,
+      "Yadav": 1474,
+      "Ghale": 221,
+      "Baram / Baramu": 130,
+      "Others": 100,
+      "Sunuwar": 70
+    },
+    "religion": {
+      "hindu": 405652,
+      "bouddha": 93966,
+      "christian": 25643,
+      "kirat": 13459,
+      "islam": 3861,
+      "prakriti": 320,
+      "bon": 244,
+      "sikha": 91,
+      "jain": 64,
+      "bahai": 11
+    },
+    "mother_tongue": {
+      "Nepali": 246197,
+      "Nepalbhasha (Newari)": 148287,
+      "Tamang": 66319,
+      "Maithili": 15598,
+      "Magar Dhut": 14510,
+      "Rai": 8960,
+      "Tharu": 5865,
+      "Bhojpuri": 5613,
+      "Yakthung/Limbu": 5242,
+      "Pahari": 3373,
+      "Danuwar": 914,
+      "Others": 75,
+      "Ghale": 44,
+      "Sunuwar": 36
+    },
+    "literacy": {
+      "read_write": 451157,
+      "read_only": 935,
+      "cannot_read_write": 60862,
+      "total": 512967
+    },
+    "marital_status": {
+      "never_married": 162900,
+      "married": 291812,
+      "widow": 19493,
+      "divorced": 968,
+      "separated": 2016
+    },
+    "total_ethnic_groups": 19,
+    "census_population": 551667,
+    "census_pop_male": 277131,
+    "census_pop_female": 274536
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 51306,
+    "total_parties": 47,
+    "winner_party": "RSP",
+    "winner_party_np": "राष्ट्रिय स्वतन्त्र पार्टी",
+    "winner_votes": 11895,
+    "rsp_votes": 11895,
+    "rsp_vote_share": 23.18,
+    "rsp_rank": 1,
+    "rsp_gap_to_winner": 0,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 11895,
+        "vote_share": 23.18
+      },
+      {
+        "rank": 2,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 11085,
+        "vote_share": 21.61
+      },
+      {
+        "rank": 3,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 9252,
+        "vote_share": 18.03
+      },
+      {
+        "rank": 4,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 7695,
+        "vote_share": 15.0
+      },
+      {
+        "rank": 5,
+        "party": "हाम्रो नेपाली पार्टी",
+        "party_abbrev": "HNP",
+        "votes": 4043,
+        "vote_share": 7.88
+      },
+      {
+        "rank": 6,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 1878,
+        "vote_share": 3.66
+      },
+      {
+        "rank": 7,
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "NMKP",
+        "votes": 1836,
+        "vote_share": 3.58
+      },
+      {
+        "rank": 8,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 1578,
+        "vote_share": 3.08
+      },
+      {
+        "rank": 9,
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 394,
+        "vote_share": 0.77
+      },
+      {
+        "rank": 10,
+        "party": "एकीकृत शक्ति नेपाल",
+        "party_abbrev": "एकीकृत शक्ति नेपाल",
+        "votes": 209,
+        "vote_share": 0.41
+      }
+    ]
+  }
+}

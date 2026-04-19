@@ -1,0 +1,1530 @@
+{
+  "province": "Koshi Province",
+  "district": "Ilam",
+  "constituency": 2,
+  "local_levels": [
+    "इलाम नगरपालिका",
+    "चुलाचुली गाउँपालिका",
+    "देउमाई नगरपालिका",
+    "फाकफोकथुम गाउँपालिका",
+    "माई नगरपालिका",
+    "माङसेबुङ गाउँपालिका"
+  ],
+  "election_2079": {
+    "margin_absolute": 114,
+    "margin_pct": 0.17,
+    "winner_party": "UML",
+    "runner_up_party": "NC",
+    "winner_party_np": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+    "runner_up_party_np": "नेपाली काँग्रेस",
+    "rsp_candidate": "प्रकाश सापकोटा",
+    "rsp_votes": 1380,
+    "rsp_vote_share": 2.09,
+    "rsp_rank": 3,
+    "gap_to_winner_abs": 28640,
+    "gap_to_winner_pct": 43.27,
+    "winner_votes": 30020,
+    "winner_name": "सुवास चन्द्र नेम्वाङ्ग",
+    "total_valid_votes": 66185,
+    "total_candidates": 14,
+    "runner_up_name": "डम्बर बहादुर खड्का",
+    "runner_up_votes": 29906,
+    "candidates": [
+      {
+        "name": "सुवास चन्द्र नेम्वाङ्ग",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "party_abbrev": "UML",
+        "votes": 30020,
+        "rank": 1
+      },
+      {
+        "name": "डम्बर बहादुर खड्का",
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 29906,
+        "rank": 2
+      },
+      {
+        "name": "प्रकाश सापकोटा",
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 1380,
+        "rank": 3
+      },
+      {
+        "name": "मनि बहादुर लिम्वू (पापो)",
+        "party": "मंगोल नेशनल अर्गनाइजेसन",
+        "party_abbrev": "MNO",
+        "votes": 1363,
+        "rank": 4
+      },
+      {
+        "name": "खड्ग प्रसाद पालुंवा",
+        "party": "राष्ट्रिय जनमुक्ति पार्टी",
+        "party_abbrev": "RJP",
+        "votes": 1272,
+        "rank": 5
+      },
+      {
+        "name": "याम प्रसाद लिम्ब‍ू",
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 724,
+        "rank": 6
+      },
+      {
+        "name": "गोविन्द सिंह लिम्वू",
+        "party": "संघीय लोकतान्त्रिक राष्ट्रिय मञ्च",
+        "party_abbrev": "SLRM",
+        "votes": 684,
+        "rank": 7
+      },
+      {
+        "name": "गणेश प्रसाद दुलाल",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 510,
+        "rank": 8
+      },
+      {
+        "name": "दिपेश बोहोरा",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 91,
+        "rank": 9
+      },
+      {
+        "name": "निर मणी माङमु लिम्बु",
+        "party": "लोकतान्त्रिक समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "LSP",
+        "votes": 69,
+        "rank": 10
+      },
+      {
+        "name": "डाक प्रसाद गौतम",
+        "party": "नेपाली कांग्रेस (बी.पी.)",
+        "party_abbrev": "NC-BP",
+        "votes": 54,
+        "rank": 11
+      },
+      {
+        "name": "याक बहादुर लिम्वू",
+        "party": "नेपाल कम्युनिष्ट पार्टी",
+        "party_abbrev": "नेपाल कम्युनिष्ट पार्टी",
+        "votes": 48,
+        "rank": 12
+      },
+      {
+        "name": "तिलक बहादुर मगर",
+        "party": "सामाजिक लोकतान्त्रिक पार्टी",
+        "party_abbrev": "सामाजिक लोकतान्त्रिक पार्टी",
+        "votes": 45,
+        "rank": 13
+      },
+      {
+        "name": "जुनु माखिम",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 19,
+        "rank": 14
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 119487,
+    "estimated_turnout": 72888,
+    "turnout_rate": 0.61,
+    "win_target": 25517,
+    "rsp_base_votes": 1380,
+    "swing_pool": 118107,
+    "votes_needed": 24137,
+    "required_capture_rate": 95.2,
+    "difficulty": "uphill",
+    "enp": 2.4,
+    "rsp_2079_votes": 1380,
+    "rsp_2079_share": 2.09
+  },
+  "total_voters": 119487,
+  "total_male": 60975,
+  "total_female": 58512,
+  "polling_stations": [
+    {
+      "name": "जनता आ.वि. विद्यालय, साखेजुङ्ग",
+      "municipality": "इलाम नगरपालिका",
+      "ward": "1",
+      "total": 813,
+      "male": 414,
+      "female": 399,
+      "swing_voters": 135,
+      "first_time": 19,
+      "top_community": {
+        "राई": 117,
+        "तामाङ्ग": 81,
+        "गुरुङ्ग": 73
+      }
+    },
+    {
+      "name": "नेपालटार मा.वि., नेपालटार",
+      "municipality": "इलाम नगरपालिका",
+      "ward": "1",
+      "total": 2589,
+      "male": 1299,
+      "female": 1290,
+      "swing_voters": 476,
+      "first_time": 106,
+      "top_community": {
+        "राई": 602,
+        "कटुवाल": 252,
+        "गुरुङ्ग": 218
+      }
+    },
+    {
+      "name": "महेश्वरा आ.वि., निन्दाखु",
+      "municipality": "इलाम नगरपालिका",
+      "ward": "11",
+      "total": 1403,
+      "male": 723,
+      "female": 680,
+      "swing_voters": 237,
+      "first_time": 62,
+      "top_community": {
+        "राई": 296,
+        "लिम्बु": 190,
+        "फागो": 83
+      }
+    },
+    {
+      "name": "वालकन्या मा.वि., सोयाक",
+      "municipality": "इलाम नगरपालिका",
+      "ward": "11",
+      "total": 1630,
+      "male": 840,
+      "female": 790,
+      "swing_voters": 334,
+      "first_time": 103,
+      "top_community": {
+        "लिम्बु": 174,
+        "राई": 131,
+        "तामाङ्ग": 112
+      }
+    },
+    {
+      "name": "अमरज्योति आधारभुत विद्यालय पिपलबोटे",
+      "municipality": "इलाम नगरपालिका",
+      "ward": "12",
+      "total": 1458,
+      "male": 752,
+      "female": 706,
+      "swing_voters": 298,
+      "first_time": 106,
+      "top_community": {
+        "लिम्बु": 194,
+        "राई": 172,
+        "लिम्बू": 103
+      }
+    },
+    {
+      "name": "रत्‍नलक्ष्मी आ.वि., सानो साङरुम्बा",
+      "municipality": "इलाम नगरपालिका",
+      "ward": "12",
+      "total": 1671,
+      "male": 845,
+      "female": 826,
+      "swing_voters": 310,
+      "first_time": 85,
+      "top_community": {
+        "राई": 199,
+        "लिम्बु": 140,
+        "कटुवाल": 108
+      }
+    },
+    {
+      "name": "सुम्वेक मा.वि.",
+      "municipality": "इलाम नगरपालिका",
+      "ward": "2",
+      "total": 2263,
+      "male": 1148,
+      "female": 1115,
+      "swing_voters": 397,
+      "first_time": 111,
+      "top_community": {
+        "राई": 523,
+        "निरौला": 176,
+        "तामाङ्ग": 169
+      }
+    },
+    {
+      "name": "बिणापाणी मा.बि. स्कूलडाँडा",
+      "municipality": "इलाम नगरपालिका",
+      "ward": "3",
+      "total": 1713,
+      "male": 890,
+      "female": 823,
+      "swing_voters": 279,
+      "first_time": 61,
+      "top_community": {
+        "गुरुङ्ग": 383,
+        "राई": 332,
+        "थापा": 290
+      }
+    },
+    {
+      "name": "शारदा मा.वि., वेतनी",
+      "municipality": "इलाम नगरपालिका",
+      "ward": "3",
+      "total": 984,
+      "male": 497,
+      "female": 487,
+      "swing_voters": 178,
+      "first_time": 35,
+      "top_community": {
+        "राई": 619,
+        "सुनुवार": 168,
+        "मुखिया": 95
+      }
+    },
+    {
+      "name": "देवकोटा आधारभूत विद्यालय, भित्ते",
+      "municipality": "इलाम नगरपालिका",
+      "ward": "4",
+      "total": 435,
+      "male": 220,
+      "female": 215,
+      "swing_voters": 95,
+      "first_time": 19,
+      "top_community": {
+        "राई": 325,
+        "भारती": 20,
+        "गिरी": 17
+      }
+    },
+    {
+      "name": "रुक्मिणी आधारभूत विद्यालय, मलाते",
+      "municipality": "इलाम नगरपालिका",
+      "ward": "4",
+      "total": 969,
+      "male": 490,
+      "female": 479,
+      "swing_voters": 165,
+      "first_time": 33,
+      "top_community": {
+        "दुलाल": 208,
+        "राई": 131,
+        "लिम्बु": 92
+      }
+    },
+    {
+      "name": "सिद्धेश्वरी आधारभुत विद्यालय सिद्धेश्वरी चोक",
+      "municipality": "इलाम नगरपालिका",
+      "ward": "4",
+      "total": 1188,
+      "male": 609,
+      "female": 579,
+      "swing_voters": 203,
+      "first_time": 53,
+      "top_community": {
+        "घिमिरे": 208,
+        "राई": 184,
+        "मुखिया": 100
+      }
+    },
+    {
+      "name": "5 नं. वडा कार्यालय भवन",
+      "municipality": "इलाम नगरपालिका",
+      "ward": "5",
+      "total": 3560,
+      "male": 1793,
+      "female": 1767,
+      "swing_voters": 590,
+      "first_time": 149,
+      "top_community": {
+        "राई": 332,
+        "लिम्बु": 234,
+        "घिमिरे": 204
+      }
+    },
+    {
+      "name": "सप्‍तमाई वाङ्‍मय अध्ययन अनुसन्धान केन्द्र तोरीवारी",
+      "municipality": "इलाम नगरपालिका",
+      "ward": "5",
+      "total": 556,
+      "male": 286,
+      "female": 270,
+      "swing_voters": 108,
+      "first_time": 27,
+      "top_community": {
+        "घिमिरे": 144,
+        "श्रेष्‍ठ": 67,
+        "पोख्रेल": 53
+      }
+    },
+    {
+      "name": "दृपादेवी आ.वि.",
+      "municipality": "इलाम नगरपालिका",
+      "ward": "6",
+      "total": 1506,
+      "male": 727,
+      "female": 779,
+      "swing_voters": 278,
+      "first_time": 65,
+      "top_community": {
+        "राई": 137,
+        "श्रेष्‍ठ": 133,
+        "लिम्बु": 112
+      }
+    },
+    {
+      "name": "सत्यनारायण आ.वि.",
+      "municipality": "इलाम नगरपालिका",
+      "ward": "6",
+      "total": 1544,
+      "male": 747,
+      "female": 797,
+      "swing_voters": 268,
+      "first_time": 77,
+      "top_community": {
+        "राई": 176,
+        "तामाङ्ग": 141,
+        "भट्टराई": 86
+      }
+    },
+    {
+      "name": "महेन्द्र रत्‍न बहुमुखी क्याम्पस, इलाम",
+      "municipality": "इलाम नगरपालिका",
+      "ward": "7",
+      "total": 3114,
+      "male": 1480,
+      "female": 1634,
+      "swing_voters": 531,
+      "first_time": 159,
+      "top_community": {
+        "श्रेष्‍ठ": 298,
+        "राई": 252,
+        "श्रेष्ठ": 124
+      }
+    },
+    {
+      "name": "जनकल्याण आधारभुत विद्यालय सिङफ्रिङ",
+      "municipality": "इलाम नगरपालिका",
+      "ward": "8",
+      "total": 1218,
+      "male": 602,
+      "female": 616,
+      "swing_voters": 194,
+      "first_time": 49,
+      "top_community": {
+        "राई": 82,
+        "तामाङ्ग": 76,
+        "बस्नेत": 56
+      }
+    },
+    {
+      "name": "विद्या आधारभूत विद्यालय, तिल्केनी",
+      "municipality": "इलाम नगरपालिका",
+      "ward": "8",
+      "total": 2204,
+      "male": 1103,
+      "female": 1101,
+      "swing_voters": 395,
+      "first_time": 105,
+      "top_community": {
+        "तामाङ्ग": 293,
+        "राई": 185,
+        "श्रेष्‍ठ": 165
+      }
+    },
+    {
+      "name": "भगवती मा.वि., गोलाखर्क",
+      "municipality": "इलाम नगरपालिका",
+      "ward": "9",
+      "total": 3034,
+      "male": 1457,
+      "female": 1577,
+      "swing_voters": 510,
+      "first_time": 133,
+      "top_community": {
+        "थापा": 165,
+        "राई": 151,
+        "अधिकारी": 112
+      }
+    },
+    {
+      "name": "महमाई आ.वि., गोलाखर्क",
+      "municipality": "इलाम नगरपालिका",
+      "ward": "9",
+      "total": 1554,
+      "male": 809,
+      "female": 745,
+      "swing_voters": 263,
+      "first_time": 59,
+      "top_community": {
+        "चौहान": 239,
+        "तामाङ्ग": 135,
+        "राई": 97
+      }
+    },
+    {
+      "name": "जनता मा.वि., कमल",
+      "municipality": "चुलाचुली गाउँपालिका",
+      "ward": "1",
+      "total": 4028,
+      "male": 1988,
+      "female": 2040,
+      "swing_voters": 597,
+      "first_time": 114,
+      "top_community": {
+        "राई": 769,
+        "फागो": 366,
+        "लावती": 262
+      }
+    },
+    {
+      "name": "जनता मा.वि., चुलीकञ्चनपुर",
+      "municipality": "चुलाचुली गाउँपालिका",
+      "ward": "2",
+      "total": 3264,
+      "male": 1597,
+      "female": 1667,
+      "swing_voters": 544,
+      "first_time": 101,
+      "top_community": {
+        "राई": 288,
+        "कुमाल": 234,
+        "श्रेष्‍ठ": 208
+      }
+    },
+    {
+      "name": "किरातेश्वर मा.वि., पेल्टीमारी",
+      "municipality": "चुलाचुली गाउँपालिका",
+      "ward": "3",
+      "total": 3761,
+      "male": 1892,
+      "female": 1869,
+      "swing_voters": 668,
+      "first_time": 124,
+      "top_community": {
+        "राई": 1331,
+        "लिम्बु": 149,
+        "लिम्बू": 139
+      }
+    },
+    {
+      "name": "वालज्योती मा.वि. आइतबारे",
+      "municipality": "चुलाचुली गाउँपालिका",
+      "ward": "4",
+      "total": 2614,
+      "male": 1351,
+      "female": 1263,
+      "swing_voters": 506,
+      "first_time": 104,
+      "top_community": {
+        "राई": 839,
+        "लिम्बू": 126,
+        "लिम्बु": 103
+      }
+    },
+    {
+      "name": "बाँझोगाउँ मा.वि., शिखरकटेरी",
+      "municipality": "चुलाचुली गाउँपालिका",
+      "ward": "5",
+      "total": 899,
+      "male": 450,
+      "female": 447,
+      "swing_voters": 160,
+      "first_time": 29,
+      "top_community": {
+        "राई": 508,
+        "तामाङ्ग": 33,
+        "दर्जी": 30
+      }
+    },
+    {
+      "name": "भानु मा.वि., बुकुवा",
+      "municipality": "चुलाचुली गाउँपालिका",
+      "ward": "5",
+      "total": 1591,
+      "male": 838,
+      "female": 753,
+      "swing_voters": 294,
+      "first_time": 55,
+      "top_community": {
+        "राई": 188,
+        "तामाङ्ग": 143,
+        "लिम्बु": 74
+      }
+    },
+    {
+      "name": "गिताञ्जली आधारभूत विद्यालय, तोरीवारी",
+      "municipality": "चुलाचुली गाउँपालिका",
+      "ward": "6",
+      "total": 1203,
+      "male": 607,
+      "female": 596,
+      "swing_voters": 225,
+      "first_time": 38,
+      "top_community": {
+        "राई": 325,
+        "विश्‍वकर्मा": 113,
+        "श्रेष्‍ठ": 70
+      }
+    },
+    {
+      "name": "मिक्लाचोङ मा.वि., दशमीबजार",
+      "municipality": "चुलाचुली गाउँपालिका",
+      "ward": "6",
+      "total": 625,
+      "male": 319,
+      "female": 306,
+      "swing_voters": 118,
+      "first_time": 17,
+      "top_community": {
+        "राई": 505,
+        "तामाङ्ग": 51,
+        "तामाङ": 16
+      }
+    },
+    {
+      "name": "राष्‍ट्रप्रेमी मा.वि. फुङनाम",
+      "municipality": "चुलाचुली गाउँपालिका",
+      "ward": "6",
+      "total": 1060,
+      "male": 546,
+      "female": 514,
+      "swing_voters": 212,
+      "first_time": 34,
+      "top_community": {
+        "राई": 592,
+        "श्रेष्‍ठ": 186,
+        "तामाङ्ग": 74
+      }
+    },
+    {
+      "name": "डम्वरदेवी मा.वि., चौरी",
+      "municipality": "देउमाई नगरपालिका",
+      "ward": "1",
+      "total": 2145,
+      "male": 1135,
+      "female": 1010,
+      "swing_voters": 373,
+      "first_time": 86,
+      "top_community": {
+        "राई": 796,
+        "बस्नेत": 238,
+        "शेर्पा": 123
+      }
+    },
+    {
+      "name": "सिंह बसन्त आधारभुत विद्यालय मैदाने",
+      "municipality": "देउमाई नगरपालिका",
+      "ward": "1",
+      "total": 1116,
+      "male": 571,
+      "female": 545,
+      "swing_voters": 170,
+      "first_time": 25,
+      "top_community": {
+        "राई": 285,
+        "गुरुङ्ग": 223,
+        "श्रेष्‍ठ": 131
+      }
+    },
+    {
+      "name": "देवीस्थान आधारभुत विद्यालय साब्जुङ",
+      "municipality": "देउमाई नगरपालिका",
+      "ward": "2",
+      "total": 1146,
+      "male": 617,
+      "female": 529,
+      "swing_voters": 189,
+      "first_time": 40,
+      "top_community": {
+        "राई": 387,
+        "सुवेदी": 86,
+        "लिम्बु": 62
+      }
+    },
+    {
+      "name": "भानुदय आधारभुत विद्यालय पुङफुङ",
+      "municipality": "देउमाई नगरपालिका",
+      "ward": "2",
+      "total": 919,
+      "male": 462,
+      "female": 457,
+      "swing_voters": 158,
+      "first_time": 28,
+      "top_community": {
+        "मगर": 168,
+        "मुखिया": 144,
+        "लिम्बु": 98
+      }
+    },
+    {
+      "name": "रत्‍न बम प्रतिष्‍ठानको भवन",
+      "municipality": "देउमाई नगरपालिका",
+      "ward": "2",
+      "total": 785,
+      "male": 391,
+      "female": 394,
+      "swing_voters": 138,
+      "first_time": 28,
+      "top_community": {
+        "राई": 486,
+        "शेर्पा": 57,
+        "(बान्तावा)": 33
+      }
+    },
+    {
+      "name": "पञ्च मा.वि., शान्तिडांडा",
+      "municipality": "देउमाई नगरपालिका",
+      "ward": "3",
+      "total": 1747,
+      "male": 898,
+      "female": 849,
+      "swing_voters": 293,
+      "first_time": 48,
+      "top_community": {
+        "राई": 745,
+        "कटुवाल": 194,
+        "राउत": 110
+      }
+    },
+    {
+      "name": "महेन्द्रोदय आधारभुत विद्यालय गाग्रेभञ्ज्याङ",
+      "municipality": "देउमाई नगरपालिका",
+      "ward": "3",
+      "total": 1872,
+      "male": 938,
+      "female": 934,
+      "swing_voters": 339,
+      "first_time": 71,
+      "top_community": {
+        "राई": 544,
+        "मगर": 205,
+        "तामाङ्ग": 156
+      }
+    },
+    {
+      "name": "नेत्रज्योती आधारभुत विद्यालय देउमाई",
+      "municipality": "देउमाई नगरपालिका",
+      "ward": "4",
+      "total": 1115,
+      "male": 563,
+      "female": 552,
+      "swing_voters": 152,
+      "first_time": 26,
+      "top_community": {
+        "राई": 124,
+        "लिम्बु": 117,
+        "खनाल": 113
+      }
+    },
+    {
+      "name": "भानुभक्त मा.वि.",
+      "municipality": "देउमाई नगरपालिका",
+      "ward": "4",
+      "total": 1519,
+      "male": 731,
+      "female": 788,
+      "swing_voters": 256,
+      "first_time": 65,
+      "top_community": {
+        "श्रेष्‍ठ": 238,
+        "श्रेष्ठ": 227,
+        "आचार्य": 67
+      }
+    },
+    {
+      "name": "जनकल्याण आ.वि., आङदाङ",
+      "municipality": "देउमाई नगरपालिका",
+      "ward": "5",
+      "total": 868,
+      "male": 454,
+      "female": 414,
+      "swing_voters": 135,
+      "first_time": 19,
+      "top_community": {
+        "मगर": 177,
+        "कार्की": 104,
+        "तामाङ्ग": 80
+      }
+    },
+    {
+      "name": "भगवती मा.वि., बरभञ्ज्याङ",
+      "municipality": "देउमाई नगरपालिका",
+      "ward": "5",
+      "total": 2402,
+      "male": 1221,
+      "female": 1181,
+      "swing_voters": 364,
+      "first_time": 76,
+      "top_community": {
+        "लिम्बु": 218,
+        "लिम्‍बु": 179,
+        "लिम्वु": 144
+      }
+    },
+    {
+      "name": "पञ्चकन्या मा.वि., फुटुक",
+      "municipality": "देउमाई नगरपालिका",
+      "ward": "6",
+      "total": 2546,
+      "male": 1318,
+      "female": 1228,
+      "swing_voters": 453,
+      "first_time": 105,
+      "top_community": {
+        "राई": 531,
+        "श्रेष्‍ठ": 230,
+        "कटुवाल": 121
+      }
+    },
+    {
+      "name": "आदर्श सिद्ध आ.वि.",
+      "municipality": "देउमाई नगरपालिका",
+      "ward": "7",
+      "total": 1376,
+      "male": 737,
+      "female": 639,
+      "swing_voters": 215,
+      "first_time": 31,
+      "top_community": {
+        "राई": 601,
+        "मगर": 185,
+        "ढकाल": 43
+      }
+    },
+    {
+      "name": "खादुङ मा.वि., पञ्चमी",
+      "municipality": "देउमाई नगरपालिका",
+      "ward": "7",
+      "total": 1227,
+      "male": 608,
+      "female": 619,
+      "swing_voters": 238,
+      "first_time": 46,
+      "top_community": {
+        "तामाङ": 190,
+        "तामाङ्ग": 157,
+        "लिम्बु": 121
+      }
+    },
+    {
+      "name": "जनता आ.वि. विद्यालय, तालखर्क",
+      "municipality": "देउमाई नगरपालिका",
+      "ward": "8",
+      "total": 909,
+      "male": 468,
+      "female": 441,
+      "swing_voters": 172,
+      "first_time": 37,
+      "top_community": {
+        "तामाङ्ग": 446,
+        "राई": 95,
+        "तामाङ": 64
+      }
+    },
+    {
+      "name": "भगवती आ.वि. आमबोटे",
+      "municipality": "देउमाई नगरपालिका",
+      "ward": "8",
+      "total": 1667,
+      "male": 829,
+      "female": 838,
+      "swing_voters": 243,
+      "first_time": 79,
+      "top_community": {
+        "मगर": 423,
+        "राई": 397,
+        "तामाङ्ग": 109
+      }
+    },
+    {
+      "name": "जीतपुर मा.वि., जीतपुर नवमी",
+      "municipality": "देउमाई नगरपालिका",
+      "ward": "9",
+      "total": 2104,
+      "male": 1084,
+      "female": 1020,
+      "swing_voters": 336,
+      "first_time": 99,
+      "top_community": {
+        "लिम्बु": 261,
+        "मगर": 201,
+        "कट्टेल": 181
+      }
+    },
+    {
+      "name": "त्रिभुवन आ.वि., लिङदिङ",
+      "municipality": "देउमाई नगरपालिका",
+      "ward": "9",
+      "total": 1467,
+      "male": 776,
+      "female": 691,
+      "swing_voters": 225,
+      "first_time": 57,
+      "top_community": {
+        "मगर": 542,
+        "गिरी": 179,
+        "लिम्बु": 97
+      }
+    },
+    {
+      "name": "खाम्वाङ सामुदायीक भवन खाम्वाङ",
+      "municipality": "फाकफोकथुम गाउँपालिका",
+      "ward": "1",
+      "total": 712,
+      "male": 389,
+      "female": 323,
+      "swing_voters": 97,
+      "first_time": 10,
+      "top_community": {
+        "राई": 171,
+        "भट्टराई": 107,
+        "तामाङ्ग": 93
+      }
+    },
+    {
+      "name": "छाँयादेवी मा.वि., आमचोक",
+      "municipality": "फाकफोकथुम गाउँपालिका",
+      "ward": "1",
+      "total": 1244,
+      "male": 640,
+      "female": 604,
+      "swing_voters": 192,
+      "first_time": 26,
+      "top_community": {
+        "राई": 196,
+        "कार्की": 154,
+        "लिम्बु": 105
+      }
+    },
+    {
+      "name": "जनज्योति आधारभूत विद्यालय, पछेवा",
+      "municipality": "फाकफोकथुम गाउँपालिका",
+      "ward": "1",
+      "total": 813,
+      "male": 427,
+      "female": 386,
+      "swing_voters": 121,
+      "first_time": 26,
+      "top_community": {
+        "लिम्बु": 129,
+        "मगर": 122,
+        "निरौला": 88
+      }
+    },
+    {
+      "name": "धार्नेखोप आधारभुत विद्यालय धार्नेखोप",
+      "municipality": "फाकफोकथुम गाउँपालिका",
+      "ward": "2",
+      "total": 954,
+      "male": 495,
+      "female": 459,
+      "swing_voters": 163,
+      "first_time": 24,
+      "top_community": {
+        "राई": 348,
+        "तामाङ्ग": 149,
+        "चौहान": 68
+      }
+    },
+    {
+      "name": "राष्ट्रिय मा.वि., कोल्बोटे",
+      "municipality": "फाकफोकथुम गाउँपालिका",
+      "ward": "2",
+      "total": 1325,
+      "male": 705,
+      "female": 620,
+      "swing_voters": 266,
+      "first_time": 69,
+      "top_community": {
+        "राई": 321,
+        "थापा": 171,
+        "तामाङ्ग": 69
+      }
+    },
+    {
+      "name": "लक्ष्मीदेवी आधारभूत विद्यालय, सुर्के",
+      "municipality": "फाकफोकथुम गाउँपालिका",
+      "ward": "3",
+      "total": 816,
+      "male": 414,
+      "female": 402,
+      "swing_voters": 150,
+      "first_time": 20,
+      "top_community": {
+        "राई": 523,
+        "पाण्डे": 48,
+        "खड्का": 26
+      }
+    },
+    {
+      "name": "सिंहदेवी मा.वि., शुक्रबारे",
+      "municipality": "फाकफोकथुम गाउँपालिका",
+      "ward": "3",
+      "total": 1525,
+      "male": 781,
+      "female": 744,
+      "swing_voters": 296,
+      "first_time": 55,
+      "top_community": {
+        "राई": 155,
+        "थेगिम": 108,
+        "पौडेल": 98
+      }
+    },
+    {
+      "name": "विष्णु माध्यामिक विद्यालय फुएतप्पा",
+      "municipality": "फाकफोकथुम गाउँपालिका",
+      "ward": "4",
+      "total": 1342,
+      "male": 692,
+      "female": 650,
+      "swing_voters": 178,
+      "first_time": 34,
+      "top_community": {
+        "मगर": 626,
+        "खनाल": 79,
+        "रेग्मी": 68
+      }
+    },
+    {
+      "name": "सरस्वती आ.वि. तालखर्क",
+      "municipality": "फाकफोकथुम गाउँपालिका",
+      "ward": "4",
+      "total": 428,
+      "male": 231,
+      "female": 197,
+      "swing_voters": 47,
+      "first_time": 7,
+      "top_community": {
+        "मगर": 209,
+        "तामाङ्ग": 26,
+        "बस्नेत": 26
+      }
+    },
+    {
+      "name": "सिंहदेवी मा वि., नेवारगाउँ",
+      "municipality": "फाकफोकथुम गाउँपालिका",
+      "ward": "4",
+      "total": 1233,
+      "male": 636,
+      "female": 597,
+      "swing_voters": 223,
+      "first_time": 56,
+      "top_community": {
+        "लिम्बु": 219,
+        "राई": 145,
+        "गिरी": 62
+      }
+    },
+    {
+      "name": "जलकन्या आधारभूत विद्यालय, लुम्दे",
+      "municipality": "फाकफोकथुम गाउँपालिका",
+      "ward": "5",
+      "total": 918,
+      "male": 487,
+      "female": 431,
+      "swing_voters": 136,
+      "first_time": 20,
+      "top_community": {
+        "मुखिया": 197,
+        "मगर": 164,
+        "राई": 93
+      }
+    },
+    {
+      "name": "जालपा मा.वि. लुम्दे",
+      "municipality": "फाकफोकथुम गाउँपालिका",
+      "ward": "5",
+      "total": 998,
+      "male": 523,
+      "female": 475,
+      "swing_voters": 184,
+      "first_time": 41,
+      "top_community": {
+        "लिम्बु": 171,
+        "राई": 109,
+        "चौहान": 71
+      }
+    },
+    {
+      "name": "जानकी माध्यामिक विद्यालय हाङ्गमासुली",
+      "municipality": "फाकफोकथुम गाउँपालिका",
+      "ward": "6",
+      "total": 1381,
+      "male": 707,
+      "female": 674,
+      "swing_voters": 226,
+      "first_time": 40,
+      "top_community": {
+        "राई": 219,
+        "श्रेष्‍ठ": 211,
+        "श्रेष्ठ": 106
+      }
+    },
+    {
+      "name": "फलाटे मा.वि.",
+      "municipality": "फाकफोकथुम गाउँपालिका",
+      "ward": "6",
+      "total": 560,
+      "male": 322,
+      "female": 238,
+      "swing_voters": 85,
+      "first_time": 15,
+      "top_community": {
+        "राई": 327,
+        "पौडेल": 42,
+        "थापा": 36
+      }
+    },
+    {
+      "name": "जन प्रा.वि. रुपाटार",
+      "municipality": "फाकफोकथुम गाउँपालिका",
+      "ward": "7",
+      "total": 389,
+      "male": 203,
+      "female": 186,
+      "swing_voters": 77,
+      "first_time": 10,
+      "top_community": {
+        "राई": 86,
+        "लिम्बु": 51,
+        "लिम्वू": 17
+      }
+    },
+    {
+      "name": "जनकल्याण मा.वि., दोकानडाँडा",
+      "municipality": "फाकफोकथुम गाउँपालिका",
+      "ward": "7",
+      "total": 1265,
+      "male": 647,
+      "female": 618,
+      "swing_voters": 206,
+      "first_time": 63,
+      "top_community": {
+        "लिम्बु": 188,
+        "कोइराला": 93,
+        "लिम्बू": 65
+      }
+    },
+    {
+      "name": "सिंहदेवी मा.वि., शिकारीभञ्ज्याङ",
+      "municipality": "फाकफोकथुम गाउँपालिका",
+      "ward": "7",
+      "total": 859,
+      "male": 450,
+      "female": 409,
+      "swing_voters": 140,
+      "first_time": 40,
+      "top_community": {
+        "राई": 113,
+        "लिम्बु": 104,
+        "पौडेल": 51
+      }
+    },
+    {
+      "name": "भगवती मा.वि., गोतामेटार",
+      "municipality": "माई नगरपालिका",
+      "ward": "6",
+      "total": 2739,
+      "male": 1404,
+      "female": 1335,
+      "swing_voters": 612,
+      "first_time": 145,
+      "top_community": {
+        "लिम्बु": 607,
+        "राई": 373,
+        "गिरी": 168
+      }
+    },
+    {
+      "name": "विरेन्द्र मा.वि., कपरसुक्का",
+      "municipality": "माई नगरपालिका",
+      "ward": "7",
+      "total": 2461,
+      "male": 1262,
+      "female": 1199,
+      "swing_voters": 536,
+      "first_time": 125,
+      "top_community": {
+        "लिम्बु": 461,
+        "राई": 448,
+        "तामाङ्ग": 303
+      }
+    },
+    {
+      "name": "लक्ष्मी आदर्श माध्यामिक विद्यालय, विष्णेटार",
+      "municipality": "माई नगरपालिका",
+      "ward": "8",
+      "total": 3096,
+      "male": 1599,
+      "female": 1497,
+      "swing_voters": 662,
+      "first_time": 174,
+      "top_community": {
+        "राई": 658,
+        "लिम्बु": 335,
+        "तामाङ्ग": 279
+      }
+    },
+    {
+      "name": "वरभञ्ज्याङ आ.वि, तोभाङ",
+      "municipality": "माङसेबुङ गाउँपालिका",
+      "ward": "1",
+      "total": 642,
+      "male": 354,
+      "female": 288,
+      "swing_voters": 102,
+      "first_time": 23,
+      "top_community": {
+        "राई": 166,
+        "लिम्बु": 111,
+        "लिम्वु": 49
+      }
+    },
+    {
+      "name": "१ नम्बर वडा कार्यालयको भवन",
+      "municipality": "माङसेबुङ गाउँपालिका",
+      "ward": "1",
+      "total": 1804,
+      "male": 915,
+      "female": 889,
+      "swing_voters": 281,
+      "first_time": 66,
+      "top_community": {
+        "लिम्बु": 273,
+        "लिम्वु": 130,
+        "राई": 104
+      }
+    },
+    {
+      "name": "इभाङ मा.वि.",
+      "municipality": "माङसेबुङ गाउँपालिका",
+      "ward": "2",
+      "total": 1295,
+      "male": 714,
+      "female": 581,
+      "swing_voters": 205,
+      "first_time": 46,
+      "top_community": {
+        "राई": 216,
+        "लिम्बु": 166,
+        "कार्की": 118
+      }
+    },
+    {
+      "name": "जनता कल्याण आ.वि., दहगाउँ",
+      "municipality": "माङसेबुङ गाउँपालिका",
+      "ward": "2",
+      "total": 1214,
+      "male": 652,
+      "female": 562,
+      "swing_voters": 197,
+      "first_time": 33,
+      "top_community": {
+        "राई": 667,
+        "लिम्बु": 249,
+        "लिम्बू": 93
+      }
+    },
+    {
+      "name": "जनकल्याण आ.वि., चिवुवा",
+      "municipality": "माङसेबुङ गाउँपालिका",
+      "ward": "3",
+      "total": 1134,
+      "male": 615,
+      "female": 519,
+      "swing_voters": 194,
+      "first_time": 33,
+      "top_community": {
+        "राई": 548,
+        "लिम्बु": 227,
+        "लिम्बू": 72
+      }
+    },
+    {
+      "name": "दुर्गा मा.वि., बाँझो",
+      "municipality": "माङसेबुङ गाउँपालिका",
+      "ward": "3",
+      "total": 1508,
+      "male": 781,
+      "female": 727,
+      "swing_voters": 267,
+      "first_time": 39,
+      "top_community": {
+        "राई": 378,
+        "लिम्बु": 265,
+        "लिम्बू": 125
+      }
+    },
+    {
+      "name": "विद्या सिर्जनात्मक मा.वि., मार्चेबुङ",
+      "municipality": "माङसेबुङ गाउँपालिका",
+      "ward": "4",
+      "total": 852,
+      "male": 460,
+      "female": 392,
+      "swing_voters": 146,
+      "first_time": 32,
+      "top_community": {
+        "राई": 549,
+        "लिम्बु": 66,
+        "लावती": 54
+      }
+    },
+    {
+      "name": "सरस्वती आ.वि., सिमलटार",
+      "municipality": "माङसेबुङ गाउँपालिका",
+      "ward": "4",
+      "total": 590,
+      "male": 338,
+      "female": 252,
+      "swing_voters": 109,
+      "first_time": 13,
+      "top_community": {
+        "राई": 247,
+        "लिम्बु": 121,
+        "लिम्बू": 53
+      }
+    },
+    {
+      "name": "सरस्वती मा.वि., भालुटार लारुम्बा",
+      "municipality": "माङसेबुङ गाउँपालिका",
+      "ward": "5",
+      "total": 2091,
+      "male": 1035,
+      "female": 1056,
+      "swing_voters": 387,
+      "first_time": 40,
+      "top_community": {
+        "लिम्बु": 472,
+        "राई": 383,
+        "लिम्बू": 224
+      }
+    },
+    {
+      "name": "चिसोपानी मा.वि., मिक्लुङ",
+      "municipality": "माङसेबुङ गाउँपालिका",
+      "ward": "6",
+      "total": 1290,
+      "male": 652,
+      "female": 638,
+      "swing_voters": 197,
+      "first_time": 28,
+      "top_community": {
+        "राई": 1086,
+        "कार्की": 35,
+        "खड्का": 35
+      }
+    },
+    {
+      "name": "सिंगेश्वरी आधारभूत विद्यालय, बाँझोगाउँ",
+      "municipality": "माङसेबुङ गाउँपालिका",
+      "ward": "6",
+      "total": 630,
+      "male": 325,
+      "female": 305,
+      "swing_voters": 108,
+      "first_time": 7,
+      "top_community": {
+        "राई": 596,
+        "विश्वकर्मा": 6,
+        "लिम्बु": 5
+      }
+    }
+  ],
+  "rsp_members": {
+    "total": 950,
+    "members": []
+  },
+  "swing_voters": 20807,
+  "female_ratio": 49.0,
+  "first_time_voters": 4558,
+  "top_communities": {
+    "राई": 24604,
+    "लिम्बु": 6761,
+    "तामाङ्ग": 3175,
+    "मगर": 3022,
+    "श्रेष्‍ठ": 1937,
+    "लिम्बू": 1000,
+    "गुरुङ्ग": 897,
+    "कटुवाल": 675,
+    "थापा": 662,
+    "घिमिरे": 556,
+    "मुखिया": 536,
+    "श्रेष्ठ": 457,
+    "फागो": 449,
+    "गिरी": 426,
+    "कार्की": 411,
+    "चौहान": 378,
+    "लिम्वु": 323,
+    "बस्नेत": 320,
+    "लावती": 316,
+    "तामाङ": 270
+  },
+  "age_distribution": {
+    "36-50": 37932,
+    "26-35": 28340,
+    "51-65": 25240,
+    "65+": 18305,
+    "18-25": 9673
+  },
+  "average_age": 45.9,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Rai": 57937,
+      "Yakthung/Limbu": 44877,
+      "Kshetri": 38471,
+      "Brahman - Hill": 35490,
+      "Tamang": 19534,
+      "Magar": 14479,
+      "Newa: (Newar)": 9851,
+      "Bishwokarma": 8600,
+      "Gurung": 7400,
+      "Lepcha": 2630,
+      "Pariyar": 2309,
+      "Sunuwar": 1444,
+      "Sherpa": 1398,
+      "Bantawa": 1258,
+      "Mewahang": 1194,
+      "Gharti/Bhujel": 681,
+      "Yakkha": 520,
+      "Sanyasi/Dasnami": 448,
+      "Kulung": 379
+    },
+    "religion": {
+      "hindu": 122404,
+      "kirat": 101013,
+      "bouddha": 44553,
+      "christian": 9805,
+      "islam": 225,
+      "prakriti": 85,
+      "bon": 43,
+      "jain": 0,
+      "bahai": 0,
+      "sikha": 0
+    },
+    "mother_tongue": {
+      "Nepali": 150931,
+      "Yakthung/Limbu": 38226,
+      "Bantawa": 21016,
+      "Rai": 13408,
+      "Tamang": 12519,
+      "Magar Dhut": 9785,
+      "Chamling": 2886,
+      "Lapcha": 1748,
+      "Sampang": 1686,
+      "Gurung": 1609,
+      "Nepalbhasha (Newari)": 1172,
+      "Sherpa": 1168,
+      "Mewahang": 1056,
+      "Kulung": 1014,
+      "Yamphu/Yamphe": 839,
+      "Sunuwar": 716,
+      "Thulung": 547,
+      "Yakkha": 316,
+      "Koyee": 310
+    },
+    "literacy": {
+      "read_write": 216678,
+      "read_only": 585,
+      "cannot_read_write": 42837,
+      "total": 260104
+    },
+    "marital_status": {
+      "never_married": 74152,
+      "married": 152060,
+      "widow": 10125,
+      "divorced": 552,
+      "separated": 1907
+    },
+    "total_ethnic_groups": 19,
+    "census_population": 279534,
+    "census_pop_male": 139431,
+    "census_pop_female": 140103
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 66885,
+    "total_parties": 47,
+    "winner_party": "CPN-ML",
+    "winner_party_np": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+    "winner_votes": 26562,
+    "rsp_votes": 4686,
+    "rsp_vote_share": 7.01,
+    "rsp_rank": 4,
+    "rsp_gap_to_winner": 21876,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 26562,
+        "vote_share": 39.71
+      },
+      {
+        "rank": 2,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 22333,
+        "vote_share": 33.39
+      },
+      {
+        "rank": 3,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 5153,
+        "vote_share": 7.7
+      },
+      {
+        "rank": 4,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 4686,
+        "vote_share": 7.01
+      },
+      {
+        "rank": 5,
+        "party": "मंगोल नेशनल अर्गनाइजेशन",
+        "party_abbrev": "MNO",
+        "votes": 1661,
+        "vote_share": 2.48
+      },
+      {
+        "rank": 6,
+        "party": "राष्ट्रिय जनमुक्ति पार्टी",
+        "party_abbrev": "RJP",
+        "votes": 1413,
+        "vote_share": 2.11
+      },
+      {
+        "rank": 7,
+        "party": "संघीय लोकतान्त्रिक राष्ट्रिय मञ्च",
+        "party_abbrev": "SLRM",
+        "votes": 1329,
+        "vote_share": 1.99
+      },
+      {
+        "rank": 8,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 1191,
+        "vote_share": 1.78
+      },
+      {
+        "rank": 9,
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 906,
+        "vote_share": 1.35
+      },
+      {
+        "rank": 10,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 586,
+        "vote_share": 0.88
+      }
+    ]
+  }
+}

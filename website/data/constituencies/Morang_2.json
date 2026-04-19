@@ -1,0 +1,1382 @@
+{
+  "province": "Koshi Province",
+  "district": "Morang",
+  "constituency": 2,
+  "local_levels": [
+    "कानेपोखरी गाउँपालिका",
+    "पथरी शनिश्चरे नगरपालिका",
+    "रंगेली नगरपालिका",
+    "रतुवामाई नगरपालिका",
+    "सुनवर्षी नगरपालिका"
+  ],
+  "rsp_members": {
+    "total": 1368,
+    "members": []
+  },
+  "election_2079": {
+    "margin_absolute": 1208,
+    "margin_pct": 1.6,
+    "winner_party": "UML",
+    "runner_up_party": "NC",
+    "winner_party_np": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+    "runner_up_party_np": "नेपाली काँग्रेस",
+    "rsp_candidate": "ठगेन्द्र प्रसाद न्यौपाने",
+    "rsp_votes": 4987,
+    "rsp_vote_share": 6.59,
+    "rsp_rank": 3,
+    "gap_to_winner_abs": 28161,
+    "gap_to_winner_pct": 37.22,
+    "winner_votes": 33148,
+    "winner_name": "ऋषिकेश पोखरेल",
+    "total_valid_votes": 75666,
+    "total_candidates": 13,
+    "runner_up_name": "सुजाता कोइराला",
+    "runner_up_votes": 31940,
+    "candidates": [
+      {
+        "name": "ऋषिकेश पोखरेल",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "party_abbrev": "UML",
+        "votes": 33148,
+        "rank": 1
+      },
+      {
+        "name": "सुजाता कोइराला",
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 31940,
+        "rank": 2
+      },
+      {
+        "name": "ठगेन्द्र प्रसाद न्यौपाने",
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 4987,
+        "rank": 3
+      },
+      {
+        "name": "गोपाल दाहाल",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 2745,
+        "rank": 4
+      },
+      {
+        "name": "विनोद मणी भट्टराई",
+        "party": "हाम्रो नेपाली पार्टी",
+        "party_abbrev": "HNP",
+        "votes": 1457,
+        "rank": 5
+      },
+      {
+        "name": "नारायण विसंखे",
+        "party": "मंगोल नेशनल अर्गनाइजेसन",
+        "party_abbrev": "MNO",
+        "votes": 424,
+        "rank": 6
+      },
+      {
+        "name": "नारायण प्रसाद गंगाई",
+        "party": "लोकतान्त्रिक समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "LSP",
+        "votes": 334,
+        "rank": 7
+      },
+      {
+        "name": "खील बहादुर खङ्का",
+        "party": "संघीय लोकतान्त्रिक राष्ट्रिय मञ्च",
+        "party_abbrev": "SLRM",
+        "votes": 219,
+        "rank": 8
+      },
+      {
+        "name": "विशेश्‍वर ऋषिदेव",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 207,
+        "rank": 9
+      },
+      {
+        "name": "राज कुमार सिवाकोटी",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 118,
+        "rank": 10
+      },
+      {
+        "name": "सुरेश कवाँ",
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "नेपाल मजदुर किसान पार्टी",
+        "votes": 38,
+        "rank": 11
+      },
+      {
+        "name": "मिना कटुवाल बुढाथोकी",
+        "party": "नेश्नलिष्ट पिपल्स पार्टी",
+        "party_abbrev": "नेश्नलिष्ट पिपल्स पार्टी",
+        "votes": 27,
+        "rank": 12
+      },
+      {
+        "name": "सुनिल कुमार साह",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 22,
+        "rank": 13
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 129183,
+    "estimated_turnout": 78802,
+    "turnout_rate": 0.61,
+    "win_target": 28176,
+    "rsp_base_votes": 4987,
+    "swing_pool": 124196,
+    "votes_needed": 23189,
+    "required_capture_rate": 107.8,
+    "difficulty": "uphill",
+    "enp": 2.7,
+    "rsp_2079_votes": 4987,
+    "rsp_2079_share": 6.59
+  },
+  "total_voters": 129183,
+  "total_male": 67593,
+  "total_female": 61590,
+  "polling_stations": [
+    {
+      "name": "श्रि मा.वि.होक्लावारी",
+      "municipality": "कानेपोखरी गाउँपालिका",
+      "ward": "1",
+      "total": 4065,
+      "male": 2163,
+      "female": 1902,
+      "swing_voters": 595,
+      "first_time": 121,
+      "top_community": {
+        "थापा": 299,
+        "कार्की": 286,
+        "भण्डारी": 188
+      }
+    },
+    {
+      "name": "जनमत सरस्वती आ.वि. कालिकोसी",
+      "municipality": "कानेपोखरी गाउँपालिका",
+      "ward": "2",
+      "total": 1267,
+      "male": 635,
+      "female": 632,
+      "swing_voters": 189,
+      "first_time": 53,
+      "top_community": {
+        "धिमाल": 246,
+        "कार्की": 122,
+        "कोइराला": 42
+      }
+    },
+    {
+      "name": "बलदेव आ.वि. कानेपोखरी",
+      "municipality": "कानेपोखरी गाउँपालिका",
+      "ward": "2",
+      "total": 2210,
+      "male": 1140,
+      "female": 1070,
+      "swing_voters": 319,
+      "first_time": 43,
+      "top_community": {
+        "चौधरी": 223,
+        "राजवंशी": 195,
+        "माझी": 123
+      }
+    },
+    {
+      "name": "शिक्षा विकास मा.वि. दलेली",
+      "municipality": "कानेपोखरी गाउँपालिका",
+      "ward": "2",
+      "total": 2025,
+      "male": 1031,
+      "female": 994,
+      "swing_voters": 291,
+      "first_time": 41,
+      "top_community": {
+        "चौधरी": 321,
+        "राजवंशी": 303,
+        "मुसहर": 90
+      }
+    },
+    {
+      "name": "वाल मा.वि. माथिल्लोहरकपुर",
+      "municipality": "कानेपोखरी गाउँपालिका",
+      "ward": "3",
+      "total": 2618,
+      "male": 1337,
+      "female": 1281,
+      "swing_voters": 298,
+      "first_time": 55,
+      "top_community": {
+        "चौधरी": 246,
+        "कार्की": 167,
+        "राजवंशी": 122
+      }
+    },
+    {
+      "name": "शिक्षा सदन मा.वि. तल्लोहरकपुर",
+      "municipality": "कानेपोखरी गाउँपालिका",
+      "ward": "3",
+      "total": 1865,
+      "male": 986,
+      "female": 879,
+      "swing_voters": 283,
+      "first_time": 44,
+      "top_community": {
+        "खवास": 106,
+        "चौधरी": 105,
+        "राई": 97
+      }
+    },
+    {
+      "name": "अमर सिंह मा.वि. हसनदहवजार",
+      "municipality": "पथरी शनिश्चरे नगरपालिका",
+      "ward": "5",
+      "total": 1450,
+      "male": 719,
+      "female": 731,
+      "swing_voters": 220,
+      "first_time": 52,
+      "top_community": {
+        "धिमाल": 141,
+        "चौधरी": 137,
+        "थापा": 57
+      }
+    },
+    {
+      "name": "शहिद रामलक्ष्मण आधारभूत विद्यालय जैनघट्टा",
+      "municipality": "पथरी शनिश्चरे नगरपालिका",
+      "ward": "5",
+      "total": 1955,
+      "male": 968,
+      "female": 987,
+      "swing_voters": 208,
+      "first_time": 40,
+      "top_community": {
+        "धिमाल": 279,
+        "चौधरी": 145,
+        "राजवंशी": 107
+      }
+    },
+    {
+      "name": "सुगा माध्यामिक विद्यालय सुगा",
+      "municipality": "पथरी शनिश्चरे नगरपालिका",
+      "ward": "5",
+      "total": 1171,
+      "male": 609,
+      "female": 562,
+      "swing_voters": 112,
+      "first_time": 13,
+      "top_community": {
+        "राजवंशी": 105,
+        "थापा": 82,
+        "कार्की": 80
+      }
+    },
+    {
+      "name": "दुर्गा आधारभूत विद्यालय दोलुकेचना",
+      "municipality": "पथरी शनिश्चरे नगरपालिका",
+      "ward": "6",
+      "total": 2136,
+      "male": 1093,
+      "female": 1043,
+      "swing_voters": 322,
+      "first_time": 69,
+      "top_community": {
+        "माझी": 102,
+        "मण्डल": 98,
+        "उराव": 94
+      }
+    },
+    {
+      "name": "रामजानकी आ. वि. भातेगौडा",
+      "municipality": "पथरी शनिश्चरे नगरपालिका",
+      "ward": "6",
+      "total": 2310,
+      "male": 1167,
+      "female": 1143,
+      "swing_voters": 317,
+      "first_time": 53,
+      "top_community": {
+        "धिमाल": 188,
+        "राई": 146,
+        "चौधरी": 126
+      }
+    },
+    {
+      "name": "शिक्षा सदन आधारभूत विद्यालय मुसहरघट्टा",
+      "municipality": "पथरी शनिश्चरे नगरपालिका",
+      "ward": "6",
+      "total": 839,
+      "male": 429,
+      "female": 410,
+      "swing_voters": 108,
+      "first_time": 34,
+      "top_community": {
+        "कार्की": 108,
+        "थापा": 93,
+        "खड्का": 29
+      }
+    },
+    {
+      "name": "जनप्रिय मा.वि. लक्ष्मीमार्ग सोराभागसडक",
+      "municipality": "रंगेली नगरपालिका",
+      "ward": "1",
+      "total": 2286,
+      "male": 1244,
+      "female": 1042,
+      "swing_voters": 344,
+      "first_time": 79,
+      "top_community": {
+        "खवास": 426,
+        "राजवंशी": 411,
+        "साह": 150
+      }
+    },
+    {
+      "name": "त्रिभुवन मा.वि. गोहिगाडा",
+      "municipality": "रंगेली नगरपालिका",
+      "ward": "1",
+      "total": 1284,
+      "male": 665,
+      "female": 619,
+      "swing_voters": 160,
+      "first_time": 32,
+      "top_community": {
+        "चौधरी": 271,
+        "थारु": 229,
+        "धामी": 77
+      }
+    },
+    {
+      "name": "लक्ष्मी आधारभूत विद्यालय जमुवाहाटखोला",
+      "municipality": "रंगेली नगरपालिका",
+      "ward": "1",
+      "total": 1839,
+      "male": 957,
+      "female": 882,
+      "swing_voters": 208,
+      "first_time": 39,
+      "top_community": {
+        "थारु": 221,
+        "राई": 141,
+        "धिमाल": 123
+      }
+    },
+    {
+      "name": "प्रगतिशील मा.बि. दौलतपुर",
+      "municipality": "रंगेली नगरपालिका",
+      "ward": "2",
+      "total": 2121,
+      "male": 1126,
+      "female": 995,
+      "swing_voters": 365,
+      "first_time": 63,
+      "top_community": {
+        "खवास": 283,
+        "राजवंशी": 166,
+        "थारु": 106
+      }
+    },
+    {
+      "name": "भगवति आधारभूत विद्यालय लाटामराङ्ग",
+      "municipality": "रंगेली नगरपालिका",
+      "ward": "2",
+      "total": 829,
+      "male": 457,
+      "female": 372,
+      "swing_voters": 90,
+      "first_time": 11,
+      "top_community": {
+        "राजवंशी": 79,
+        "सरदार": 78,
+        "ऋषिदेव": 49
+      }
+    },
+    {
+      "name": "महेन्द्र माध्यामिक विद्यालय म‌गलवारे",
+      "municipality": "रंगेली नगरपालिका",
+      "ward": "2",
+      "total": 1863,
+      "male": 1002,
+      "female": 861,
+      "swing_voters": 223,
+      "first_time": 74,
+      "top_community": {
+        "राजवंशी": 111,
+        "सरदार": 88,
+        "खवास": 71
+      }
+    },
+    {
+      "name": "लक्ष्मी आधारभूत विद्यालय लक्ष्मिपुर ववियाविर्ता",
+      "municipality": "रंगेली नगरपालिका",
+      "ward": "2",
+      "total": 927,
+      "male": 528,
+      "female": 399,
+      "swing_voters": 93,
+      "first_time": 23,
+      "top_community": {
+        "झागड": 48,
+        "कार्की": 45,
+        "थापा": 34
+      }
+    },
+    {
+      "name": "ग्राम देवता आ. वि. दौलतपुर",
+      "municipality": "रंगेली नगरपालिका",
+      "ward": "3",
+      "total": 755,
+      "male": 432,
+      "female": 323,
+      "swing_voters": 111,
+      "first_time": 30,
+      "top_community": {
+        "कर्मकार": 111,
+        "सतार": 72,
+        "सिंह": 49
+      }
+    },
+    {
+      "name": "रत्न मा.वि. रंजनी",
+      "municipality": "रंगेली नगरपालिका",
+      "ward": "3",
+      "total": 2491,
+      "male": 1300,
+      "female": 1191,
+      "swing_voters": 344,
+      "first_time": 104,
+      "top_community": {
+        "कार्की": 156,
+        "मगर": 137,
+        "बस्नेत": 93
+      }
+    },
+    {
+      "name": "सरस्वती मा.वि निसानस्थान",
+      "municipality": "रंगेली नगरपालिका",
+      "ward": "3",
+      "total": 1118,
+      "male": 583,
+      "female": 535,
+      "swing_voters": 137,
+      "first_time": 31,
+      "top_community": {
+        "कार्की": 94,
+        "थापा": 76,
+        "पौडेल": 37
+      }
+    },
+    {
+      "name": "महालक्ष्मी मा.वि. दर्वेशावजार",
+      "municipality": "रंगेली नगरपालिका",
+      "ward": "8",
+      "total": 2996,
+      "male": 1521,
+      "female": 1475,
+      "swing_voters": 456,
+      "first_time": 118,
+      "top_community": {
+        "सरदार": 415,
+        "राजवंशी": 375,
+        "ताजपुरिया": 321
+      }
+    },
+    {
+      "name": "वडा नं. 8 को कार्यालय रंगेली न.पा.",
+      "municipality": "रंगेली नगरपालिका",
+      "ward": "8",
+      "total": 944,
+      "male": 516,
+      "female": 428,
+      "swing_voters": 106,
+      "first_time": 23,
+      "top_community": {
+        "ताजपुरिया": 109,
+        "राजवंशी": 55,
+        "सरदार": 46
+      }
+    },
+    {
+      "name": "पार्वती मा.वि. फर्साडागी",
+      "municipality": "रंगेली नगरपालिका",
+      "ward": "9",
+      "total": 2275,
+      "male": 1173,
+      "female": 1102,
+      "swing_voters": 281,
+      "first_time": 63,
+      "top_community": {
+        "राजवंशी": 282,
+        "ताजपुरिया": 188,
+        "मगर": 182
+      }
+    },
+    {
+      "name": "विरेन्द्र आधारभूत विद्यालय दोहमनाहाट",
+      "municipality": "रंगेली नगरपालिका",
+      "ward": "9",
+      "total": 2119,
+      "male": 1154,
+      "female": 965,
+      "swing_voters": 228,
+      "first_time": 43,
+      "top_community": {
+        "राजवंशी": 373,
+        "रिषिदेव": 268,
+        "यादव": 264
+      }
+    },
+    {
+      "name": "जनता आधारभूत विद्यालय सोनापुर",
+      "municipality": "रतुवामाई नगरपालिका",
+      "ward": "1",
+      "total": 1233,
+      "male": 695,
+      "female": 538,
+      "swing_voters": 146,
+      "first_time": 14,
+      "top_community": {
+        "मिया": 199,
+        "माझी": 183,
+        "राजवंशी": 147
+      }
+    },
+    {
+      "name": "जनसेवा आधारभूत विद्यालय चुनीमारी",
+      "municipality": "रतुवामाई नगरपालिका",
+      "ward": "1",
+      "total": 1853,
+      "male": 1007,
+      "female": 846,
+      "swing_voters": 240,
+      "first_time": 46,
+      "top_community": {
+        "गिरी": 344,
+        "महतो": 160,
+        "यादव": 131
+      }
+    },
+    {
+      "name": "महेन्द्र मा.वि. देविस्थान",
+      "municipality": "रतुवामाई नगरपालिका",
+      "ward": "10",
+      "total": 3226,
+      "male": 1617,
+      "female": 1609,
+      "swing_voters": 411,
+      "first_time": 121,
+      "top_community": {
+        "कार्की": 335,
+        "भट्टराई": 201,
+        "श्रेष्ठ": 150
+      }
+    },
+    {
+      "name": "हिमालय माध्यामिक विद्यालय सातमडी",
+      "municipality": "रतुवामाई नगरपालिका",
+      "ward": "10",
+      "total": 1423,
+      "male": 718,
+      "female": 705,
+      "swing_voters": 199,
+      "first_time": 59,
+      "top_community": {
+        "श्रेष्ठ": 107,
+        "लिम्बु": 98,
+        "राई": 94
+      }
+    },
+    {
+      "name": "डोरिया आधारभूत विद्यालय डोरिया",
+      "municipality": "रतुवामाई नगरपालिका",
+      "ward": "2",
+      "total": 3343,
+      "male": 1809,
+      "female": 1534,
+      "swing_voters": 413,
+      "first_time": 65,
+      "top_community": {
+        "खातुन": 364,
+        "गनगाई": 326,
+        "मिया": 324
+      }
+    },
+    {
+      "name": "भानु आधारभूत विद्यालय पिढाली",
+      "municipality": "रतुवामाई नगरपालिका",
+      "ward": "3",
+      "total": 1742,
+      "male": 917,
+      "female": 825,
+      "swing_voters": 241,
+      "first_time": 48,
+      "top_community": {
+        "ताजपुरिया": 227,
+        "ताजपुरीया": 201,
+        "गनगाई": 200
+      }
+    },
+    {
+      "name": "महादेवा मा. वि. महादेवाटोल",
+      "municipality": "रतुवामाई नगरपालिका",
+      "ward": "3",
+      "total": 1892,
+      "male": 1032,
+      "female": 860,
+      "swing_voters": 296,
+      "first_time": 58,
+      "top_community": {
+        "ताजपुरिया": 412,
+        "गनगाई": 265,
+        "ताजपुरीया": 197
+      }
+    },
+    {
+      "name": "झुर्किया मा.वि. झुर्कियावजार",
+      "municipality": "रतुवामाई नगरपालिका",
+      "ward": "4",
+      "total": 2119,
+      "male": 1144,
+      "female": 975,
+      "swing_voters": 288,
+      "first_time": 49,
+      "top_community": {
+        "ताजपुरिया": 426,
+        "राजवंशी": 251,
+        "ताजपुरीया": 209
+      }
+    },
+    {
+      "name": "लक्ष्मी आधारभूत विद्यालय सिंघारी",
+      "municipality": "रतुवामाई नगरपालिका",
+      "ward": "4",
+      "total": 2326,
+      "male": 1221,
+      "female": 1105,
+      "swing_voters": 289,
+      "first_time": 60,
+      "top_community": {
+        "ताजपुरिया": 330,
+        "गनगाई": 279,
+        "गिरी": 154
+      }
+    },
+    {
+      "name": "लारीकट्टा आधारभूत विद्यालय लारीकट्टा",
+      "municipality": "रतुवामाई नगरपालिका",
+      "ward": "5",
+      "total": 1637,
+      "male": 882,
+      "female": 755,
+      "swing_voters": 231,
+      "first_time": 40,
+      "top_community": {
+        "ताजपुरिया": 287,
+        "अमात": 134,
+        "राजवंशी": 132
+      }
+    },
+    {
+      "name": "लेटी मा.वि. गोविन्दपुरटोल",
+      "municipality": "रतुवामाई नगरपालिका",
+      "ward": "5",
+      "total": 932,
+      "male": 497,
+      "female": 435,
+      "swing_voters": 148,
+      "first_time": 27,
+      "top_community": {
+        "राजवंशी": 134,
+        "माझी": 52,
+        "सतार": 48
+      }
+    },
+    {
+      "name": "वडा नं. 5 को कार्यालय",
+      "municipality": "रतुवामाई नगरपालिका",
+      "ward": "5",
+      "total": 1855,
+      "male": 994,
+      "female": 861,
+      "swing_voters": 237,
+      "first_time": 46,
+      "top_community": {
+        "राजवंशी": 222,
+        "खातुन": 122,
+        "ताजपुरिया": 115
+      }
+    },
+    {
+      "name": "सुनवर्षी मा.वि.",
+      "municipality": "रतुवामाई नगरपालिका",
+      "ward": "5",
+      "total": 1061,
+      "male": 557,
+      "female": 503,
+      "swing_voters": 142,
+      "first_time": 34,
+      "top_community": {
+        "राजवंशी": 250,
+        "लुइटेल": 38,
+        "आचार्य": 37
+      }
+    },
+    {
+      "name": "सरस्वति मा.बि. काडुपाडा",
+      "municipality": "रतुवामाई नगरपालिका",
+      "ward": "6",
+      "total": 2003,
+      "male": 1020,
+      "female": 983,
+      "swing_voters": 309,
+      "first_time": 68,
+      "top_community": {
+        "कार्की": 188,
+        "खड्का": 105,
+        "राई": 103
+      }
+    },
+    {
+      "name": "सिद्धकाली मा.वि. शनिश्चरे",
+      "municipality": "रतुवामाई नगरपालिका",
+      "ward": "6",
+      "total": 1433,
+      "male": 714,
+      "female": 719,
+      "swing_voters": 200,
+      "first_time": 44,
+      "top_community": {
+        "राई": 93,
+        "लिम्बु": 91,
+        "निरौला": 49
+      }
+    },
+    {
+      "name": "सौठा मा.वि. सौ‌ठा",
+      "municipality": "रतुवामाई नगरपालिका",
+      "ward": "6",
+      "total": 2217,
+      "male": 1105,
+      "female": 1112,
+      "swing_voters": 349,
+      "first_time": 91,
+      "top_community": {
+        "भट्टराई": 125,
+        "पौडेल": 108,
+        "बस्नेत": 80
+      }
+    },
+    {
+      "name": "जनता आ. बि. डाँगीटोल",
+      "municipality": "रतुवामाई नगरपालिका",
+      "ward": "7",
+      "total": 1181,
+      "male": 617,
+      "female": 564,
+      "swing_voters": 132,
+      "first_time": 19,
+      "top_community": {
+        "ताजपुरिया": 239,
+        "ताजपुरीया": 161,
+        "राजवंशी": 105
+      }
+    },
+    {
+      "name": "सिजुवा मा.बि. सिजुवा बजार",
+      "municipality": "रतुवामाई नगरपालिका",
+      "ward": "7",
+      "total": 2637,
+      "male": 1338,
+      "female": 1299,
+      "swing_voters": 406,
+      "first_time": 92,
+      "top_community": {
+        "राजवंशी": 340,
+        "कार्की": 137,
+        "साह": 137
+      }
+    },
+    {
+      "name": "हिमालय आ. बि. कपरसुका",
+      "municipality": "रतुवामाई नगरपालिका",
+      "ward": "7",
+      "total": 907,
+      "male": 461,
+      "female": 446,
+      "swing_voters": 126,
+      "first_time": 35,
+      "top_community": {
+        "ढकाल": 69,
+        "सोरेन": 48,
+        "पौडेल": 48
+      }
+    },
+    {
+      "name": "दुर्गा मा.वि. द्राम्राभिट्टा",
+      "municipality": "रतुवामाई नगरपालिका",
+      "ward": "8",
+      "total": 2271,
+      "male": 1115,
+      "female": 1156,
+      "swing_voters": 393,
+      "first_time": 102,
+      "top_community": {
+        "कार्की": 160,
+        "थापा": 91,
+        "अधिकारी": 79
+      }
+    },
+    {
+      "name": "महेन्द्र आधारभूत विद्यालय भुल्काडुब्बा इटहरा",
+      "municipality": "रतुवामाई नगरपालिका",
+      "ward": "8",
+      "total": 1504,
+      "male": 756,
+      "female": 748,
+      "swing_voters": 183,
+      "first_time": 41,
+      "top_community": {
+        "ताजपुरिया": 145,
+        "कार्की": 112,
+        "राई": 103
+      }
+    },
+    {
+      "name": "सरस्वती मा.वि. इटहरा वजार",
+      "municipality": "रतुवामाई नगरपालिका",
+      "ward": "8",
+      "total": 1535,
+      "male": 757,
+      "female": 778,
+      "swing_voters": 200,
+      "first_time": 53,
+      "top_community": {
+        "घिमिरे": 84,
+        "निरौला": 60,
+        "पौडेल": 50
+      }
+    },
+    {
+      "name": "जनता मा.वि. ठकठके",
+      "municipality": "रतुवामाई नगरपालिका",
+      "ward": "9",
+      "total": 2137,
+      "male": 1082,
+      "female": 1055,
+      "swing_voters": 285,
+      "first_time": 70,
+      "top_community": {
+        "कार्की": 195,
+        "थापा": 146,
+        "थारु": 145
+      }
+    },
+    {
+      "name": "वडा नं. 9 को कार्यालय रतुवामाई न.पा.",
+      "municipality": "रतुवामाई नगरपालिका",
+      "ward": "9",
+      "total": 2695,
+      "male": 1359,
+      "female": 1336,
+      "swing_voters": 409,
+      "first_time": 103,
+      "top_community": {
+        "बराल": 105,
+        "भट्टराई": 101,
+        "कट्टेल": 89
+      }
+    },
+    {
+      "name": "रत्न आधारभूत विद्यालय अमरदह",
+      "municipality": "सुनवर्षी नगरपालिका",
+      "ward": "1",
+      "total": 4089,
+      "male": 2109,
+      "female": 1980,
+      "swing_voters": 588,
+      "first_time": 141,
+      "top_community": {
+        "राई": 345,
+        "कार्की": 147,
+        "खातुन": 140
+      }
+    },
+    {
+      "name": "विरेन्द्र स.मा.वि. अमरदहटोल",
+      "municipality": "सुनवर्षी नगरपालिका",
+      "ward": "2",
+      "total": 1961,
+      "male": 1045,
+      "female": 916,
+      "swing_voters": 376,
+      "first_time": 93,
+      "top_community": {
+        "राजवंशी": 343,
+        "शर्मा": 103,
+        "थापा": 77
+      }
+    },
+    {
+      "name": "सहकारी संस्था लि. अमरदहटोल",
+      "municipality": "सुनवर्षी नगरपालिका",
+      "ward": "2",
+      "total": 1116,
+      "male": 576,
+      "female": 540,
+      "swing_voters": 116,
+      "first_time": 2,
+      "top_community": {
+        "राजवंशी": 292,
+        "गनगाई": 128,
+        "श्रेष्‍ठ": 45
+      }
+    },
+    {
+      "name": "सरस्वती आधारभूत विद्यालय भेलाई",
+      "municipality": "सुनवर्षी नगरपालिका",
+      "ward": "3",
+      "total": 1282,
+      "male": 663,
+      "female": 619,
+      "swing_voters": 174,
+      "first_time": 34,
+      "top_community": {
+        "राजवंशी": 258,
+        "अधिकारी": 56,
+        "तामाङ": 51
+      }
+    },
+    {
+      "name": "सार्वजनिक आ. वि. वाहुनडोव",
+      "municipality": "सुनवर्षी नगरपालिका",
+      "ward": "3",
+      "total": 835,
+      "male": 450,
+      "female": 385,
+      "swing_voters": 109,
+      "first_time": 21,
+      "top_community": {
+        "राजवंशी": 218,
+        "सतार": 65,
+        "बस्नेत": 43
+      }
+    },
+    {
+      "name": "काली मा.वि. भवन काशीज्यान",
+      "municipality": "सुनवर्षी नगरपालिका",
+      "ward": "4",
+      "total": 831,
+      "male": 434,
+      "female": 397,
+      "swing_voters": 146,
+      "first_time": 34,
+      "top_community": {
+        "दास": 458,
+        "केवरत": 243,
+        "राजवंशी": 29
+      }
+    },
+    {
+      "name": "जनता मा.वि. गान्धिआश्रम",
+      "municipality": "सुनवर्षी नगरपालिका",
+      "ward": "4",
+      "total": 1827,
+      "male": 961,
+      "female": 866,
+      "swing_voters": 272,
+      "first_time": 54,
+      "top_community": {
+        "यादव": 432,
+        "राजवंशी": 416,
+        "माझी": 109
+      }
+    },
+    {
+      "name": "जानकी आ.वि. गोलगाउँ सुनवर्षी 4",
+      "municipality": "सुनवर्षी नगरपालिका",
+      "ward": "4",
+      "total": 1189,
+      "male": 617,
+      "female": 572,
+      "swing_voters": 154,
+      "first_time": 25,
+      "top_community": {
+        "यादव": 410,
+        "राजवंशी": 270,
+        "गोढी": 82
+      }
+    },
+    {
+      "name": "फुलवारी आधारभूत विद्यालय सुरत",
+      "municipality": "सुनवर्षी नगरपालिका",
+      "ward": "4",
+      "total": 1292,
+      "male": 682,
+      "female": 610,
+      "swing_voters": 180,
+      "first_time": 38,
+      "top_community": {
+        "राजवंशी": 400,
+        "गनगाई": 254,
+        "महतो": 78
+      }
+    },
+    {
+      "name": "जनता माध्यामिक विद्यालय, नवावगञ्ज टकुवा",
+      "municipality": "सुनवर्षी नगरपालिका",
+      "ward": "5",
+      "total": 3929,
+      "male": 2068,
+      "female": 1861,
+      "swing_voters": 486,
+      "first_time": 116,
+      "top_community": {
+        "दास": 830,
+        "केवरत": 545,
+        "राजवंशी": 529
+      }
+    },
+    {
+      "name": "गजाधर मा.वि. केरौन्जा",
+      "municipality": "सुनवर्षी नगरपालिका",
+      "ward": "6",
+      "total": 2266,
+      "male": 1203,
+      "female": 1063,
+      "swing_voters": 318,
+      "first_time": 45,
+      "top_community": {
+        "ताजपुरिया": 198,
+        "ताजपुरीया": 133,
+        "सतार": 117
+      }
+    },
+    {
+      "name": "पटियापाडा माध्यामिक विद्यालय",
+      "municipality": "सुनवर्षी नगरपालिका",
+      "ward": "6",
+      "total": 2517,
+      "male": 1374,
+      "female": 1143,
+      "swing_voters": 355,
+      "first_time": 89,
+      "top_community": {
+        "राजवंशी": 336,
+        "केवरत": 315,
+        "दास": 278
+      }
+    },
+    {
+      "name": "कुढैली माध्यामिक विद्यालय कुडैली",
+      "municipality": "सुनवर्षी नगरपालिका",
+      "ward": "7",
+      "total": 1531,
+      "male": 825,
+      "female": 706,
+      "swing_voters": 177,
+      "first_time": 33,
+      "top_community": {
+        "राजवंशी": 432,
+        "रिषिदेव": 286,
+        "गनगाई": 127
+      }
+    },
+    {
+      "name": "बरडंगा मा.वि.वरडंगाटोल",
+      "municipality": "सुनवर्षी नगरपालिका",
+      "ward": "7",
+      "total": 2502,
+      "male": 1348,
+      "female": 1154,
+      "swing_voters": 297,
+      "first_time": 39,
+      "top_community": {
+        "यादव": 462,
+        "गनगाई": 237,
+        "सिंह": 188
+      }
+    },
+    {
+      "name": "जनता आधारभूत विद्यालय खडेवारी",
+      "municipality": "सुनवर्षी नगरपालिका",
+      "ward": "8",
+      "total": 1751,
+      "male": 946,
+      "female": 805,
+      "swing_voters": 218,
+      "first_time": 28,
+      "top_community": {
+        "खातुन": 311,
+        "गनगाई": 309,
+        "मिया": 298
+      }
+    },
+    {
+      "name": "हरिशचन्द्रगडी आधारभूत विद्यालय हरिशचन्द्रगढी",
+      "municipality": "सुनवर्षी नगरपालिका",
+      "ward": "8",
+      "total": 2257,
+      "male": 1245,
+      "female": 1012,
+      "swing_voters": 334,
+      "first_time": 73,
+      "top_community": {
+        "खातुन": 394,
+        "राजवंशी": 265,
+        "मियाँ": 230
+      }
+    },
+    {
+      "name": "आदर्श मा.वि. भवन डाइनियाविर्ता",
+      "municipality": "सुनवर्षी नगरपालिका",
+      "ward": "9",
+      "total": 2554,
+      "male": 1349,
+      "female": 1205,
+      "swing_voters": 454,
+      "first_time": 120,
+      "top_community": {
+        "गनगाई": 429,
+        "साह": 420,
+        "सिंह": 318
+      }
+    },
+    {
+      "name": "सुनवर्षी नगरपालिकाको कार्यालय",
+      "municipality": "सुनवर्षी नगरपालिका",
+      "ward": "9",
+      "total": 2535,
+      "male": 1349,
+      "female": 1186,
+      "swing_voters": 316,
+      "first_time": 35,
+      "top_community": {
+        "साह": 325,
+        "खातुन": 235,
+        "सहनी": 212
+      }
+    }
+  ],
+  "swing_voters": 17751,
+  "female_ratio": 47.7,
+  "first_time_voters": 3756,
+  "top_communities": {
+    "राजवंशी": 8053,
+    "ताजपुरिया": 2997,
+    "गनगाई": 2554,
+    "कार्की": 2332,
+    "यादव": 1699,
+    "चौधरी": 1574,
+    "खातुन": 1566,
+    "दास": 1566,
+    "राई": 1122,
+    "केवरत": 1103,
+    "साह": 1032,
+    "धिमाल": 977,
+    "थापा": 955,
+    "ताजपुरीया": 901,
+    "खवास": 886,
+    "मिया": 821,
+    "थारु": 701,
+    "सरदार": 627,
+    "माझी": 569,
+    "सिंह": 555
+  },
+  "age_distribution": {
+    "36-50": 42161,
+    "51-65": 28664,
+    "26-35": 27672,
+    "65+": 20666,
+    "18-25": 10021
+  },
+  "average_age": 46.6,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Kshetri": 149935,
+      "Brahman - Hill": 139834,
+      "Tharu": 62540,
+      "Musalman": 50594,
+      "Rai": 45940,
+      "Yakthung/Limbu": 44529,
+      "Rajbansi": 41899,
+      "Newa: (Newar)": 30098,
+      "Gangai": 29567,
+      "Musahar": 27260,
+      "Tamang": 25154,
+      "Bantar/Sardar": 23103,
+      "Bishwokarma": 20970,
+      "Yadav": 20249,
+      "Kewat": 18984,
+      "Magar": 18463,
+      "Santhal": 17565,
+      "Dhimal": 12612,
+      "Dhanuk": 11161,
+      "Pariyar": 11010,
+      "Khawas": 10982,
+      "Teli": 10550,
+      "Kewarat": 7957,
+      "Tajpuriya": 5124,
+      "Nuniya": 3729,
+      "Amat": 3027,
+      "Mallaha": 2996,
+      "Dusadh/Pasawan/Pasi": 2989,
+      "Rajbhar": 1697,
+      "Sarbaria": 1618,
+      "Oraon/Kudukh": 1432,
+      "Yamphu": 737,
+      "Bantawa": 484
+    },
+    "religion": {
+      "hindu": 930249,
+      "kirat": 75905,
+      "islam": 56461,
+      "bouddha": 46396,
+      "christian": 22587,
+      "prakriti": 9212,
+      "jain": 714,
+      "bon": 247,
+      "bahai": 166,
+      "sikha": 34
+    },
+    "mother_tongue": {
+      "Nepali": 455794,
+      "Maithili": 258659,
+      "Tharu": 74496,
+      "Rajbanshi": 40102,
+      "Angika": 35682,
+      "Yakthung/Limbu": 34925,
+      "Urdu": 30200,
+      "Santhali": 20378,
+      "Tamang": 17581,
+      "Magar Dhut": 14031,
+      "Rai": 13416,
+      "Dhimal": 10766,
+      "Ganagai": 7773,
+      "Bantawa": 7555,
+      "Nepalbhasha (Newari)": 7433,
+      "Bhojpuri": 7308,
+      "Tajpuriya": 6382,
+      "Hindi": 5415,
+      "Oraon/Kudukh": 5301,
+      "Marwadi": 5185,
+      "Magahi": 4831,
+      "Chamling": 4115,
+      "Kewarat": 3266,
+      "Majhi": 2686,
+      "Munda/Mudiyari": 992,
+      "Sampang": 942,
+      "Musalman": 930,
+      "Yamphu/Yamphe": 886,
+      "Yakkha": 259,
+      "Bangla": 255
+    },
+    "literacy": {
+      "read_write": 828055,
+      "read_only": 2134,
+      "cannot_read_write": 224089,
+      "total": 1054368
+    },
+    "marital_status": {
+      "never_married": 299757,
+      "married": 594961,
+      "widow": 48019,
+      "divorced": 1905,
+      "separated": 5885
+    },
+    "total_ethnic_groups": 33,
+    "census_population": 1148156,
+    "census_pop_male": 557512,
+    "census_pop_female": 590644
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 75632,
+    "total_parties": 47,
+    "winner_party": "CPN-ML",
+    "winner_party_np": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+    "winner_votes": 27914,
+    "rsp_votes": 7301,
+    "rsp_vote_share": 9.65,
+    "rsp_rank": 4,
+    "rsp_gap_to_winner": 20613,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 27914,
+        "vote_share": 36.91
+      },
+      {
+        "rank": 2,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 23395,
+        "vote_share": 30.93
+      },
+      {
+        "rank": 3,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 7537,
+        "vote_share": 9.97
+      },
+      {
+        "rank": 4,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 7301,
+        "vote_share": 9.65
+      },
+      {
+        "rank": 5,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 3866,
+        "vote_share": 5.11
+      },
+      {
+        "rank": 6,
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 1181,
+        "vote_share": 1.56
+      },
+      {
+        "rank": 7,
+        "party": "हाम्रो नेपाली पार्टी",
+        "party_abbrev": "HNP",
+        "votes": 977,
+        "vote_share": 1.29
+      },
+      {
+        "rank": 8,
+        "party": "जनमत पार्टी",
+        "party_abbrev": "Janmat",
+        "votes": 658,
+        "vote_share": 0.87
+      },
+      {
+        "rank": 9,
+        "party": "मंगोल नेशनल अर्गनाइजेशन",
+        "party_abbrev": "MNO",
+        "votes": 501,
+        "vote_share": 0.66
+      },
+      {
+        "rank": 10,
+        "party": "लोकतान्त्रिक समाजवादी पार्टी नेपाल",
+        "party_abbrev": "LSP",
+        "votes": 401,
+        "vote_share": 0.53
+      }
+    ]
+  }
+}

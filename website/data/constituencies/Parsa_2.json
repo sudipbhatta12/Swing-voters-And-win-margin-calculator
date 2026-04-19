@@ -1,0 +1,905 @@
+{
+  "province": "Madhesh Province",
+  "district": "Parsa",
+  "constituency": 2,
+  "local_levels": [
+    "पर्सागढी नगरपालिका",
+    "बहुदरमाई नगरपालिका",
+    "वीरगंज महानगरपालिका"
+  ],
+  "rsp_members": {
+    "total": 1157,
+    "members": []
+  },
+  "election_2079": {
+    "margin_absolute": 6006,
+    "margin_pct": 10.82,
+    "winner_party": "NC",
+    "runner_up_party": "JSP",
+    "winner_party_np": "नेपाली काँग्रेस",
+    "runner_up_party_np": "जनता समाजवादी पार्टी, नेपाल",
+    "rsp_candidate": "दिपराज पटेल",
+    "rsp_votes": 971,
+    "rsp_vote_share": 1.75,
+    "rsp_rank": 4,
+    "winner_votes": 28451,
+    "winner_name": "अजय कुमार चौरसिया",
+    "total_valid_votes": 55501,
+    "total_candidates": 11,
+    "runner_up_name": "सुरेन्‍द्र प्रसाद कुर्मी",
+    "runner_up_votes": 22445,
+    "gap_to_winner_abs": 27480,
+    "gap_to_winner_pct": 49.51,
+    "candidates": [
+      {
+        "name": "अजय कुमार चौरसिया",
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 28451,
+        "rank": 1
+      },
+      {
+        "name": "सुरेन्‍द्र प्रसाद कुर्मी",
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 22445,
+        "rank": 2
+      },
+      {
+        "name": "नरेश कुमार साह",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 2741,
+        "rank": 3
+      },
+      {
+        "name": "दिपराज पटेल",
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 971,
+        "rank": 4
+      },
+      {
+        "name": "हरिहर प्रसाद साह(कानु)",
+        "party": "नेपाल लोकतान्त्रिक पार्टी",
+        "party_abbrev": "नेपाल लोकतान्त्रिक पार्टी",
+        "votes": 349,
+        "rank": 5
+      },
+      {
+        "name": "सत्यनारायण प्रसाद",
+        "party": "जनसमाजवादी पार्टी नेपाल",
+        "party_abbrev": "JanaSam",
+        "votes": 240,
+        "rank": 6
+      },
+      {
+        "name": "गणेश राज शाह",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 193,
+        "rank": 7
+      },
+      {
+        "name": "सरोज कुमार साह",
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "नेपाल मजदुर किसान पार्टी",
+        "votes": 40,
+        "rank": 8
+      },
+      {
+        "name": "योगेन्द्र प्रसाद यादव",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 28,
+        "rank": 9
+      },
+      {
+        "name": "उमेश प्रसाद कुर्मी",
+        "party": "नेपाल सद्भावना पार्टी",
+        "party_abbrev": "नेपाल सद्भावना पार्टी",
+        "votes": 26,
+        "rank": 10
+      },
+      {
+        "name": "उमेश बरै",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 17,
+        "rank": 11
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 95117,
+    "estimated_turnout": 54218,
+    "turnout_rate": 0.57,
+    "win_target": 24183,
+    "rsp_base_votes": 971,
+    "swing_pool": 94146,
+    "votes_needed": 23212,
+    "required_capture_rate": 128.9,
+    "difficulty": "uphill",
+    "enp": 2.3,
+    "rsp_2079_votes": 971,
+    "rsp_2079_share": 1.75
+  },
+  "total_voters": 95117,
+  "total_male": 53717,
+  "total_female": 41400,
+  "polling_stations": [
+    {
+      "name": "नेपाल राष्ट्रिय मा.वि. वडेर्वा, मनवा बजार",
+      "municipality": "पर्सागढी नगरपालिका",
+      "ward": "1",
+      "total": 1895,
+      "male": 993,
+      "female": 902,
+      "swing_voters": 241,
+      "first_time": 57,
+      "top_community": {
+        "थारु": 325,
+        "थरुनी": 214,
+        "देवी": 183
+      }
+    },
+    {
+      "name": "हेल्थपोष्ट भवन, वगवाना",
+      "municipality": "पर्सागढी नगरपालिका",
+      "ward": "2",
+      "total": 2312,
+      "male": 1225,
+      "female": 1087,
+      "swing_voters": 219,
+      "first_time": 51,
+      "top_community": {
+        "थारु": 454,
+        "थरुनी": 315,
+        "चौधरी": 192
+      }
+    },
+    {
+      "name": "झवराहा प्रा.वि झवराहा",
+      "municipality": "पर्सागढी नगरपालिका",
+      "ward": "3",
+      "total": 2218,
+      "male": 1178,
+      "female": 1040,
+      "swing_voters": 273,
+      "first_time": 58,
+      "top_community": {
+        "लामा": 169,
+        "माझी": 102,
+        "थारु": 102
+      }
+    },
+    {
+      "name": "श्री जनता मा बि भवन पकडीया बडनिहार",
+      "municipality": "पर्सागढी नगरपालिका",
+      "ward": "3",
+      "total": 2457,
+      "male": 1242,
+      "female": 1215,
+      "swing_voters": 310,
+      "first_time": 72,
+      "top_community": {
+        "चौधरी": 271,
+        "थारु": 182,
+        "तामाङ्ग": 136
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि. हरदासपुर, विरुवागुठी",
+      "municipality": "पर्सागढी नगरपालिका",
+      "ward": "4",
+      "total": 1263,
+      "male": 717,
+      "female": 546,
+      "swing_voters": 136,
+      "first_time": 35,
+      "top_community": {
+        "देवी": 162,
+        "कुर्मी": 149,
+        "धानुक": 113
+      }
+    },
+    {
+      "name": "ने.रा.मा.वि., वरबाछटैली विरुवागुठी",
+      "municipality": "पर्सागढी नगरपालिका",
+      "ward": "4",
+      "total": 2497,
+      "male": 1341,
+      "female": 1156,
+      "swing_voters": 366,
+      "first_time": 90,
+      "top_community": {
+        "खातुन": 309,
+        "देवी": 160,
+        "माझी": 142
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि., पन्चरुखी",
+      "municipality": "पर्सागढी नगरपालिका",
+      "ward": "5",
+      "total": 2107,
+      "male": 1193,
+      "female": 914,
+      "swing_voters": 215,
+      "first_time": 37,
+      "top_community": {
+        "देवी": 376,
+        "भर": 162,
+        "चौधरी": 133
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि., बहुअर्वा",
+      "municipality": "पर्सागढी नगरपालिका",
+      "ward": "5",
+      "total": 1258,
+      "male": 707,
+      "female": 551,
+      "swing_voters": 128,
+      "first_time": 32,
+      "top_community": {
+        "मिया": 240,
+        "खातुन": 234,
+        "भर": 107
+      }
+    },
+    {
+      "name": "बागेश्वरी हेल्थपोष्ट, बागेश्वरी तितरौना",
+      "municipality": "पर्सागढी नगरपालिका",
+      "ward": "6",
+      "total": 1893,
+      "male": 1076,
+      "female": 817,
+      "swing_voters": 218,
+      "first_time": 91,
+      "top_community": {
+        "यादव": 533,
+        "देवी": 260,
+        "अहिर": 139
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि., तिकुलिया",
+      "municipality": "पर्सागढी नगरपालिका",
+      "ward": "7",
+      "total": 2177,
+      "male": 1312,
+      "female": 865,
+      "swing_voters": 252,
+      "first_time": 88,
+      "top_community": {
+        "देवी": 233,
+        "कुर्मी": 198,
+        "यादव": 124
+      }
+    },
+    {
+      "name": "श्री ने.रा.आ.वि., हरपुर",
+      "municipality": "पर्सागढी नगरपालिका",
+      "ward": "8",
+      "total": 2030,
+      "male": 1133,
+      "female": 897,
+      "swing_voters": 268,
+      "first_time": 62,
+      "top_community": {
+        "राम": 306,
+        "देवी": 244,
+        "थारु": 179
+      }
+    },
+    {
+      "name": "श्री ने.रा.प्रा.बि., एकटागा, हरपुर",
+      "municipality": "पर्सागढी नगरपालिका",
+      "ward": "9",
+      "total": 1827,
+      "male": 1035,
+      "female": 792,
+      "swing_voters": 207,
+      "first_time": 62,
+      "top_community": {
+        "यादव": 350,
+        "थारु": 275,
+        "थरुनी": 200
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि., बैरियाविर्ता",
+      "municipality": "बहुदरमाई नगरपालिका",
+      "ward": "2",
+      "total": 2633,
+      "male": 1529,
+      "female": 1104,
+      "swing_voters": 394,
+      "first_time": 121,
+      "top_community": {
+        "देवी": 450,
+        "यादव": 365,
+        "साह": 194
+      }
+    },
+    {
+      "name": "शान्ति श्रीजना ने.रा.प्रा.बि. , बैरियाबिर्ता",
+      "municipality": "बहुदरमाई नगरपालिका",
+      "ward": "2",
+      "total": 1645,
+      "male": 963,
+      "female": 682,
+      "swing_voters": 230,
+      "first_time": 82,
+      "top_community": {
+        "देवी": 293,
+        "पटेल": 224,
+        "कुर्मी": 137
+      }
+    },
+    {
+      "name": "महाविर शाह मा.बि., नगरदाहा",
+      "municipality": "बहुदरमाई नगरपालिका",
+      "ward": "3",
+      "total": 2567,
+      "male": 1490,
+      "female": 1076,
+      "swing_voters": 431,
+      "first_time": 159,
+      "top_community": {
+        "देवी": 326,
+        "साह": 324,
+        "यादव": 223
+      }
+    },
+    {
+      "name": "ने.रा.मा.बि., डकैला वहुअरी, पिडारी",
+      "municipality": "बहुदरमाई नगरपालिका",
+      "ward": "4",
+      "total": 3978,
+      "male": 2399,
+      "female": 1579,
+      "swing_voters": 591,
+      "first_time": 185,
+      "top_community": {
+        "देवी": 560,
+        "यादव": 547,
+        "रौनियार": 354
+      }
+    },
+    {
+      "name": "गम्हरिया गाबिस भवन",
+      "municipality": "बहुदरमाई नगरपालिका",
+      "ward": "6",
+      "total": 2936,
+      "male": 1712,
+      "female": 1224,
+      "swing_voters": 453,
+      "first_time": 129,
+      "top_community": {
+        "देवी": 443,
+        "साह": 241,
+        "कानु": 201
+      }
+    },
+    {
+      "name": "लक्ष्मी नारायण मन्दिर छेउको बगैचा छपकैया",
+      "municipality": "वीरगंज महानगरपालिका",
+      "ward": "1",
+      "total": 5009,
+      "male": 2848,
+      "female": 2161,
+      "swing_voters": 835,
+      "first_time": 252,
+      "top_community": {
+        "देवी": 438,
+        "कानु": 356,
+        "खातुन": 257
+      }
+    },
+    {
+      "name": "कभर्डहल घडिअर्वा",
+      "municipality": "वीरगंज महानगरपालिका",
+      "ward": "10",
+      "total": 3657,
+      "male": 2079,
+      "female": 1577,
+      "swing_voters": 684,
+      "first_time": 220,
+      "top_community": {
+        "कानु": 597,
+        "देवी": 260,
+        "साह": 247
+      }
+    },
+    {
+      "name": "बाल मन्दिर आदर्शनगर",
+      "municipality": "वीरगंज महानगरपालिका",
+      "ward": "10",
+      "total": 3583,
+      "male": 2024,
+      "female": 1559,
+      "swing_voters": 501,
+      "first_time": 135,
+      "top_community": {
+        "अग्रवाल": 440,
+        "देवी": 137,
+        "शर्मा": 121
+      }
+    },
+    {
+      "name": "द्धारदेवी मा.बि., अलौ",
+      "municipality": "वीरगंज महानगरपालिका",
+      "ward": "17",
+      "total": 5386,
+      "male": 3122,
+      "female": 2264,
+      "swing_voters": 880,
+      "first_time": 289,
+      "top_community": {
+        "देवी": 605,
+        "यादव": 420,
+        "खातुन": 397
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि., बिन्दवासिनी",
+      "municipality": "वीरगंज महानगरपालिका",
+      "ward": "19",
+      "total": 1965,
+      "male": 1147,
+      "female": 817,
+      "swing_voters": 307,
+      "first_time": 104,
+      "top_community": {
+        "देवी": 292,
+        "यादव": 173,
+        "कलवार": 125
+      }
+    },
+    {
+      "name": "श्री ने.रा.प्रा.बि., वर्वागोग, बिन्दवासिनी",
+      "municipality": "वीरगंज महानगरपालिका",
+      "ward": "19",
+      "total": 1516,
+      "male": 869,
+      "female": 647,
+      "swing_voters": 230,
+      "first_time": 86,
+      "top_community": {
+        "देवी": 228,
+        "चौरसिया": 222,
+        "यादव": 213
+      }
+    },
+    {
+      "name": "शारदा मा.वि., बहुअरी",
+      "municipality": "वीरगंज महानगरपालिका",
+      "ward": "24",
+      "total": 3668,
+      "male": 2144,
+      "female": 1524,
+      "swing_voters": 638,
+      "first_time": 238,
+      "top_community": {
+        "देवी": 468,
+        "कुर्मी": 440,
+        "पटेल": 368
+      }
+    },
+    {
+      "name": "आधारभूत प्रा.वि., सिर्सिया (वडा प्रहरी का. नजिक)",
+      "municipality": "वीरगंज महानगरपालिका",
+      "ward": "25",
+      "total": 3923,
+      "male": 2240,
+      "female": 1683,
+      "swing_voters": 637,
+      "first_time": 232,
+      "top_community": {
+        "देवी": 651,
+        "कुर्मी": 430,
+        "पटेल": 311
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि., सुगौली विर्ता",
+      "municipality": "वीरगंज महानगरपालिका",
+      "ward": "26",
+      "total": 4052,
+      "male": 2322,
+      "female": 1730,
+      "swing_voters": 630,
+      "first_time": 203,
+      "top_community": {
+        "अंसारी": 559,
+        "खातुन": 521,
+        "देवी": 424
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि., रामपुर जसौली",
+      "municipality": "वीरगंज महानगरपालिका",
+      "ward": "27",
+      "total": 1104,
+      "male": 654,
+      "female": 450,
+      "swing_voters": 156,
+      "first_time": 57,
+      "top_community": {
+        "देवी": 141,
+        "महतो": 69,
+        "खातुन": 64
+      }
+    },
+    {
+      "name": "ब्रहम्दवे ने.रा.प्रा.वि., कुहडी",
+      "municipality": "वीरगंज महानगरपालिका",
+      "ward": "27",
+      "total": 3288,
+      "male": 1881,
+      "female": 1407,
+      "swing_voters": 398,
+      "first_time": 132,
+      "top_community": {
+        "यादव": 583,
+        "देवी": 482,
+        "कुशवाहा": 145
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि. , इनरुवा,बगही",
+      "municipality": "वीरगंज महानगरपालिका",
+      "ward": "28",
+      "total": 1027,
+      "male": 594,
+      "female": 433,
+      "swing_voters": 140,
+      "first_time": 43,
+      "top_community": {
+        "देवी": 203,
+        "कुर्मी": 109,
+        "महतो": 80
+      }
+    },
+    {
+      "name": "श्री म.प.उ.उ.मा.बी., वगही",
+      "municipality": "वीरगंज महानगरपालिका",
+      "ward": "28",
+      "total": 3516,
+      "male": 1946,
+      "female": 1570,
+      "swing_voters": 523,
+      "first_time": 140,
+      "top_community": {
+        "देवी": 713,
+        "कुर्मी": 267,
+        "कुमारी": 167
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि., बसडिल्वा",
+      "municipality": "वीरगंज महानगरपालिका",
+      "ward": "29",
+      "total": 2669,
+      "male": 1479,
+      "female": 1190,
+      "swing_voters": 378,
+      "first_time": 128,
+      "top_community": {
+        "देवी": 490,
+        "धानुक": 226,
+        "थारु": 216
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि., रतनपुर",
+      "municipality": "वीरगंज महानगरपालिका",
+      "ward": "29",
+      "total": 1513,
+      "male": 930,
+      "female": 583,
+      "swing_voters": 259,
+      "first_time": 89,
+      "top_community": {
+        "अंसारी": 432,
+        "खातुन": 399,
+        "मिया": 117
+      }
+    },
+    {
+      "name": "जनजाती विद्यालय",
+      "municipality": "वीरगंज महानगरपालिका",
+      "ward": "3",
+      "total": 1328,
+      "male": 752,
+      "female": 576,
+      "swing_voters": 150,
+      "first_time": 59,
+      "top_community": {
+        "श्रेष्‍ठ": 69,
+        "देवी": 57,
+        "साह": 55
+      }
+    },
+    {
+      "name": "पर्सा मालपोत कार्यालय छपकैया",
+      "municipality": "वीरगंज महानगरपालिका",
+      "ward": "3",
+      "total": 3562,
+      "male": 1942,
+      "female": 1620,
+      "swing_voters": 638,
+      "first_time": 185,
+      "top_community": {
+        "खातुन": 495,
+        "अंसारी": 265,
+        "कर्ण": 150
+      }
+    },
+    {
+      "name": "महाविर धर्मशाला, रेशमकोठी",
+      "municipality": "वीरगंज महानगरपालिका",
+      "ward": "6",
+      "total": 1862,
+      "male": 1006,
+      "female": 856,
+      "swing_voters": 181,
+      "first_time": 53,
+      "top_community": {
+        "अग्रवाल": 263,
+        "शर्मा": 175,
+        "गुप्‍ता": 92
+      }
+    },
+    {
+      "name": "माईस्थान मन्दिर अतिथि सदन",
+      "municipality": "वीरगंज महानगरपालिका",
+      "ward": "6",
+      "total": 1158,
+      "male": 594,
+      "female": 564,
+      "swing_voters": 167,
+      "first_time": 40,
+      "top_community": {
+        "श्रेष्‍ठ": 110,
+        "रौनियार": 67,
+        "गुप्‍ता": 59
+      }
+    },
+    {
+      "name": "राधादेवी मेमोरियल स्कुल मदरसाटोल",
+      "municipality": "वीरगंज महानगरपालिका",
+      "ward": "6",
+      "total": 1413,
+      "male": 746,
+      "female": 667,
+      "swing_voters": 157,
+      "first_time": 53,
+      "top_community": {
+        "रौनियार": 179,
+        "गुप्‍ता": 144,
+        "अग्रवाल": 111
+      }
+    },
+    {
+      "name": "रेलवे मा.बि.",
+      "municipality": "वीरगंज महानगरपालिका",
+      "ward": "9",
+      "total": 2228,
+      "male": 1153,
+      "female": 1075,
+      "swing_voters": 331,
+      "first_time": 103,
+      "top_community": {
+        "रौनियार": 163,
+        "गुप्‍ता": 139,
+        "कलवार": 121
+      }
+    }
+  ],
+  "swing_voters": 13752,
+  "female_ratio": 43.5,
+  "first_time_voters": 4252,
+  "top_communities": {
+    "देवी": 9279,
+    "यादव": 3531,
+    "खातुन": 2676,
+    "थारु": 1733,
+    "कुर्मी": 1730,
+    "अंसारी": 1256,
+    "कानु": 1154,
+    "साह": 1061,
+    "पटेल": 903,
+    "अग्रवाल": 814,
+    "रौनियार": 763,
+    "थरुनी": 729,
+    "चौधरी": 596,
+    "गुप्‍ता": 434,
+    "मिया": 357,
+    "धानुक": 339,
+    "राम": 306,
+    "शर्मा": 296,
+    "भर": 269,
+    "कलवार": 246
+  },
+  "age_distribution": {
+    "36-50": 30664,
+    "51-65": 20915,
+    "26-35": 19716,
+    "65+": 15357,
+    "18-25": 8468
+  },
+  "average_age": 46.5,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Musalman": 111838,
+      "Kurmi": 57367,
+      "Tharu": 44713,
+      "Yadav": 43280,
+      "Kanu": 39551,
+      "Chamar/Harijan/Ram": 33386,
+      "Teli": 27726,
+      "Dusadh/Pasawan/Pasi": 10641,
+      "Dhanuk": 10589,
+      "Bin": 8627,
+      "Sonar": 8348,
+      "Brahman - Tarai": 8240,
+      "Koiri/Kushwaha": 7821,
+      "Tamang": 7518,
+      "Baraee": 6739,
+      "Musahar": 6550,
+      "Nuniya": 5053,
+      "Mallaha": 4497,
+      "Tatma/Tatwa": 3681,
+      "Kshetri": 3188,
+      "Newa: (Newar)": 3181,
+      "Brahman - Hill": 2249,
+      "Chai/Khulaut": 2094,
+      "Gondh/Gond": 1936,
+      "Baniyan": 1511,
+      "Kewat": 1284,
+      "Kumhar": 1219,
+      "Dhobi": 1206,
+      "Oraon/Kudukh": 1016,
+      "Bishwokarma": 755,
+      "Magar": 643,
+      "Majhi": 533,
+      "Gurung": 469,
+      "Pariyar": 316
+    },
+    "religion": {
+      "hindu": 526526,
+      "islam": 116008,
+      "bouddha": 7827,
+      "christian": 754,
+      "sikha": 96,
+      "kirat": 49,
+      "bon": 17,
+      "jain": 7,
+      "prakriti": 6,
+      "bahai": 0
+    },
+    "mother_tongue": {
+      "Bhojpuri": 552824,
+      "Nepali": 30360,
+      "Tharu": 24467,
+      "Urdu": 13512,
+      "Maithili": 7172,
+      "Tamang": 7030,
+      "Hindi": 3246,
+      "Nepalbhasha (Newari)": 2936,
+      "Marwadi": 2514,
+      "Bajjika": 1831,
+      "Oraon/Kudukh": 1410,
+      "Magar Dhut": 511,
+      "Gurung": 272,
+      "Others": 171,
+      "Majhi": 144,
+      "Bote": 93,
+      "Chepang": 58,
+      "Pahari": 58
+    },
+    "literacy": {
+      "read_write": 407161,
+      "read_only": 1721,
+      "cannot_read_write": 180465,
+      "total": 589428
+    },
+    "marital_status": {
+      "never_married": 179256,
+      "married": 318376,
+      "widow": 17855,
+      "divorced": 187,
+      "separated": 435
+    },
+    "total_ethnic_groups": 34,
+    "census_population": 654471,
+    "census_pop_male": 338286,
+    "census_pop_female": 316185
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 55200,
+    "total_parties": 47,
+    "winner_party": "NC",
+    "winner_party_np": "नेपाली काँग्रेस",
+    "winner_votes": 18769,
+    "rsp_votes": 2045,
+    "rsp_vote_share": 3.7,
+    "rsp_rank": 6,
+    "rsp_gap_to_winner": 16724,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 18769,
+        "vote_share": 34.0
+      },
+      {
+        "rank": 2,
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 12269,
+        "vote_share": 22.23
+      },
+      {
+        "rank": 3,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 6533,
+        "vote_share": 11.84
+      },
+      {
+        "rank": 4,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 6147,
+        "vote_share": 11.14
+      },
+      {
+        "rank": 5,
+        "party": "लोकतान्त्रिक समाजवादी पार्टी नेपाल",
+        "party_abbrev": "LSP",
+        "votes": 3855,
+        "vote_share": 6.98
+      },
+      {
+        "rank": 6,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 2045,
+        "vote_share": 3.7
+      },
+      {
+        "rank": 7,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 1175,
+        "vote_share": 2.13
+      },
+      {
+        "rank": 8,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 1155,
+        "vote_share": 2.09
+      },
+      {
+        "rank": 9,
+        "party": "नेपाल संघीय समाजवादी पार्टी",
+        "party_abbrev": "नेपाल संघीय समाजवादी पार्टी",
+        "votes": 875,
+        "vote_share": 1.59
+      },
+      {
+        "rank": 10,
+        "party": "नागरिक उन्मुक्ति पार्टी",
+        "party_abbrev": "NUP",
+        "votes": 611,
+        "vote_share": 1.11
+      }
+    ]
+  }
+}

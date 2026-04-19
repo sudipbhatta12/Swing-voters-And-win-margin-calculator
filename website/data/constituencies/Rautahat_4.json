@@ -1,0 +1,1280 @@
+{
+  "province": "Madhesh Province",
+  "district": "Rautahat",
+  "constituency": 4,
+  "local_levels": [
+    "गढीमाई नगरपालिका",
+    "गरुडा नगरपालिका",
+    "चन्द्रपुर नगरपालिका",
+    "वृन्दावन नगरपालिका"
+  ],
+  "rsp_members": {
+    "total": 1470,
+    "members": []
+  },
+  "election_2079": {
+    "margin_absolute": 7602,
+    "margin_pct": 10.86,
+    "winner_party": "NC",
+    "runner_up_party": "UML",
+    "winner_party_np": "नेपाली काँग्रेस",
+    "runner_up_party_np": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+    "rsp_candidate": "राजनारायण साह",
+    "rsp_votes": 1876,
+    "rsp_vote_share": 2.68,
+    "rsp_rank": 5,
+    "winner_votes": 34161,
+    "winner_name": "देव प्रसाद तिमलसेना",
+    "total_valid_votes": 69970,
+    "total_candidates": 18,
+    "runner_up_name": "उध्दव प्रसाद रेग्मी",
+    "runner_up_votes": 26559,
+    "gap_to_winner_abs": 32285,
+    "gap_to_winner_pct": 46.14,
+    "candidates": [
+      {
+        "name": "देव प्रसाद तिमलसेना",
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 34161,
+        "rank": 1
+      },
+      {
+        "name": "उध्दव प्रसाद रेग्मी",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "party_abbrev": "UML",
+        "votes": 26559,
+        "rank": 2
+      },
+      {
+        "name": "रुपलाल राय यादव",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 2375,
+        "rank": 3
+      },
+      {
+        "name": "अजय कुमार",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 2268,
+        "rank": 4
+      },
+      {
+        "name": "राजनारायण साह",
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 1876,
+        "rank": 5
+      },
+      {
+        "name": "अनवरी खाँ",
+        "party": "नेपाल कम्युनिष्ट पार्टी (मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 950,
+        "rank": 6
+      },
+      {
+        "name": "राजिव बछार",
+        "party": "मौलिक जरोकिलो पार्टी",
+        "party_abbrev": "मौलिक जरोकिलो पार्टी",
+        "votes": 451,
+        "rank": 7
+      },
+      {
+        "name": "प्रदिप विक्रम साह",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 317,
+        "rank": 8
+      },
+      {
+        "name": "विनोद पासवान",
+        "party": "बहुजन शक्ति पार्टी",
+        "party_abbrev": "बहुजन शक्ति पार्टी",
+        "votes": 279,
+        "rank": 9
+      },
+      {
+        "name": "सिकन्दर राय यादव",
+        "party": "नेपाल जनता पार्टी",
+        "party_abbrev": "नेपाल जनता पार्टी",
+        "votes": 211,
+        "rank": 10
+      },
+      {
+        "name": "प्रशु नारायण चौधरी",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 114,
+        "rank": 11
+      },
+      {
+        "name": "कृष्‍ण बहादुर थापा",
+        "party": "आमूल परिवर्तन मसिहा पार्टी नेपाल",
+        "party_abbrev": "आमूल परिवर्तन मसिहा पार्टी नेप",
+        "votes": 107,
+        "rank": 12
+      },
+      {
+        "name": "अनिल कुमार राम",
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "नेपाल मजदुर किसान पार्टी",
+        "votes": 85,
+        "rank": 13
+      },
+      {
+        "name": "हरेन्द्र झा",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 67,
+        "rank": 14
+      },
+      {
+        "name": "अबिरल घिमिरे",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 62,
+        "rank": 15
+      },
+      {
+        "name": "ईश्‍वरी कार्की काफ्ले",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 47,
+        "rank": 16
+      },
+      {
+        "name": "चिरन्जीवी गौतम",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 25,
+        "rank": 17
+      },
+      {
+        "name": "भव नाथ शर्मा घिमिरे",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 16,
+        "rank": 18
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 109256,
+    "estimated_turnout": 62879,
+    "turnout_rate": 0.57,
+    "win_target": 29037,
+    "rsp_base_votes": 1876,
+    "swing_pool": 107380,
+    "votes_needed": 27161,
+    "required_capture_rate": 138.8,
+    "difficulty": "uphill",
+    "enp": 2.6,
+    "rsp_2079_votes": 1876,
+    "rsp_2079_share": 2.68
+  },
+  "total_voters": 109256,
+  "total_male": 58281,
+  "total_female": 50975,
+  "polling_stations": [
+    {
+      "name": "प्रा.बि. हरैयाटोल, समनपुर",
+      "municipality": "गढीमाई नगरपालिका",
+      "ward": "1",
+      "total": 1481,
+      "male": 821,
+      "female": 660,
+      "swing_voters": 173,
+      "first_time": 67,
+      "top_community": {
+        "यादव": 498,
+        "देवी": 270,
+        "राय": 183
+      }
+    },
+    {
+      "name": "शंकर गुदर मा.वि. भवन समनपुर–1",
+      "municipality": "गढीमाई नगरपालिका",
+      "ward": "1",
+      "total": 1800,
+      "male": 1036,
+      "female": 764,
+      "swing_voters": 198,
+      "first_time": 58,
+      "top_community": {
+        "देवी": 320,
+        "साह": 223,
+        "दास": 169
+      }
+    },
+    {
+      "name": "इलाका हेल्थ पोष्ट भवन समनपुर",
+      "municipality": "गढीमाई नगरपालिका",
+      "ward": "2",
+      "total": 1646,
+      "male": 890,
+      "female": 756,
+      "swing_voters": 189,
+      "first_time": 56,
+      "top_community": {
+        "देवी": 256,
+        "खातुन": 232,
+        "महतो": 142
+      }
+    },
+    {
+      "name": "प्रा.वि. भवन, हथि‌औल, समनपुर",
+      "municipality": "गढीमाई नगरपालिका",
+      "ward": "2",
+      "total": 525,
+      "male": 299,
+      "female": 226,
+      "swing_voters": 71,
+      "first_time": 14,
+      "top_community": {
+        "देवी": 135,
+        "दास": 63,
+        "साह": 56
+      }
+    },
+    {
+      "name": "प्रा.बि. भवन लक्ष्मीपुरटोल, गमहरिया पर्सा",
+      "municipality": "गढीमाई नगरपालिका",
+      "ward": "3",
+      "total": 1925,
+      "male": 1083,
+      "female": 842,
+      "swing_voters": 137,
+      "first_time": 54,
+      "top_community": {
+        "खातुन": 365,
+        "देवी": 260,
+        "मिया": 103
+      }
+    },
+    {
+      "name": "स्वास्थ्य चौकी गम्हरिया",
+      "municipality": "गढीमाई नगरपालिका",
+      "ward": "3",
+      "total": 1976,
+      "male": 1099,
+      "female": 877,
+      "swing_voters": 192,
+      "first_time": 61,
+      "top_community": {
+        "खातुन": 487,
+        "नेसा": 115,
+        "अंसारी": 108
+      }
+    },
+    {
+      "name": "गढीमाई प्रा.बि. सुन्दरपुरटोल",
+      "municipality": "गढीमाई नगरपालिका",
+      "ward": "4",
+      "total": 1810,
+      "male": 1032,
+      "female": 778,
+      "swing_voters": 182,
+      "first_time": 71,
+      "top_community": {
+        "देवी": 452,
+        "यादव": 420,
+        "साह": 345
+      }
+    },
+    {
+      "name": "प्रा.बि. भवन पर्साटोल",
+      "municipality": "गढीमाई नगरपालिका",
+      "ward": "4",
+      "total": 1255,
+      "male": 689,
+      "female": 566,
+      "swing_voters": 137,
+      "first_time": 35,
+      "top_community": {
+        "देवी": 383,
+        "पटेल": 173,
+        "राउत": 106
+      }
+    },
+    {
+      "name": "प्रा.बि.भवन, संग्रामपुरटोल",
+      "municipality": "गढीमाई नगरपालिका",
+      "ward": "4",
+      "total": 982,
+      "male": 548,
+      "female": 434,
+      "swing_voters": 87,
+      "first_time": 24,
+      "top_community": {
+        "देवी": 273,
+        "यादव": 226,
+        "चौधरी": 122
+      }
+    },
+    {
+      "name": "आ.वि. भवन बलुवा मदनपुर",
+      "municipality": "गढीमाई नगरपालिका",
+      "ward": "5",
+      "total": 1583,
+      "male": 888,
+      "female": 695,
+      "swing_voters": 183,
+      "first_time": 57,
+      "top_community": {
+        "देवी": 302,
+        "यादव": 230,
+        "साह": 149
+      }
+    },
+    {
+      "name": "प्रा.बि.भवन इनरवाटोल, वरियारपुर",
+      "municipality": "गढीमाई नगरपालिका",
+      "ward": "9",
+      "total": 1178,
+      "male": 661,
+      "female": 517,
+      "swing_voters": 132,
+      "first_time": 44,
+      "top_community": {
+        "देवी": 379,
+        "यादव": 209,
+        "साह": 89
+      }
+    },
+    {
+      "name": "बजार देखि उत्तरमा रहेको स्वास्थ्य चौकी संगै जोडिएको धर्मशाला भवन",
+      "municipality": "गढीमाई नगरपालिका",
+      "ward": "9",
+      "total": 1372,
+      "male": 768,
+      "female": 604,
+      "swing_voters": 126,
+      "first_time": 65,
+      "top_community": {
+        "सहनी": 606,
+        "देवी": 335,
+        "मलाह": 178
+      }
+    },
+    {
+      "name": "मा.बि. गेहडीगुठी",
+      "municipality": "गरुडा नगरपालिका",
+      "ward": "2",
+      "total": 2947,
+      "male": 1650,
+      "female": 1297,
+      "swing_voters": 340,
+      "first_time": 117,
+      "top_community": {
+        "सहनी": 963,
+        "देवी": 649,
+        "यादव": 287
+      }
+    },
+    {
+      "name": "सरस्वती मा.वि. मलाहीटोल",
+      "municipality": "गरुडा नगरपालिका",
+      "ward": "3",
+      "total": 1831,
+      "male": 1035,
+      "female": 796,
+      "swing_voters": 165,
+      "first_time": 69,
+      "top_community": {
+        "सहनी": 1003,
+        "देवी": 499,
+        "कुमारी": 58
+      }
+    },
+    {
+      "name": "मा.वि. गरुडा वैरिया",
+      "municipality": "गरुडा नगरपालिका",
+      "ward": "4",
+      "total": 2566,
+      "male": 1419,
+      "female": 1147,
+      "swing_voters": 375,
+      "first_time": 141,
+      "top_community": {
+        "साह": 548,
+        "देवी": 447,
+        "चौधरी": 154
+      }
+    },
+    {
+      "name": "रामचन्द्र मा.वि. जिंगडिया",
+      "municipality": "गरुडा नगरपालिका",
+      "ward": "8",
+      "total": 1611,
+      "male": 893,
+      "female": 718,
+      "swing_voters": 194,
+      "first_time": 76,
+      "top_community": {
+        "देवी": 295,
+        "साह": 237,
+        "पाल": 98
+      }
+    },
+    {
+      "name": "साबिक गाबिस भवन वसविट्टी जिंगडिया",
+      "municipality": "गरुडा नगरपालिका",
+      "ward": "8",
+      "total": 2206,
+      "male": 1214,
+      "female": 992,
+      "swing_voters": 226,
+      "first_time": 84,
+      "top_community": {
+        "खातुन": 534,
+        "देवी": 162,
+        "आलम": 117
+      }
+    },
+    {
+      "name": "बागमती सिंचाई आयोजनाको साइट अफिस",
+      "municipality": "गरुडा नगरपालिका",
+      "ward": "9",
+      "total": 1580,
+      "male": 873,
+      "female": 707,
+      "swing_voters": 231,
+      "first_time": 57,
+      "top_community": {
+        "सहनी": 370,
+        "देवी": 306,
+        "खातुन": 108
+      }
+    },
+    {
+      "name": "मा.वि. नयाँ गम्हरीया, श्रीपुरटोल",
+      "municipality": "गरुडा नगरपालिका",
+      "ward": "9",
+      "total": 2048,
+      "male": 1100,
+      "female": 948,
+      "swing_voters": 249,
+      "first_time": 77,
+      "top_community": {
+        "देवी": 333,
+        "साह": 205,
+        "दास": 167
+      }
+    },
+    {
+      "name": "आ.वि. भवन मंगलपुर टोल पौराई",
+      "municipality": "चन्द्रपुर नगरपालिका",
+      "ward": "1",
+      "total": 2545,
+      "male": 1262,
+      "female": 1283,
+      "swing_voters": 484,
+      "first_time": 76,
+      "top_community": {
+        "मगर": 169,
+        "सहनी": 165,
+        "लामा": 124
+      }
+    },
+    {
+      "name": "जनता प्रा.बि. भवन व्रम्हस्थान, पौराई",
+      "municipality": "चन्द्रपुर नगरपालिका",
+      "ward": "1",
+      "total": 1513,
+      "male": 763,
+      "female": 750,
+      "swing_voters": 262,
+      "first_time": 34,
+      "top_community": {
+        "मगर": 205,
+        "श्रेष्ठ": 96,
+        "कुश्वार": 53
+      }
+    },
+    {
+      "name": "वाग्मती मा.वि.भवन गोपालकुटी, पौराई",
+      "municipality": "चन्द्रपुर नगरपालिका",
+      "ward": "1",
+      "total": 1516,
+      "male": 723,
+      "female": 793,
+      "swing_voters": 274,
+      "first_time": 40,
+      "top_community": {
+        "मगर": 173,
+        "राना": 78,
+        "लामा": 57
+      }
+    },
+    {
+      "name": "प्रा.बि. बडेडवाटोल डुमरिया (म)",
+      "municipality": "चन्द्रपुर नगरपालिका",
+      "ward": "10",
+      "total": 1316,
+      "male": 673,
+      "female": 643,
+      "swing_voters": 193,
+      "first_time": 59,
+      "top_community": {
+        "चौधरी": 446,
+        "साह": 244,
+        "देवी": 182
+      }
+    },
+    {
+      "name": "राम जानकी मठ बिनुवाटोल",
+      "municipality": "चन्द्रपुर नगरपालिका",
+      "ward": "10",
+      "total": 1351,
+      "male": 714,
+      "female": 637,
+      "swing_voters": 241,
+      "first_time": 48,
+      "top_community": {
+        "चौधरी": 243,
+        "देवी": 166,
+        "दास": 99
+      }
+    },
+    {
+      "name": "श्री कृष्ण मा.वि. बालचनपुरटोल",
+      "municipality": "चन्द्रपुर नगरपालिका",
+      "ward": "10",
+      "total": 2159,
+      "male": 1119,
+      "female": 1040,
+      "swing_voters": 305,
+      "first_time": 62,
+      "top_community": {
+        "चौधरी": 624,
+        "देवी": 439,
+        "साह": 265
+      }
+    },
+    {
+      "name": "आ.वि. असनवाटोल, जुडिवेला",
+      "municipality": "चन्द्रपुर नगरपालिका",
+      "ward": "2",
+      "total": 1781,
+      "male": 893,
+      "female": 888,
+      "swing_voters": 279,
+      "first_time": 47,
+      "top_community": {
+        "चौधरी": 271,
+        "कार्की": 161,
+        "आचार्य": 77
+      }
+    },
+    {
+      "name": "प्रा.बि. फुल्वारीटोल जुडिबेला",
+      "municipality": "चन्द्रपुर नगरपालिका",
+      "ward": "2",
+      "total": 1339,
+      "male": 699,
+      "female": 640,
+      "swing_voters": 266,
+      "first_time": 50,
+      "top_community": {
+        "थिङ": 88,
+        "वाइवा": 68,
+        "मगर": 58
+      }
+    },
+    {
+      "name": "महेन्द्र मा.बि. रैयाटोल, पौराई",
+      "municipality": "चन्द्रपुर नगरपालिका",
+      "ward": "2",
+      "total": 1800,
+      "male": 915,
+      "female": 885,
+      "swing_voters": 305,
+      "first_time": 66,
+      "top_community": {
+        "कुश्वार": 227,
+        "राई": 142,
+        "कार्की": 107
+      }
+    },
+    {
+      "name": "मा.वि. भवन जुडिवेला",
+      "municipality": "चन्द्रपुर नगरपालिका",
+      "ward": "2",
+      "total": 1710,
+      "male": 842,
+      "female": 868,
+      "swing_voters": 259,
+      "first_time": 61,
+      "top_community": {
+        "चौधरी": 407,
+        "कुमर": 130,
+        "देवी": 121
+      }
+    },
+    {
+      "name": "जनशक्ति मा.बि. गैडाटार",
+      "municipality": "चन्द्रपुर नगरपालिका",
+      "ward": "3",
+      "total": 4581,
+      "male": 2414,
+      "female": 2167,
+      "swing_voters": 812,
+      "first_time": 157,
+      "top_community": {
+        "राई": 285,
+        "थोकर": 154,
+        "थिङ": 154
+      }
+    },
+    {
+      "name": "दुर्गा मा.वि. ठाडाटोल",
+      "municipality": "चन्द्रपुर नगरपालिका",
+      "ward": "4",
+      "total": 5435,
+      "male": 2711,
+      "female": 2724,
+      "swing_voters": 904,
+      "first_time": 204,
+      "top_community": {
+        "मगर": 238,
+        "साह": 209,
+        "थापा": 130
+      }
+    },
+    {
+      "name": "अम्बिका प्रा.बि. भवन चन्द्रनिगाहापुर",
+      "municipality": "चन्द्रपुर नगरपालिका",
+      "ward": "5",
+      "total": 1279,
+      "male": 673,
+      "female": 606,
+      "swing_voters": 228,
+      "first_time": 59,
+      "top_community": {
+        "साह": 63,
+        "कोइराला": 57,
+        "देवी": 41
+      }
+    },
+    {
+      "name": "प्रा.बि. रजपैडाटोल",
+      "municipality": "चन्द्रपुर नगरपालिका",
+      "ward": "5",
+      "total": 2715,
+      "male": 1394,
+      "female": 1321,
+      "swing_voters": 452,
+      "first_time": 87,
+      "top_community": {
+        "चौधरी": 209,
+        "राई": 203,
+        "साह": 130
+      }
+    },
+    {
+      "name": "जनज्योती बहुमुखी क्याम्पस",
+      "municipality": "चन्द्रपुर नगरपालिका",
+      "ward": "6",
+      "total": 1834,
+      "male": 918,
+      "female": 916,
+      "swing_voters": 395,
+      "first_time": 92,
+      "top_community": {
+        "राई": 116,
+        "पहरी": 99,
+        "मगर": 65
+      }
+    },
+    {
+      "name": "प्रा.बि. भवन मोथीयाहीटोल चन्द्रनिगाहपुर",
+      "municipality": "चन्द्रपुर नगरपालिका",
+      "ward": "6",
+      "total": 1560,
+      "male": 777,
+      "female": 783,
+      "swing_voters": 263,
+      "first_time": 33,
+      "top_community": {
+        "चौधरी": 707,
+        "देवी": 59,
+        "देबी": 57
+      }
+    },
+    {
+      "name": "प्रा.बि. वेल्डी भवन चन्द्रनिगाहापुर",
+      "municipality": "चन्द्रपुर नगरपालिका",
+      "ward": "6",
+      "total": 1260,
+      "male": 618,
+      "female": 642,
+      "swing_voters": 204,
+      "first_time": 36,
+      "top_community": {
+        "राई": 121,
+        "श्रेष्ठ": 53,
+        "साह": 52
+      }
+    },
+    {
+      "name": "कालिका मा.बि. वनवौहरी",
+      "municipality": "चन्द्रपुर नगरपालिका",
+      "ward": "7",
+      "total": 4146,
+      "male": 2210,
+      "female": 1936,
+      "swing_voters": 556,
+      "first_time": 110,
+      "top_community": {
+        "देवी": 564,
+        "चौधरी": 384,
+        "साह": 219
+      }
+    },
+    {
+      "name": "आ.वि. वसन्तपुरटोल",
+      "municipality": "चन्द्रपुर नगरपालिका",
+      "ward": "8",
+      "total": 2467,
+      "male": 1210,
+      "female": 1257,
+      "swing_voters": 312,
+      "first_time": 53,
+      "top_community": {
+        "चौधरी": 693,
+        "देवी": 178,
+        "थापा": 168
+      }
+    },
+    {
+      "name": "प्रा.बि. हात्तिसारटोल",
+      "municipality": "चन्द्रपुर नगरपालिका",
+      "ward": "8",
+      "total": 680,
+      "male": 352,
+      "female": 328,
+      "swing_voters": 86,
+      "first_time": 18,
+      "top_community": {
+        "चौधरी": 167,
+        "माझी": 49,
+        "देवी": 41
+      }
+    },
+    {
+      "name": "शुवलाल मा.वि. सन्तपुर(म)",
+      "municipality": "चन्द्रपुर नगरपालिका",
+      "ward": "8",
+      "total": 3013,
+      "male": 1524,
+      "female": 1489,
+      "swing_voters": 517,
+      "first_time": 104,
+      "top_community": {
+        "चौधरी": 840,
+        "देवी": 190,
+        "गौतम": 113
+      }
+    },
+    {
+      "name": "जनजागृती मा.वि. सिन्धुरेधारी डुमरिया (म)",
+      "municipality": "चन्द्रपुर नगरपालिका",
+      "ward": "9",
+      "total": 2499,
+      "male": 1250,
+      "female": 1249,
+      "swing_voters": 369,
+      "first_time": 66,
+      "top_community": {
+        "चौधरी": 197,
+        "राई": 115,
+        "सापकोटा": 104
+      }
+    },
+    {
+      "name": "पन्च आ.वि. चेतनगर डुमरिया (म)",
+      "municipality": "चन्द्रपुर नगरपालिका",
+      "ward": "9",
+      "total": 1451,
+      "male": 752,
+      "female": 699,
+      "swing_voters": 230,
+      "first_time": 47,
+      "top_community": {
+        "चौधरी": 245,
+        "महरा": 126,
+        "देवी": 122
+      }
+    },
+    {
+      "name": "मा.बि. भवन डुमरिया",
+      "municipality": "चन्द्रपुर नगरपालिका",
+      "ward": "9",
+      "total": 966,
+      "male": 478,
+      "female": 488,
+      "swing_voters": 198,
+      "first_time": 40,
+      "top_community": {
+        "चौधरी": 281,
+        "देवी": 132,
+        "साह": 61
+      }
+    },
+    {
+      "name": "प्रा.बि. भवन रमौली वैरीया",
+      "municipality": "वृन्दावन नगरपालिका",
+      "ward": "1",
+      "total": 1562,
+      "male": 879,
+      "female": 683,
+      "swing_voters": 216,
+      "first_time": 44,
+      "top_community": {
+        "सहनी": 484,
+        "देवी": 404,
+        "चौधरी": 93
+      }
+    },
+    {
+      "name": "प्रा.बि.भवन वृन्दावनखोर, विश्रामपुर",
+      "municipality": "वृन्दावन नगरपालिका",
+      "ward": "1",
+      "total": 1423,
+      "male": 786,
+      "female": 637,
+      "swing_voters": 212,
+      "first_time": 62,
+      "top_community": {
+        "देवी": 302,
+        "पटेल": 252,
+        "राउत": 224
+      }
+    },
+    {
+      "name": "हनुमान प्रा.वि. बैराथपुर",
+      "municipality": "वृन्दावन नगरपालिका",
+      "ward": "1",
+      "total": 1526,
+      "male": 849,
+      "female": 677,
+      "swing_voters": 204,
+      "first_time": 55,
+      "top_community": {
+        "देवी": 425,
+        "पटेल": 164,
+        "यादव": 102
+      }
+    },
+    {
+      "name": "नेपाल युवा क्लब, विश्रामपुर",
+      "municipality": "वृन्दावन नगरपालिका",
+      "ward": "2",
+      "total": 1290,
+      "male": 712,
+      "female": 578,
+      "swing_voters": 160,
+      "first_time": 39,
+      "top_community": {
+        "देवी": 246,
+        "साह": 215,
+        "खातुन": 167
+      }
+    },
+    {
+      "name": "प्रा.बि.भवन धनगढी विश्रामपुर",
+      "municipality": "वृन्दावन नगरपालिका",
+      "ward": "2",
+      "total": 1409,
+      "male": 777,
+      "female": 632,
+      "swing_voters": 150,
+      "first_time": 35,
+      "top_community": {
+        "देवी": 422,
+        "राउत": 139,
+        "पटेल": 115
+      }
+    },
+    {
+      "name": "नेपाल मा.वि. भवन बिश्रामपुर",
+      "municipality": "वृन्दावन नगरपालिका",
+      "ward": "3",
+      "total": 1680,
+      "male": 956,
+      "female": 724,
+      "swing_voters": 231,
+      "first_time": 57,
+      "top_community": {
+        "देवी": 336,
+        "यादव": 223,
+        "साह": 105
+      }
+    },
+    {
+      "name": "प्राथमिक विद्यालय भवन मठबजार विश्रामपुर",
+      "municipality": "वृन्दावन नगरपालिका",
+      "ward": "3",
+      "total": 1300,
+      "male": 716,
+      "female": 584,
+      "swing_voters": 205,
+      "first_time": 60,
+      "top_community": {
+        "देवी": 281,
+        "यादव": 228,
+        "कुर्मी": 108
+      }
+    },
+    {
+      "name": "मा.वि. भवन हर्दिया पल्टुवा",
+      "municipality": "वृन्दावन नगरपालिका",
+      "ward": "4",
+      "total": 2935,
+      "male": 1632,
+      "female": 1303,
+      "swing_voters": 433,
+      "first_time": 101,
+      "top_community": {
+        "यादव": 824,
+        "देवी": 635,
+        "यादब": 295
+      }
+    },
+    {
+      "name": "प्रा.बि. भवन नरकटियाटोल",
+      "municipality": "वृन्दावन नगरपालिका",
+      "ward": "5",
+      "total": 993,
+      "male": 563,
+      "female": 430,
+      "swing_voters": 175,
+      "first_time": 42,
+      "top_community": {
+        "दास": 101,
+        "देवी": 97,
+        "साह": 83
+      }
+    },
+    {
+      "name": "दलित प्रा.वि. सखुअवाधमौरा",
+      "municipality": "वृन्दावन नगरपालिका",
+      "ward": "6",
+      "total": 980,
+      "male": 542,
+      "female": 438,
+      "swing_voters": 118,
+      "first_time": 36,
+      "top_community": {
+        "देवी": 263,
+        "तत्मा": 74,
+        "दास": 70
+      }
+    },
+    {
+      "name": "प्रा.बि. चमनपुरटोल",
+      "municipality": "वृन्दावन नगरपालिका",
+      "ward": "6",
+      "total": 1431,
+      "male": 801,
+      "female": 630,
+      "swing_voters": 210,
+      "first_time": 41,
+      "top_community": {
+        "खातुन": 426,
+        "कवारी": 100,
+        "नेसा": 74
+      }
+    },
+    {
+      "name": "बतहु मा.वि. हर्षाहाटोल",
+      "municipality": "वृन्दावन नगरपालिका",
+      "ward": "6",
+      "total": 1240,
+      "male": 709,
+      "female": 531,
+      "swing_voters": 202,
+      "first_time": 42,
+      "top_community": {
+        "देवी": 324,
+        "पटेल": 207,
+        "कुर्मी": 91
+      }
+    },
+    {
+      "name": "रुपा नेपाली पाल मा.वि. भवन",
+      "municipality": "वृन्दावन नगरपालिका",
+      "ward": "7",
+      "total": 1761,
+      "male": 925,
+      "female": 836,
+      "swing_voters": 233,
+      "first_time": 77,
+      "top_community": {
+        "खातुन": 390,
+        "देवी": 172,
+        "मंसुर": 143
+      }
+    },
+    {
+      "name": "साबिक गाविस भवन, सखुअवा धमौरा",
+      "municipality": "वृन्दावन नगरपालिका",
+      "ward": "7",
+      "total": 1695,
+      "male": 894,
+      "female": 801,
+      "swing_voters": 220,
+      "first_time": 46,
+      "top_community": {
+        "चौधरी": 378,
+        "देवी": 363,
+        "पंडित": 101
+      }
+    },
+    {
+      "name": "मा.बि. वरगजवा, वरगजवाटोल",
+      "municipality": "वृन्दावन नगरपालिका",
+      "ward": "8",
+      "total": 1560,
+      "male": 863,
+      "female": 697,
+      "swing_voters": 228,
+      "first_time": 47,
+      "top_community": {
+        "देवी": 362,
+        "साह": 193,
+        "यादव": 126
+      }
+    },
+    {
+      "name": "रामजानकी मठ, आकर पाथरटोल",
+      "municipality": "वृन्दावन नगरपालिका",
+      "ward": "8",
+      "total": 719,
+      "male": 404,
+      "female": 315,
+      "swing_voters": 112,
+      "first_time": 31,
+      "top_community": {
+        "देवी": 177,
+        "साह": 71,
+        "राउत": 57
+      }
+    },
+    {
+      "name": "मदर्शा भुसहाटोल",
+      "municipality": "वृन्दावन नगरपालिका",
+      "ward": "9",
+      "total": 2514,
+      "male": 1391,
+      "female": 1123,
+      "swing_voters": 451,
+      "first_time": 131,
+      "top_community": {
+        "खातुन": 554,
+        "आलम": 184,
+        "नेसा": 142
+      }
+    }
+  ],
+  "swing_voters": 15741,
+  "female_ratio": 46.7,
+  "first_time_voters": 3822,
+  "top_communities": {
+    "देवी": 13100,
+    "चौधरी": 6461,
+    "साह": 3762,
+    "सहनी": 3591,
+    "यादव": 3373,
+    "खातुन": 3263,
+    "राई": 982,
+    "पटेल": 911,
+    "मगर": 908,
+    "दास": 669,
+    "राउत": 526,
+    "नेसा": 331,
+    "आलम": 301,
+    "थापा": 298,
+    "यादब": 295,
+    "कुश्वार": 280,
+    "कार्की": 268,
+    "थिङ": 242,
+    "कुर्मी": 199,
+    "राय": 183
+  },
+  "age_distribution": {
+    "36-50": 34221,
+    "26-35": 27266,
+    "51-65": 21538,
+    "65+": 15115,
+    "18-25": 11116
+  },
+  "average_age": 44.7,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Musalman": 180720,
+      "Yadav": 100739,
+      "Teli": 46129,
+      "Kurmi": 45610,
+      "Kanu": 34449,
+      "Tharu": 31644,
+      "Chamar/Harijan/Ram": 31178,
+      "Kalwar": 19443,
+      "Mallaha": 19257,
+      "Dusadh/Pasawan/Pasi": 18601,
+      "Koiri/Kushwaha": 15080,
+      "Tatma/Tatwa": 12789,
+      "Tamang": 11381,
+      "Brahman - Hill": 8328,
+      "Lohar": 7716,
+      "Bin": 6890,
+      "Dhobi": 6721,
+      "Kshetri": 6564,
+      "Kumhar": 6523,
+      "Brahman - Tarai": 5259,
+      "Nuniya": 4864,
+      "Magar": 4070,
+      "Sonar": 3201,
+      "Rajput": 2713,
+      "Musahar": 2660,
+      "Majhi": 2518,
+      "Rai": 2048,
+      "Baniyan": 1632,
+      "Sundi": 1576
+    },
+    "religion": {
+      "hindu": 615894,
+      "islam": 183277,
+      "bouddha": 12238,
+      "christian": 1629,
+      "kirat": 192,
+      "prakriti": 25,
+      "bon": 11,
+      "sikha": 2,
+      "jain": 1,
+      "bahai": 0
+    },
+    "mother_tongue": {
+      "Bajjika": 589216,
+      "Urdu": 80815,
+      "Nepali": 33119,
+      "Maithili": 30957,
+      "Tharu": 29727,
+      "Bhojpuri": 26684,
+      "Tamang": 11441,
+      "Magar Dhut": 2822,
+      "Rai": 1666,
+      "Musalman": 733,
+      "Majhi": 644,
+      "Hindi": 594,
+      "Khash": 282,
+      "Others": 251,
+      "Nepalbhasha (Newari)": 172,
+      "Magahi": 78,
+      "Avadhi": 30,
+      "Sanskrit": 17
+    },
+    "literacy": {
+      "read_write": 413343,
+      "read_only": 2387,
+      "cannot_read_write": 300155,
+      "total": 715912
+    },
+    "marital_status": {
+      "never_married": 210733,
+      "married": 378247,
+      "widow": 22079,
+      "divorced": 182,
+      "separated": 607
+    },
+    "total_ethnic_groups": 29,
+    "census_population": 813573,
+    "census_pop_male": 408403,
+    "census_pop_female": 405170
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 70341,
+    "total_parties": 47,
+    "winner_party": "NC",
+    "winner_party_np": "नेपाली काँग्रेस",
+    "winner_votes": 14218,
+    "rsp_votes": 5707,
+    "rsp_vote_share": 8.11,
+    "rsp_rank": 6,
+    "rsp_gap_to_winner": 8511,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 14218,
+        "vote_share": 20.21
+      },
+      {
+        "rank": 2,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 11231,
+        "vote_share": 15.97
+      },
+      {
+        "rank": 3,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 9319,
+        "vote_share": 13.25
+      },
+      {
+        "rank": 4,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 9179,
+        "vote_share": 13.05
+      },
+      {
+        "rank": 5,
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 6208,
+        "vote_share": 8.83
+      },
+      {
+        "rank": 6,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 5707,
+        "vote_share": 8.11
+      },
+      {
+        "rank": 7,
+        "party": "जनमत पार्टी",
+        "party_abbrev": "Janmat",
+        "votes": 3465,
+        "vote_share": 4.93
+      },
+      {
+        "rank": 8,
+        "party": "नागरिक उन्मुक्ति पार्टी",
+        "party_abbrev": "NUP",
+        "votes": 3303,
+        "vote_share": 4.7
+      },
+      {
+        "rank": 9,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 1855,
+        "vote_share": 2.64
+      },
+      {
+        "rank": 10,
+        "party": "नेपाल संघीय समाजवादी पार्टी",
+        "party_abbrev": "नेपाल संघीय समाजवादी पार्टी",
+        "votes": 1777,
+        "vote_share": 2.53
+      }
+    ]
+  }
+}

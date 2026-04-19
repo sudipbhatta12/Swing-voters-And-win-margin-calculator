@@ -1,0 +1,1271 @@
+{
+  "province": "Karnali Province",
+  "district": "Mugu",
+  "constituency": 1,
+  "local_levels": [
+    "खत्याड गाउँपालिका",
+    "छायाँनाथ रारा नगरपालिका",
+    "मुगूम कार्मारोङ गाउँपालिका",
+    "सोरु गाउँपालिका"
+  ],
+  "rsp_members": {
+    "total": 218,
+    "members": []
+  },
+  "election_2079": {
+    "margin_absolute": 3996,
+    "margin_pct": 15.48,
+    "winner_party": "NC",
+    "runner_up_party": "UML",
+    "winner_party_np": "नेपाली काँग्रेस",
+    "runner_up_party_np": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+    "rsp_votes": 0,
+    "rsp_vote_share": 0,
+    "rsp_rank": 0,
+    "rsp_candidate": "",
+    "winner_votes": 14706,
+    "winner_name": "ऐन बहादुर शाही ठकुरी",
+    "total_valid_votes": 25820,
+    "total_candidates": 5,
+    "runner_up_name": "राज बहादुर कार्की",
+    "runner_up_votes": 10710,
+    "gap_to_winner_abs": 0,
+    "gap_to_winner_pct": 0,
+    "candidates": [
+      {
+        "name": "ऐन बहादुर शाही ठकुरी",
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 14706,
+        "rank": 1
+      },
+      {
+        "name": "राज बहादुर कार्की",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "party_abbrev": "UML",
+        "votes": 10710,
+        "rank": 2
+      },
+      {
+        "name": "राज बहादुर मल्ल",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 299,
+        "rank": 3
+      },
+      {
+        "name": "कृष्‍ण बहादुर सेजुवाल",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 67,
+        "rank": 4
+      },
+      {
+        "name": "भीम चन्द्र हमाल",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 38,
+        "rank": 5
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 36031,
+    "estimated_turnout": 23780,
+    "turnout_rate": 0.66,
+    "win_target": 12500,
+    "rsp_base_votes": 0,
+    "swing_pool": 9395,
+    "votes_needed": 12500,
+    "required_capture_rate": 133.0,
+    "difficulty": "uphill",
+    "enp": 2.0,
+    "rsp_2079_votes": 0,
+    "rsp_2079_share": 0
+  },
+  "total_voters": 36031,
+  "total_male": 18598,
+  "total_female": 17433,
+  "polling_stations": [
+    {
+      "name": "श्री नेपाल राष्ट्रिय आ.वि., कर्मासी",
+      "municipality": "खत्याड गाउँपालिका",
+      "ward": "1",
+      "total": 489,
+      "male": 256,
+      "female": 233,
+      "swing_voters": 96,
+      "first_time": 23,
+      "top_community": {
+        "बुढा": 349,
+        "टमटा": 92,
+        "वुढा": 9
+      }
+    },
+    {
+      "name": "श्री नेपाल राष्ट्रिय आ.वि., डुमाना",
+      "municipality": "खत्याड गाउँपालिका",
+      "ward": "10",
+      "total": 186,
+      "male": 101,
+      "female": 85,
+      "swing_voters": 38,
+      "first_time": 15,
+      "top_community": {
+        "रोकाया": 92,
+        "रावल": 82,
+        "शाही": 8
+      }
+    },
+    {
+      "name": "श्री नेपाल राष्ट्रिय आधारभुत विद्यालय, विना",
+      "municipality": "खत्याड गाउँपालिका",
+      "ward": "10",
+      "total": 125,
+      "male": 66,
+      "female": 59,
+      "swing_voters": 19,
+      "first_time": 2,
+      "top_community": {
+        "शाही": 119,
+        "मल्ल": 3,
+        "सिंङ": 1
+      }
+    },
+    {
+      "name": "श्री महादेब मा.बि. ह्याङलु",
+      "municipality": "खत्याड गाउँपालिका",
+      "ward": "10",
+      "total": 505,
+      "male": 269,
+      "female": 236,
+      "swing_voters": 86,
+      "first_time": 18,
+      "top_community": {
+        "रोकाया": 140,
+        "बुढा": 121,
+        "चँदारा": 34
+      }
+    },
+    {
+      "name": "श्री महादेब मष्टा मा.वि. रातापानी",
+      "municipality": "खत्याड गाउँपालिका",
+      "ward": "11",
+      "total": 818,
+      "male": 421,
+      "female": 397,
+      "swing_voters": 158,
+      "first_time": 46,
+      "top_community": {
+        "कार्की": 504,
+        "रावत": 115,
+        "तिरुवा": 40
+      }
+    },
+    {
+      "name": "श्री सरस्वती मा.बि. रिखियाँ",
+      "municipality": "खत्याड गाउँपालिका",
+      "ward": "11",
+      "total": 412,
+      "male": 238,
+      "female": 174,
+      "swing_voters": 82,
+      "first_time": 16,
+      "top_community": {
+        "शाही": 335,
+        "मल्ल": 60,
+        "(शाही)": 5
+      }
+    },
+    {
+      "name": "श्री जनजागरण माध्यमिक विद्यालय, जाम",
+      "municipality": "खत्याड गाउँपालिका",
+      "ward": "2",
+      "total": 990,
+      "male": 531,
+      "female": 459,
+      "swing_voters": 213,
+      "first_time": 64,
+      "top_community": {
+        "मल्ल": 146,
+        "बुढा": 138,
+        "भियाल": 119
+      }
+    },
+    {
+      "name": "श्री कालिका मा.वि., बुगा",
+      "municipality": "खत्याड गाउँपालिका",
+      "ward": "3",
+      "total": 820,
+      "male": 447,
+      "female": 373,
+      "swing_voters": 165,
+      "first_time": 56,
+      "top_community": {
+        "शाही": 251,
+        "रोकाया": 167,
+        "टमटा": 110
+      }
+    },
+    {
+      "name": "श्री बालज्योती आ.वि., बरातु",
+      "municipality": "खत्याड गाउँपालिका",
+      "ward": "3",
+      "total": 312,
+      "male": 162,
+      "female": 150,
+      "swing_voters": 57,
+      "first_time": 6,
+      "top_community": {
+        "बाँनिया": 111,
+        "बानिया": 60,
+        "बानियाँ": 36
+      }
+    },
+    {
+      "name": "श्री नेपाल राष्ट्रिय आ.वि., जिउका",
+      "municipality": "खत्याड गाउँपालिका",
+      "ward": "4",
+      "total": 489,
+      "male": 272,
+      "female": 217,
+      "swing_voters": 75,
+      "first_time": 19,
+      "top_community": {
+        "रावल": 125,
+        "रोकाया": 117,
+        "सार्की": 82
+      }
+    },
+    {
+      "name": "श्री ४ वडा कार्यालय, चिमाढुङ्ग्री",
+      "municipality": "खत्याड गाउँपालिका",
+      "ward": "4",
+      "total": 606,
+      "male": 330,
+      "female": 276,
+      "swing_voters": 106,
+      "first_time": 27,
+      "top_community": {
+        "थापा": 520,
+        "रावत": 40,
+        "रोकाया": 19
+      }
+    },
+    {
+      "name": "श्री बाल शिक्षा मा.बि. चिन्तु",
+      "municipality": "खत्याड गाउँपालिका",
+      "ward": "5",
+      "total": 483,
+      "male": 262,
+      "female": 221,
+      "swing_voters": 55,
+      "first_time": 6,
+      "top_community": {
+        "रोकाया": 274,
+        "चौलागाई": 63,
+        "वि.क.": 35
+      }
+    },
+    {
+      "name": "श्री ५ नं. वडा कार्यालय, खमाले",
+      "municipality": "खत्याड गाउँपालिका",
+      "ward": "5",
+      "total": 574,
+      "male": 311,
+      "female": 263,
+      "swing_voters": 89,
+      "first_time": 23,
+      "top_community": {
+        "बुढा": 516,
+        "वुढा": 15,
+        "रोकाया": 11
+      }
+    },
+    {
+      "name": "श्री भगवती आ.वि., लाम्रु",
+      "municipality": "खत्याड गाउँपालिका",
+      "ward": "6",
+      "total": 825,
+      "male": 429,
+      "female": 396,
+      "swing_voters": 157,
+      "first_time": 55,
+      "top_community": {
+        "शाही": 289,
+        "रावल": 194,
+        "बुढथापा": 124
+      }
+    },
+    {
+      "name": "श्री लोकप्रिय मा.वि.,गम्था",
+      "municipality": "खत्याड गाउँपालिका",
+      "ward": "7",
+      "total": 942,
+      "male": 485,
+      "female": 457,
+      "swing_voters": 173,
+      "first_time": 48,
+      "top_community": {
+        "डाँगर": 155,
+        "जैसी": 150,
+        "रावत": 102
+      }
+    },
+    {
+      "name": "श्री सरस्वती आ.वि., आम",
+      "municipality": "खत्याड गाउँपालिका",
+      "ward": "8",
+      "total": 515,
+      "male": 271,
+      "female": 244,
+      "swing_voters": 160,
+      "first_time": 46,
+      "top_community": {
+        "रावत": 193,
+        "कार्की": 137,
+        "थापा": 36
+      }
+    },
+    {
+      "name": "श्री सर्वोदय माध्यमिक विद्यालय, सुकाढिक",
+      "municipality": "खत्याड गाउँपालिका",
+      "ward": "8",
+      "total": 595,
+      "male": 308,
+      "female": 287,
+      "swing_voters": 99,
+      "first_time": 31,
+      "top_community": {
+        "कार्की": 121,
+        "ढोली": 48,
+        "खत्री": 40
+      }
+    },
+    {
+      "name": "श्री नेपाल राष्ट्रिय आ.वि., जमिर, कर्खा",
+      "municipality": "खत्याड गाउँपालिका",
+      "ward": "9",
+      "total": 428,
+      "male": 237,
+      "female": 191,
+      "swing_voters": 84,
+      "first_time": 19,
+      "top_community": {
+        "भण्डारी": 182,
+        "डाँगर": 83,
+        "तिवारी": 58
+      }
+    },
+    {
+      "name": "श्री शिव आ.वि., डाँडाकोट",
+      "municipality": "खत्याड गाउँपालिका",
+      "ward": "9",
+      "total": 755,
+      "male": 412,
+      "female": 343,
+      "swing_voters": 159,
+      "first_time": 32,
+      "top_community": {
+        "कार्की": 185,
+        "शाही": 175,
+        "लावड": 109
+      }
+    },
+    {
+      "name": "श्री नेपाल राष्ट्रिय मिन आधारभुत विद्यालय, भारेकोट",
+      "municipality": "छायाँनाथ रारा नगरपालिका",
+      "ward": "1",
+      "total": 1072,
+      "male": 513,
+      "female": 559,
+      "swing_voters": 280,
+      "first_time": 79,
+      "top_community": {
+        "मल्ल": 636,
+        "नेपाली": 141,
+        "शाही": 116
+      }
+    },
+    {
+      "name": "श्री आधारभुत विद्यालय, कोट",
+      "municipality": "छायाँनाथ रारा नगरपालिका",
+      "ward": "10",
+      "total": 597,
+      "male": 310,
+      "female": 287,
+      "swing_voters": 113,
+      "first_time": 27,
+      "top_community": {
+        "सेजुवाल": 295,
+        "बुढा": 109,
+        "कार्की": 42
+      }
+    },
+    {
+      "name": "श्री डिलाले आधारभूत विद्यालय झाकोट",
+      "municipality": "छायाँनाथ रारा नगरपालिका",
+      "ward": "10",
+      "total": 590,
+      "male": 287,
+      "female": 303,
+      "swing_voters": 136,
+      "first_time": 32,
+      "top_community": {
+        "बढुवाल": 103,
+        "बुढा": 85,
+        "नेपाली": 73
+      }
+    },
+    {
+      "name": "श्री प्रभात मा.वि. रोवा",
+      "municipality": "छायाँनाथ रारा नगरपालिका",
+      "ward": "11",
+      "total": 618,
+      "male": 319,
+      "female": 299,
+      "swing_voters": 137,
+      "first_time": 38,
+      "top_community": {
+        "बुढा": 200,
+        "कुमाई": 132,
+        "सावत": 48
+      }
+    },
+    {
+      "name": "श्री इलाका स्वास्थ्य चौकी, ढुङ्गेधारा",
+      "municipality": "छायाँनाथ रारा नगरपालिका",
+      "ward": "12",
+      "total": 687,
+      "male": 354,
+      "female": 333,
+      "swing_voters": 139,
+      "first_time": 40,
+      "top_community": {
+        "कामी": 107,
+        "ऐडी": 106,
+        "रोकाया": 82
+      }
+    },
+    {
+      "name": "श्री नेपाल राष्ट्रिय आ.वि. सोभा",
+      "municipality": "छायाँनाथ रारा नगरपालिका",
+      "ward": "12",
+      "total": 388,
+      "male": 199,
+      "female": 189,
+      "swing_voters": 91,
+      "first_time": 28,
+      "top_community": {
+        "बुढा": 244,
+        "सावत": 109,
+        "साँवत": 6
+      }
+    },
+    {
+      "name": "श्री मष्टा मा.वि. थार्प",
+      "municipality": "छायाँनाथ रारा नगरपालिका",
+      "ward": "13",
+      "total": 664,
+      "male": 352,
+      "female": 312,
+      "swing_voters": 121,
+      "first_time": 33,
+      "top_community": {
+        "बोहोरा": 243,
+        "रोकाया": 126,
+        "बढुवाल": 68
+      }
+    },
+    {
+      "name": "श्री मालिका आ.वि., रुगा",
+      "municipality": "छायाँनाथ रारा नगरपालिका",
+      "ward": "13",
+      "total": 776,
+      "male": 364,
+      "female": 412,
+      "swing_voters": 150,
+      "first_time": 28,
+      "top_community": {
+        "लावड": 196,
+        "कामी": 164,
+        "खड्का": 115
+      }
+    },
+    {
+      "name": "श्री गुरूदेव आ.वि., सुम्ली",
+      "municipality": "छायाँनाथ रारा नगरपालिका",
+      "ward": "14",
+      "total": 155,
+      "male": 84,
+      "female": 71,
+      "swing_voters": 35,
+      "first_time": 13,
+      "top_community": {
+        "भण्डारी": 52,
+        "नेपाली": 27,
+        "कार्की": 21
+      }
+    },
+    {
+      "name": "श्री हिमोदय माध्यमिक विद्यालय, नाफा, बाम",
+      "municipality": "छायाँनाथ रारा नगरपालिका",
+      "ward": "14",
+      "total": 893,
+      "male": 462,
+      "female": 431,
+      "swing_voters": 168,
+      "first_time": 33,
+      "top_community": {
+        "बुढा": 409,
+        "बढुवाल": 402,
+        "खड्का": 17
+      }
+    },
+    {
+      "name": "श्री नेपाल विद्युत प्राधिकरण, गमगाड वितरण केन्द्रको कार्यालय, गमगढी",
+      "municipality": "छायाँनाथ रारा नगरपालिका",
+      "ward": "2",
+      "total": 573,
+      "male": 288,
+      "female": 285,
+      "swing_voters": 124,
+      "first_time": 29,
+      "top_community": {
+        "तिरुवा": 120,
+        "चौलागाई": 85,
+        "बुढा": 65
+      }
+    },
+    {
+      "name": "श्री छायाँक्षेत्र आ. वि., तलितुम",
+      "municipality": "छायाँनाथ रारा नगरपालिका",
+      "ward": "3",
+      "total": 511,
+      "male": 256,
+      "female": 255,
+      "swing_voters": 86,
+      "first_time": 33,
+      "top_community": {
+        "रावल": 188,
+        "कामी": 113,
+        "कार्की": 45
+      }
+    },
+    {
+      "name": "श्री हिमालय आ.वि., परटाटी",
+      "municipality": "छायाँनाथ रारा नगरपालिका",
+      "ward": "3",
+      "total": 344,
+      "male": 173,
+      "female": 171,
+      "swing_voters": 79,
+      "first_time": 22,
+      "top_community": {
+        "खड्का": 182,
+        "रोकाया": 51,
+        "कामी": 46
+      }
+    },
+    {
+      "name": "श्री मालिका आधारभुत विद्यालय, सेतीवाडा",
+      "municipality": "छायाँनाथ रारा नगरपालिका",
+      "ward": "4",
+      "total": 1171,
+      "male": 586,
+      "female": 585,
+      "swing_voters": 288,
+      "first_time": 72,
+      "top_community": {
+        "भाम": 452,
+        "रावल": 221,
+        "रोकाया": 94
+      }
+    },
+    {
+      "name": "श्री नेपाल राष्ट्रिय आ.वि., कार्किबाडा",
+      "municipality": "छायाँनाथ रारा नगरपालिका",
+      "ward": "5",
+      "total": 1242,
+      "male": 610,
+      "female": 632,
+      "swing_voters": 253,
+      "first_time": 57,
+      "top_community": {
+        "कामी": 317,
+        "कार्की": 238,
+        "बुढा": 156
+      }
+    },
+    {
+      "name": "श्री दुधे आ.वि., कोटिला",
+      "municipality": "छायाँनाथ रारा नगरपालिका",
+      "ward": "6",
+      "total": 709,
+      "male": 383,
+      "female": 326,
+      "swing_voters": 161,
+      "first_time": 54,
+      "top_community": {
+        "ऐडी": 211,
+        "बोहोरा": 183,
+        "कुलाल": 57
+      }
+    },
+    {
+      "name": "श्री सरस्वती आधारभुत विद्यालय, बालै",
+      "municipality": "छायाँनाथ रारा नगरपालिका",
+      "ward": "6",
+      "total": 289,
+      "male": 151,
+      "female": 138,
+      "swing_voters": 58,
+      "first_time": 16,
+      "top_community": {
+        "भाम": 173,
+        "सेजुवाल": 53,
+        "नेपाली": 28
+      }
+    },
+    {
+      "name": "श्री कर्णाली मा.बि. टोप्ला",
+      "municipality": "छायाँनाथ रारा नगरपालिका",
+      "ward": "7",
+      "total": 870,
+      "male": 447,
+      "female": 423,
+      "swing_voters": 190,
+      "first_time": 51,
+      "top_community": {
+        "शाही": 356,
+        "रावल": 88,
+        "नेपाली": 71
+      }
+    },
+    {
+      "name": "श्री नेपाल राष्ट्रिय आ.वि., झ्यारी",
+      "municipality": "छायाँनाथ रारा नगरपालिका",
+      "ward": "8",
+      "total": 651,
+      "male": 327,
+      "female": 324,
+      "swing_voters": 143,
+      "first_time": 40,
+      "top_community": {
+        "रावल": 401,
+        "कामी": 48,
+        "विष्ट": 40
+      }
+    },
+    {
+      "name": "श्री नेपाल राष्ट्रिय माध्यमिक विद्यालय, मुर्मा",
+      "municipality": "छायाँनाथ रारा नगरपालिका",
+      "ward": "9",
+      "total": 250,
+      "male": 131,
+      "female": 119,
+      "swing_voters": 64,
+      "first_time": 19,
+      "top_community": {
+        "रोकाया": 207,
+        "बुढा": 19,
+        "रावल": 10
+      }
+    },
+    {
+      "name": "श्री कान्जिरोवा आधारभूत विद्यालय डोल्फु",
+      "municipality": "मुगूम कार्मारोङ गाउँपालिका",
+      "ward": "1",
+      "total": 211,
+      "male": 108,
+      "female": 103,
+      "swing_voters": 61,
+      "first_time": 19,
+      "top_community": {
+        "तामाङ": 126,
+        "लामा": 68,
+        "कामी": 15
+      }
+    },
+    {
+      "name": "श्री नेपाल राष्ट्रिय आ.वि., चितैकुना",
+      "municipality": "मुगूम कार्मारोङ गाउँपालिका",
+      "ward": "1",
+      "total": 234,
+      "male": 127,
+      "female": 107,
+      "swing_voters": 49,
+      "first_time": 7,
+      "top_community": {
+        "तामाङ": 190,
+        "लामा": 36,
+        "(तामाङ)": 3
+      }
+    },
+    {
+      "name": "श्री जनजागृति आधारभूत विद्यालय मुगुगाउँ",
+      "municipality": "मुगूम कार्मारोङ गाउँपालिका",
+      "ward": "2",
+      "total": 609,
+      "male": 338,
+      "female": 271,
+      "swing_voters": 155,
+      "first_time": 47,
+      "top_community": {
+        "तामाङ": 320,
+        "लामा": 192,
+        "तामाङ्ग": 33
+      }
+    },
+    {
+      "name": "श्री नेपाल राष्ट्रिय आधारभूत विद्यालय खारी",
+      "municipality": "मुगूम कार्मारोङ गाउँपालिका",
+      "ward": "3",
+      "total": 205,
+      "male": 94,
+      "female": 111,
+      "swing_voters": 67,
+      "first_time": 14,
+      "top_community": {
+        "तामाङ": 94,
+        "लामा": 94,
+        "कामी": 3
+      }
+    },
+    {
+      "name": "श्री छायानाथ आ.वि., किम्री",
+      "municipality": "मुगूम कार्मारोङ गाउँपालिका",
+      "ward": "4",
+      "total": 389,
+      "male": 183,
+      "female": 206,
+      "swing_voters": 111,
+      "first_time": 29,
+      "top_community": {
+        "लामा": 189,
+        "तामाङ": 169,
+        "तामाङ्ग": 8
+      }
+    },
+    {
+      "name": "श्री महाने आधारभुत विद्यालय, दाउरा",
+      "municipality": "मुगूम कार्मारोङ गाउँपालिका",
+      "ward": "5",
+      "total": 198,
+      "male": 95,
+      "female": 103,
+      "swing_voters": 51,
+      "first_time": 9,
+      "top_community": {
+        "लामा": 100,
+        "तामाङ": 87,
+        "(लामा)": 3
+      }
+    },
+    {
+      "name": "श्री सरस्वती आ.वि., सेरोग",
+      "municipality": "मुगूम कार्मारोङ गाउँपालिका",
+      "ward": "5",
+      "total": 316,
+      "male": 145,
+      "female": 171,
+      "swing_voters": 83,
+      "first_time": 37,
+      "top_community": {
+        "तामाङ": 162,
+        "लामा": 129,
+        "कामी": 12
+      }
+    },
+    {
+      "name": "श्री सरस्वती आ.वि., पुलु",
+      "municipality": "मुगूम कार्मारोङ गाउँपालिका",
+      "ward": "6",
+      "total": 317,
+      "male": 151,
+      "female": 166,
+      "swing_voters": 81,
+      "first_time": 24,
+      "top_community": {
+        "तामाङ": 193,
+        "लामा": 91,
+        "कामी": 23
+      }
+    },
+    {
+      "name": "श्री जनकल्याण आ.वि., मह",
+      "municipality": "मुगूम कार्मारोङ गाउँपालिका",
+      "ward": "7",
+      "total": 616,
+      "male": 288,
+      "female": 328,
+      "swing_voters": 116,
+      "first_time": 25,
+      "top_community": {
+        "तामाङ": 316,
+        "लामा": 220,
+        "कामी": 58
+      }
+    },
+    {
+      "name": "श्री बुद्ध नमूना मा.वि., माग्री",
+      "municipality": "मुगूम कार्मारोङ गाउँपालिका",
+      "ward": "8",
+      "total": 543,
+      "male": 260,
+      "female": 283,
+      "swing_voters": 120,
+      "first_time": 29,
+      "top_community": {
+        "तामाङ": 210,
+        "लामा": 186,
+        "कामी": 135
+      }
+    },
+    {
+      "name": "श्री आनन्द आधारभुत विद्यालय, चिमाथ",
+      "municipality": "मुगूम कार्मारोङ गाउँपालिका",
+      "ward": "9",
+      "total": 268,
+      "male": 137,
+      "female": 131,
+      "swing_voters": 72,
+      "first_time": 31,
+      "top_community": {
+        "बुढा": 196,
+        "सावत": 16,
+        "कामी": 14
+      }
+    },
+    {
+      "name": "श्री नेपाल राष्ट्रिय आ.वि. छाइल",
+      "municipality": "मुगूम कार्मारोङ गाउँपालिका",
+      "ward": "9",
+      "total": 428,
+      "male": 237,
+      "female": 191,
+      "swing_voters": 103,
+      "first_time": 34,
+      "top_community": {
+        "रोकाया": 120,
+        "ऐडी": 102,
+        "बढुवाल": 99
+      }
+    },
+    {
+      "name": "श्री मालिका आ.वि., जवालधारा",
+      "municipality": "सोरु गाउँपालिका",
+      "ward": "1",
+      "total": 512,
+      "male": 261,
+      "female": 251,
+      "swing_voters": 134,
+      "first_time": 21,
+      "top_community": {
+        "शाही": 227,
+        "मल्ल": 133,
+        "छत्याल": 70
+      }
+    },
+    {
+      "name": "श्री जगतमाला मा.वि. धैन",
+      "municipality": "सोरु गाउँपालिका",
+      "ward": "10",
+      "total": 818,
+      "male": 453,
+      "female": 365,
+      "swing_voters": 142,
+      "first_time": 31,
+      "top_community": {
+        "जैसी": 302,
+        "मल्ल": 212,
+        "शाही": 88
+      }
+    },
+    {
+      "name": "श्री नेपाल राष्ट्रिय आ.वि. ,धैनकोट",
+      "municipality": "सोरु गाउँपालिका",
+      "ward": "11",
+      "total": 671,
+      "male": 353,
+      "female": 318,
+      "swing_voters": 133,
+      "first_time": 27,
+      "top_community": {
+        "मल्ल": 274,
+        "शाही": 190,
+        "रोकाया": 68
+      }
+    },
+    {
+      "name": "श्री जनज्योति मा.वि., धुपीचौर",
+      "municipality": "सोरु गाउँपालिका",
+      "ward": "2",
+      "total": 633,
+      "male": 332,
+      "female": 301,
+      "swing_voters": 129,
+      "first_time": 21,
+      "top_community": {
+        "शाही": 212,
+        "मल्ल": 87,
+        "योगी": 50
+      }
+    },
+    {
+      "name": "श्री आ.वि., भामगाउँ",
+      "municipality": "सोरु गाउँपालिका",
+      "ward": "3",
+      "total": 365,
+      "male": 186,
+      "female": 179,
+      "swing_voters": 92,
+      "first_time": 9,
+      "top_community": {
+        "बुमी": 135,
+        "बुढा": 125,
+        "धामी": 44
+      }
+    },
+    {
+      "name": "श्री गुरु मा.बि. भिई",
+      "municipality": "सोरु गाउँपालिका",
+      "ward": "3",
+      "total": 504,
+      "male": 239,
+      "female": 265,
+      "swing_voters": 115,
+      "first_time": 20,
+      "top_community": {
+        "धामी": 120,
+        "कार्की": 61,
+        "बुमी": 54
+      }
+    },
+    {
+      "name": "श्री कालिका आ.वि., लिब्रु",
+      "municipality": "सोरु गाउँपालिका",
+      "ward": "4",
+      "total": 425,
+      "male": 211,
+      "female": 214,
+      "swing_voters": 73,
+      "first_time": 13,
+      "top_community": {
+        "शाही": 150,
+        "बुढा": 52,
+        "दमाई": 48
+      }
+    },
+    {
+      "name": "श्री महादेव आ.वि., नेर",
+      "municipality": "सोरु गाउँपालिका",
+      "ward": "5",
+      "total": 414,
+      "male": 224,
+      "female": 190,
+      "swing_voters": 103,
+      "first_time": 22,
+      "top_community": {
+        "शाही": 200,
+        "बुढा": 93,
+        "नेपाली": 40
+      }
+    },
+    {
+      "name": "श्री नेपाल राष्ट्रिय आधारभुत विद्यालय, जिमा",
+      "municipality": "सोरु गाउँपालिका",
+      "ward": "6",
+      "total": 388,
+      "male": 201,
+      "female": 187,
+      "swing_voters": 62,
+      "first_time": 6,
+      "top_community": {
+        "भट्ट": 133,
+        "लावड": 96,
+        "कार्की": 22
+      }
+    },
+    {
+      "name": "श्री भवानी मा.वि, पुरुमुरु",
+      "municipality": "सोरु गाउँपालिका",
+      "ward": "6",
+      "total": 693,
+      "male": 348,
+      "female": 345,
+      "swing_voters": 129,
+      "first_time": 29,
+      "top_community": {
+        "शाही": 234,
+        "मल्ल": 120,
+        "रोकाया": 89
+      }
+    },
+    {
+      "name": "श्री पशुपती आधारभुत विद्यालय, ख्याल्च",
+      "municipality": "सोरु गाउँपालिका",
+      "ward": "7",
+      "total": 175,
+      "male": 98,
+      "female": 77,
+      "swing_voters": 30,
+      "first_time": 5,
+      "top_community": {
+        "बुढा": 143,
+        "वुढा": 13,
+        "विष्ट": 6
+      }
+    },
+    {
+      "name": "श्री महादेव आ.वि., बुम्च",
+      "municipality": "सोरु गाउँपालिका",
+      "ward": "7",
+      "total": 578,
+      "male": 283,
+      "female": 295,
+      "swing_voters": 114,
+      "first_time": 17,
+      "top_community": {
+        "विष्ट": 158,
+        "बिष्ट": 106,
+        "बुढा": 79
+      }
+    },
+    {
+      "name": "श्री बालज्योती आ.वि., गिलाहाँ",
+      "municipality": "सोरु गाउँपालिका",
+      "ward": "8",
+      "total": 392,
+      "male": 207,
+      "female": 185,
+      "swing_voters": 75,
+      "first_time": 18,
+      "top_community": {
+        "रावल": 176,
+        "कामी": 42,
+        "बम": 41
+      }
+    },
+    {
+      "name": "श्री रारा मा.वि कच्चे",
+      "municipality": "सोरु गाउँपालिका",
+      "ward": "8",
+      "total": 287,
+      "male": 148,
+      "female": 139,
+      "swing_voters": 73,
+      "first_time": 15,
+      "top_community": {
+        "कार्की": 86,
+        "रोकाया": 55,
+        "बुढा": 52
+      }
+    },
+    {
+      "name": "श्री विजय मा.बि. कालै",
+      "municipality": "सोरु गाउँपालिका",
+      "ward": "9",
+      "total": 527,
+      "male": 273,
+      "female": 254,
+      "swing_voters": 68,
+      "first_time": 2,
+      "top_community": {
+        "योगी": 170,
+        "जैसी": 60,
+        "चौलागाई": 59
+      }
+    },
+    {
+      "name": "श्री शिवदेव आ.वि, खनाया",
+      "municipality": "सोरु गाउँपालिका",
+      "ward": "9",
+      "total": 396,
+      "male": 214,
+      "female": 182,
+      "swing_voters": 95,
+      "first_time": 15,
+      "top_community": {
+        "शाही": 245,
+        "रोकाया": 68,
+        "मल्ल": 38
+      }
+    }
+  ],
+  "swing_voters": 7523,
+  "female_ratio": 48.4,
+  "first_time_voters": 1872,
+  "top_communities": {
+    "शाही": 3195,
+    "बुढा": 3151,
+    "तामाङ": 1867,
+    "रोकाया": 1780,
+    "मल्ल": 1709,
+    "रावल": 1485,
+    "कार्की": 1462,
+    "लामा": 1305,
+    "कामी": 1097,
+    "बढुवाल": 672,
+    "भाम": 625,
+    "थापा": 556,
+    "जैसी": 512,
+    "रावत": 450,
+    "बोहोरा": 426,
+    "ऐडी": 419,
+    "लावड": 401,
+    "नेपाली": 380,
+    "सेजुवाल": 348,
+    "खड्का": 314
+  },
+  "age_distribution": {
+    "36-50": 11409,
+    "26-35": 9253,
+    "51-65": 6582,
+    "18-25": 4750,
+    "65+": 4037
+  },
+  "average_age": 42.9,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Kshetri": 32374,
+      "Thakuri": 9319,
+      "Bishwokarma": 9234,
+      "Pariyar": 3466,
+      "Brahman - Hill": 2949,
+      "Mugal/Mugum": 1635,
+      "Mijar": 1585,
+      "Karmarong": 1245,
+      "Tamang": 1117,
+      "Sanyasi/Dasnami": 212,
+      "Kumal": 187,
+      "Mallaha": 159,
+      "Others": 123,
+      "Bhote": 110,
+      "Sunuwar": 12
+    },
+    "religion": {
+      "hindu": 58730,
+      "bouddha": 4616,
+      "christian": 497,
+      "islam": 13,
+      "kirat": 2,
+      "prakriti": 0,
+      "bon": 0,
+      "jain": 0,
+      "bahai": 0,
+      "sikha": 0
+    },
+    "mother_tongue": {
+      "Nepali": 55211,
+      "Khash": 4310,
+      "Karmarong": 2254,
+      "Mugali": 1510,
+      "Tamang": 290,
+      "Bhote": 139,
+      "Others": 104,
+      "Avadhi": 25,
+      "Magar Kham": 15
+    },
+    "literacy": {
+      "read_write": 38536,
+      "read_only": 331,
+      "cannot_read_write": 18027,
+      "total": 56920
+    },
+    "marital_status": {
+      "never_married": 16590,
+      "married": 29993,
+      "widow": 1997,
+      "divorced": 47,
+      "separated": 99
+    },
+    "total_ethnic_groups": 15,
+    "census_population": 64549,
+    "census_pop_male": 32381,
+    "census_pop_female": 32168
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 25378,
+    "total_parties": 47,
+    "winner_party": "CPN-ML",
+    "winner_party_np": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+    "winner_votes": 8643,
+    "rsp_votes": 210,
+    "rsp_vote_share": 0.83,
+    "rsp_rank": 6,
+    "rsp_gap_to_winner": 8433,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 8643,
+        "vote_share": 34.06
+      },
+      {
+        "rank": 2,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 8440,
+        "vote_share": 33.26
+      },
+      {
+        "rank": 3,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 4650,
+        "vote_share": 18.32
+      },
+      {
+        "rank": 4,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 2612,
+        "vote_share": 10.29
+      },
+      {
+        "rank": 5,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 368,
+        "vote_share": 1.45
+      },
+      {
+        "rank": 6,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 210,
+        "vote_share": 0.83
+      },
+      {
+        "rank": 7,
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 200,
+        "vote_share": 0.79
+      },
+      {
+        "rank": 8,
+        "party": "नेपाल कम्युनिष्ट पार्टी(मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 67,
+        "vote_share": 0.26
+      },
+      {
+        "rank": 9,
+        "party": "नेश्‍नलिष्ट पिपल्स पार्टी",
+        "party_abbrev": "नेश्‍नलिष्ट पिपल्स पार्टी",
+        "votes": 20,
+        "vote_share": 0.08
+      },
+      {
+        "rank": 10,
+        "party": "नेपाली जनता दल",
+        "party_abbrev": "नेपाली जनता दल",
+        "votes": 20,
+        "vote_share": 0.08
+      }
+    ]
+  }
+}

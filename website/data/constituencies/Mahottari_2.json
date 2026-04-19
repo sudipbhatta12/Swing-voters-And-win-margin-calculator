@@ -1,0 +1,1310 @@
+{
+  "province": "Madhesh Province",
+  "district": "Mahottari",
+  "constituency": 2,
+  "local_levels": [
+    "एकडारा गाउँपालिका",
+    "औरही नगरपालिका",
+    "पिपरा गाउँपालिका",
+    "बलवा नगरपालिका",
+    "भँगाहा नगरपालिका",
+    "महोत्तरी गाउँपालिका",
+    "लोहरपट्टी नगरपालिका"
+  ],
+  "election_2079": {
+    "margin_absolute": 14070,
+    "margin_pct": 25.5,
+    "winner_party": "LSP",
+    "runner_up_party": "तराइ-मधेश लोकतान्त्रिक पार्टी",
+    "winner_party_np": "लोकतान्त्रिक समाजवादी पार्टी, नेपाल",
+    "runner_up_party_np": "तराइ-मधेश लोकतान्त्रिक पार्टी",
+    "rsp_candidate": "पवन कुमार झा",
+    "rsp_votes": 360,
+    "rsp_vote_share": 0.65,
+    "rsp_rank": 6,
+    "winner_votes": 25190,
+    "winner_name": "शरत सिंह भण्डारी",
+    "total_valid_votes": 55166,
+    "total_candidates": 17,
+    "runner_up_name": "विजय कुमार सिंह",
+    "runner_up_votes": 11120,
+    "gap_to_winner_abs": 24830,
+    "gap_to_winner_pct": 45.01,
+    "candidates": [
+      {
+        "name": "शरत सिंह भण्डारी",
+        "party": "लोकतान्त्रिक समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "LSP",
+        "votes": 25190,
+        "rank": 1
+      },
+      {
+        "name": "विजय कुमार सिंह",
+        "party": "तराइ-मधेश लोकतान्त्रिक पार्टी",
+        "party_abbrev": "तराइ-मधेश लोकतान्त्रिक पार्टी",
+        "votes": 11120,
+        "rank": 2
+      },
+      {
+        "name": "राम परिक्षण यादव",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "party_abbrev": "UML",
+        "votes": 10258,
+        "rank": 3
+      },
+      {
+        "name": "उमेश कुमार यादव",
+        "party": "जनमत पार्टी",
+        "party_abbrev": "Janmat",
+        "votes": 5971,
+        "rank": 4
+      },
+      {
+        "name": "प्रदिप कुमार यादव",
+        "party": "नेपाल संघीय समाजवादी पार्टी",
+        "party_abbrev": "नेपाल संघीय समाजवादी पार्टी",
+        "votes": 818,
+        "rank": 5
+      },
+      {
+        "name": "पवन कुमार झा",
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 360,
+        "rank": 6
+      },
+      {
+        "name": "राम विजय भंडारी",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 312,
+        "rank": 7
+      },
+      {
+        "name": "शिवचन्दर यादव",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी नेपाल",
+        "party_abbrev": "RPP-N",
+        "votes": 242,
+        "rank": 8
+      },
+      {
+        "name": "विश्‍वनाथ पासमान",
+        "party": "जनजागरण पार्टी नेपाल",
+        "party_abbrev": "जनजागरण पार्टी नेपाल",
+        "votes": 237,
+        "rank": 9
+      },
+      {
+        "name": "अजित कुमार साह",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 220,
+        "rank": 10
+      },
+      {
+        "name": "तारजन कुमार बैठा",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 116,
+        "rank": 11
+      },
+      {
+        "name": "जवाहर कान्त साह",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 115,
+        "rank": 12
+      },
+      {
+        "name": "राजेश प्रसाद साह",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 64,
+        "rank": 13
+      },
+      {
+        "name": "अजय कुमार महतो",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 45,
+        "rank": 14
+      },
+      {
+        "name": "मुरारी लाल चौधरी",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 35,
+        "rank": 15
+      },
+      {
+        "name": "सत्‍य नारायन साह",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 35,
+        "rank": 16
+      },
+      {
+        "name": "राम पुकार साह",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 28,
+        "rank": 17
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 107594,
+    "estimated_turnout": 61329,
+    "turnout_rate": 0.57,
+    "win_target": 21412,
+    "rsp_base_votes": 360,
+    "swing_pool": 17325,
+    "votes_needed": 21052,
+    "required_capture_rate": 121.5,
+    "difficulty": "uphill",
+    "enp": 3.4,
+    "rsp_2079_votes": 360,
+    "rsp_2079_share": 0.65
+  },
+  "total_voters": 107594,
+  "total_male": 58861,
+  "total_female": 48733,
+  "polling_stations": [
+    {
+      "name": "आ.वि. कोल्हु वगिया, वगेवा",
+      "municipality": "एकडारा गाउँपालिका",
+      "ward": "6",
+      "total": 1334,
+      "male": 731,
+      "female": 603,
+      "swing_voters": 146,
+      "first_time": 39,
+      "top_community": {
+        "देवी": 255,
+        "खातुन": 219,
+        "मोमिन": 125
+      }
+    },
+    {
+      "name": "जनता मा.वि. कोल्हुआ, वगेया",
+      "municipality": "एकडारा गाउँपालिका",
+      "ward": "6",
+      "total": 1286,
+      "male": 703,
+      "female": 583,
+      "swing_voters": 175,
+      "first_time": 54,
+      "top_community": {
+        "देवी": 306,
+        "ठाकुर": 115,
+        "मण्डल": 91
+      }
+    },
+    {
+      "name": "रामविलाश चन्देश्वर यादव जनता मा .वि. भोइल टिमकिया",
+      "municipality": "औरही नगरपालिका",
+      "ward": "7",
+      "total": 1599,
+      "male": 873,
+      "female": 726,
+      "swing_voters": 183,
+      "first_time": 67,
+      "top_community": {
+        "यादव": 361,
+        "देवी": 277,
+        "झा": 134
+      }
+    },
+    {
+      "name": "उपस्वास्थ्य चौकी भवन सोनामाई",
+      "municipality": "औरही नगरपालिका",
+      "ward": "8",
+      "total": 2309,
+      "male": 1269,
+      "female": 1040,
+      "swing_voters": 277,
+      "first_time": 77,
+      "top_community": {
+        "यादव": 586,
+        "देवी": 446,
+        "साह": 207
+      }
+    },
+    {
+      "name": "ज आ.वि. अगलेश्रा",
+      "municipality": "औरही नगरपालिका",
+      "ward": "9",
+      "total": 1951,
+      "male": 1050,
+      "female": 901,
+      "swing_voters": 213,
+      "first_time": 62,
+      "top_community": {
+        "देवी": 260,
+        "सदा": 157,
+        "महतो": 136
+      }
+    },
+    {
+      "name": "आदर्श मावि रत्तौली",
+      "municipality": "पिपरा गाउँपालिका",
+      "ward": "6",
+      "total": 1760,
+      "male": 978,
+      "female": 782,
+      "swing_voters": 273,
+      "first_time": 71,
+      "top_community": {
+        "देवी": 329,
+        "ठाकुर": 204,
+        "साह": 159
+      }
+    },
+    {
+      "name": "गाविस भवन रतौली",
+      "municipality": "पिपरा गाउँपालिका",
+      "ward": "6",
+      "total": 1469,
+      "male": 782,
+      "female": 687,
+      "swing_voters": 191,
+      "first_time": 46,
+      "top_community": {
+        "देवी": 235,
+        "साह": 128,
+        "ठाकुर": 127
+      }
+    },
+    {
+      "name": "रामजस आ.वि., रतनपुर",
+      "municipality": "पिपरा गाउँपालिका",
+      "ward": "6",
+      "total": 869,
+      "male": 497,
+      "female": 372,
+      "swing_voters": 108,
+      "first_time": 40,
+      "top_community": {
+        "यादव": 288,
+        "खातुन": 136,
+        "देवी": 119
+      }
+    },
+    {
+      "name": "श्री जनता आ.वि. बन्चौरी",
+      "municipality": "बलवा नगरपालिका",
+      "ward": "1",
+      "total": 2739,
+      "male": 1498,
+      "female": 1241,
+      "swing_voters": 362,
+      "first_time": 111,
+      "top_community": {
+        "देवी": 582,
+        "साह": 465,
+        "यादव": 169
+      }
+    },
+    {
+      "name": "श्री राष्टिय जनता मा.वि. धमौरा",
+      "municipality": "बलवा नगरपालिका",
+      "ward": "10",
+      "total": 2582,
+      "male": 1441,
+      "female": 1141,
+      "swing_voters": 309,
+      "first_time": 102,
+      "top_community": {
+        "देवी": 522,
+        "यादव": 350,
+        "खातुन": 244
+      }
+    },
+    {
+      "name": "श्री जनता आ.वि. भलनी",
+      "municipality": "बलवा नगरपालिका",
+      "ward": "11",
+      "total": 937,
+      "male": 508,
+      "female": 429,
+      "swing_voters": 103,
+      "first_time": 31,
+      "top_community": {
+        "यादव": 321,
+        "खातुन": 120,
+        "देवी": 82
+      }
+    },
+    {
+      "name": "श्री राष्ट्रिय आ.वि. भगवतीपुर",
+      "municipality": "बलवा नगरपालिका",
+      "ward": "11",
+      "total": 979,
+      "male": 524,
+      "female": 455,
+      "swing_voters": 123,
+      "first_time": 42,
+      "top_community": {
+        "देवी": 152,
+        "खातुन": 98,
+        "सदा": 76
+      }
+    },
+    {
+      "name": "श्री राष्ट्रिय आ.वि. रौजा बजार",
+      "municipality": "बलवा नगरपालिका",
+      "ward": "11",
+      "total": 1787,
+      "male": 999,
+      "female": 788,
+      "swing_voters": 215,
+      "first_time": 48,
+      "top_community": {
+        "खातुन": 460,
+        "महतो": 142,
+        "नदाफ": 129
+      }
+    },
+    {
+      "name": "श्री ज मा.वि. बदिया",
+      "municipality": "बलवा नगरपालिका",
+      "ward": "2",
+      "total": 2259,
+      "male": 1288,
+      "female": 971,
+      "swing_voters": 331,
+      "first_time": 90,
+      "top_community": {
+        "साह": 653,
+        "देवी": 474,
+        "सुडी": 132
+      }
+    },
+    {
+      "name": "कारिकास्थान धर्मशाला,पडौल",
+      "municipality": "बलवा नगरपालिका",
+      "ward": "3",
+      "total": 1905,
+      "male": 1057,
+      "female": 848,
+      "swing_voters": 297,
+      "first_time": 82,
+      "top_community": {
+        "यादव": 318,
+        "साह": 209,
+        "देवी": 150
+      }
+    },
+    {
+      "name": "श्री नेपाल राष्ट्रिय आ.वि. पडौल नयाँ",
+      "municipality": "बलवा नगरपालिका",
+      "ward": "4",
+      "total": 1594,
+      "male": 901,
+      "female": 693,
+      "swing_voters": 183,
+      "first_time": 43,
+      "top_community": {
+        "यादव": 810,
+        "देवी": 179,
+        "खातुन": 88
+      }
+    },
+    {
+      "name": "श्री राष्ट्रिय आ.वि. तिलगर",
+      "municipality": "बलवा नगरपालिका",
+      "ward": "4",
+      "total": 1192,
+      "male": 670,
+      "female": 522,
+      "swing_voters": 167,
+      "first_time": 46,
+      "top_community": {
+        "देवी": 191,
+        "महतो": 131,
+        "झा": 108
+      }
+    },
+    {
+      "name": "मसीफ महावीर आ.वि. वलवा",
+      "municipality": "बलवा नगरपालिका",
+      "ward": "5",
+      "total": 2155,
+      "male": 1214,
+      "female": 941,
+      "swing_voters": 281,
+      "first_time": 83,
+      "top_community": {
+        "यादव": 1102,
+        "देवी": 337,
+        "कुमारी": 77
+      }
+    },
+    {
+      "name": "श्री योगकुमार मा.वि बलवा",
+      "municipality": "बलवा नगरपालिका",
+      "ward": "6",
+      "total": 2220,
+      "male": 1265,
+      "female": 955,
+      "swing_voters": 305,
+      "first_time": 61,
+      "top_community": {
+        "साह": 371,
+        "देवी": 291,
+        "महतो": 147
+      }
+    },
+    {
+      "name": "श्री राष्ट्रिय आ.वि अमरपुर",
+      "municipality": "बलवा नगरपालिका",
+      "ward": "6",
+      "total": 393,
+      "male": 207,
+      "female": 186,
+      "swing_voters": 44,
+      "first_time": 18,
+      "top_community": {
+        "यादव": 263,
+        "देवी": 55,
+        "साह": 16
+      }
+    },
+    {
+      "name": "श्री राष्ट्रिय आ.वि देवनमा",
+      "municipality": "बलवा नगरपालिका",
+      "ward": "6",
+      "total": 1230,
+      "male": 652,
+      "female": 578,
+      "swing_voters": 126,
+      "first_time": 27,
+      "top_community": {
+        "यादव": 277,
+        "साह": 246,
+        "देवी": 189
+      }
+    },
+    {
+      "name": "श्री जनता मा.वि बनौटा",
+      "municipality": "बलवा नगरपालिका",
+      "ward": "7",
+      "total": 2626,
+      "male": 1467,
+      "female": 1159,
+      "swing_voters": 360,
+      "first_time": 107,
+      "top_community": {
+        "देवी": 387,
+        "यादव": 345,
+        "महतो": 309
+      }
+    },
+    {
+      "name": "श्री ज.आ.वि. धमौरा",
+      "municipality": "बलवा नगरपालिका",
+      "ward": "8",
+      "total": 1442,
+      "male": 784,
+      "female": 658,
+      "swing_voters": 177,
+      "first_time": 56,
+      "top_community": {
+        "यादव": 573,
+        "देवी": 299,
+        "महतो": 83
+      }
+    },
+    {
+      "name": "श्री राष्ट्रिय आ.वि. सरन्चिया",
+      "municipality": "बलवा नगरपालिका",
+      "ward": "8",
+      "total": 916,
+      "male": 560,
+      "female": 356,
+      "swing_voters": 118,
+      "first_time": 35,
+      "top_community": {
+        "देवी": 197,
+        "महतो": 132,
+        "सहनी": 96
+      }
+    },
+    {
+      "name": "श्री जनता आ.वि अध्यानपुर",
+      "municipality": "बलवा नगरपालिका",
+      "ward": "9",
+      "total": 1613,
+      "male": 887,
+      "female": 726,
+      "swing_voters": 216,
+      "first_time": 71,
+      "top_community": {
+        "खातुन": 315,
+        "कवारी": 219,
+        "देवी": 207
+      }
+    },
+    {
+      "name": "श्री बिरेन्द्र आ.वि अध्यानपुर",
+      "municipality": "बलवा नगरपालिका",
+      "ward": "9",
+      "total": 1654,
+      "male": 956,
+      "female": 698,
+      "swing_voters": 227,
+      "first_time": 68,
+      "top_community": {
+        "खातुन": 623,
+        "शेष": 281,
+        "कवारी": 155
+      }
+    },
+    {
+      "name": "राम जानकी आधारभुत विधालय  कविलासा",
+      "municipality": "भँगाहा नगरपालिका",
+      "ward": "1",
+      "total": 2967,
+      "male": 1607,
+      "female": 1360,
+      "swing_voters": 376,
+      "first_time": 88,
+      "top_community": {
+        "देवी": 350,
+        "खातुन": 257,
+        "साह": 186
+      }
+    },
+    {
+      "name": "महिन्द्र मा.वि. सिंग्याही",
+      "municipality": "भँगाहा नगरपालिका",
+      "ward": "2",
+      "total": 2688,
+      "male": 1451,
+      "female": 1237,
+      "swing_voters": 292,
+      "first_time": 71,
+      "top_community": {
+        "यादव": 628,
+        "देवी": 328,
+        "थारु": 162
+      }
+    },
+    {
+      "name": "ने.रा.ज.आ.वि. भगवतीपुर स‌ंग्रामपुर",
+      "municipality": "भँगाहा नगरपालिका",
+      "ward": "6",
+      "total": 1290,
+      "male": 701,
+      "female": 589,
+      "swing_voters": 142,
+      "first_time": 35,
+      "top_community": {
+        "यादव": 313,
+        "देवी": 169,
+        "खत्वे": 96
+      }
+    },
+    {
+      "name": "लक्ष्मी मा.वि., हतिसर्वा",
+      "municipality": "भँगाहा नगरपालिका",
+      "ward": "6",
+      "total": 3297,
+      "male": 1779,
+      "female": 1518,
+      "swing_voters": 412,
+      "first_time": 91,
+      "top_community": {
+        "यादव": 436,
+        "थारु": 362,
+        "देवी": 323
+      }
+    },
+    {
+      "name": "नारायण मावि गोरहन्ना",
+      "municipality": "भँगाहा नगरपालिका",
+      "ward": "7",
+      "total": 2448,
+      "male": 1311,
+      "female": 1137,
+      "swing_voters": 241,
+      "first_time": 32,
+      "top_community": {
+        "सिंह": 340,
+        "देवी": 310,
+        "चौधरी": 226
+      }
+    },
+    {
+      "name": "श‌ंकर मा.वि, मेघरौला",
+      "municipality": "भँगाहा नगरपालिका",
+      "ward": "7",
+      "total": 1398,
+      "male": 720,
+      "female": 678,
+      "swing_voters": 175,
+      "first_time": 35,
+      "top_community": {
+        "सिंह": 298,
+        "देवी": 278,
+        "थारु": 181
+      }
+    },
+    {
+      "name": "रा आ.वि. पडरिया",
+      "municipality": "भँगाहा नगरपालिका",
+      "ward": "8",
+      "total": 2278,
+      "male": 1276,
+      "female": 1002,
+      "swing_voters": 226,
+      "first_time": 54,
+      "top_community": {
+        "खातुन": 437,
+        "यादव": 258,
+        "देवी": 160
+      }
+    },
+    {
+      "name": "सरयुग आशाराम आ.वि. धर्मपुर",
+      "municipality": "भँगाहा नगरपालिका",
+      "ward": "8",
+      "total": 1414,
+      "male": 755,
+      "female": 659,
+      "swing_voters": 147,
+      "first_time": 39,
+      "top_community": {
+        "थारु": 203,
+        "पासमान": 198,
+        "देवी": 158
+      }
+    },
+    {
+      "name": "माध्यामिक विद्यालय पर्सा रघुनाथ",
+      "municipality": "महोत्तरी गाउँपालिका",
+      "ward": "1",
+      "total": 1814,
+      "male": 996,
+      "female": 818,
+      "swing_voters": 265,
+      "first_time": 69,
+      "top_community": {
+        "यादव": 277,
+        "देवी": 270,
+        "खातुन": 236
+      }
+    },
+    {
+      "name": "रा.आ.वि., सोनुखडा",
+      "municipality": "महोत्तरी गाउँपालिका",
+      "ward": "1",
+      "total": 1909,
+      "male": 1062,
+      "female": 847,
+      "swing_voters": 238,
+      "first_time": 70,
+      "top_community": {
+        "यादव": 495,
+        "देवी": 234,
+        "देबी": 173
+      }
+    },
+    {
+      "name": "रा.आ.वि., अनैठा",
+      "municipality": "महोत्तरी गाउँपालिका",
+      "ward": "2",
+      "total": 1239,
+      "male": 689,
+      "female": 550,
+      "swing_voters": 168,
+      "first_time": 43,
+      "top_community": {
+        "देवी": 214,
+        "यादव": 178,
+        "मण्डल": 144
+      }
+    },
+    {
+      "name": "रामदरश सर्वोदय मा.वि., महोत्तरी",
+      "municipality": "महोत्तरी गाउँपालिका",
+      "ward": "2",
+      "total": 2238,
+      "male": 1223,
+      "female": 1015,
+      "swing_voters": 318,
+      "first_time": 70,
+      "top_community": {
+        "देवी": 370,
+        "यादव": 279,
+        "ठाकुर": 176
+      }
+    },
+    {
+      "name": "जनता मा.वि., डाम्हीमडै",
+      "municipality": "महोत्तरी गाउँपालिका",
+      "ward": "3",
+      "total": 1958,
+      "male": 1105,
+      "female": 853,
+      "swing_voters": 365,
+      "first_time": 135,
+      "top_community": {
+        "झा": 298,
+        "साह": 241,
+        "देवी": 223
+      }
+    },
+    {
+      "name": "सूर्यनारायण रा.आ.वि., डाम्हीमहेशपुर",
+      "municipality": "महोत्तरी गाउँपालिका",
+      "ward": "3",
+      "total": 1251,
+      "male": 677,
+      "female": 574,
+      "swing_voters": 134,
+      "first_time": 36,
+      "top_community": {
+        "देवी": 234,
+        "सिंह": 163,
+        "चौधरी": 100
+      }
+    },
+    {
+      "name": "स्वास्थ्य चौकी मडै",
+      "municipality": "महोत्तरी गाउँपालिका",
+      "ward": "3",
+      "total": 1437,
+      "male": 733,
+      "female": 704,
+      "swing_voters": 128,
+      "first_time": 28,
+      "top_community": {
+        "देवी": 330,
+        "दास": 280,
+        "पंडित": 94
+      }
+    },
+    {
+      "name": "लक्ष्मीनारायणा आ.वि. रानीरतवडा",
+      "municipality": "महोत्तरी गाउँपालिका",
+      "ward": "4",
+      "total": 2051,
+      "male": 1107,
+      "female": 944,
+      "swing_voters": 338,
+      "first_time": 120,
+      "top_community": {
+        "देवी": 494,
+        "यादव": 209,
+        "पासवान": 147
+      }
+    },
+    {
+      "name": "रा आ.वि. हरिहिरदुआ",
+      "municipality": "महोत्तरी गाउँपालिका",
+      "ward": "5",
+      "total": 1680,
+      "male": 927,
+      "female": 753,
+      "swing_voters": 244,
+      "first_time": 79,
+      "top_community": {
+        "देवी": 263,
+        "महतो": 247,
+        "साह": 212
+      }
+    },
+    {
+      "name": "स्वास्थ्य चौकी",
+      "municipality": "महोत्तरी गाउँपालिका",
+      "ward": "5",
+      "total": 685,
+      "male": 386,
+      "female": 299,
+      "swing_voters": 105,
+      "first_time": 39,
+      "top_community": {
+        "महतो": 103,
+        "देवी": 87,
+        "साह": 77
+      }
+    },
+    {
+      "name": "मा.वि. गोनरपुरा",
+      "municipality": "महोत्तरी गाउँपालिका",
+      "ward": "6",
+      "total": 2139,
+      "male": 1188,
+      "female": 951,
+      "swing_voters": 342,
+      "first_time": 120,
+      "top_community": {
+        "साह": 398,
+        "देवी": 365,
+        "यादव": 159
+      }
+    },
+    {
+      "name": "रा.आ.वि., हरिगोरीगम्मा",
+      "municipality": "महोत्तरी गाउँपालिका",
+      "ward": "6",
+      "total": 988,
+      "male": 538,
+      "female": 450,
+      "swing_voters": 144,
+      "first_time": 48,
+      "top_community": {
+        "साह": 99,
+        "पासवान": 96,
+        "देवी": 85
+      }
+    },
+    {
+      "name": "रामवती रामदेव ज मा.वि बगडा",
+      "municipality": "लोहरपट्टी नगरपालिका",
+      "ward": "1",
+      "total": 2715,
+      "male": 1510,
+      "female": 1205,
+      "swing_voters": 326,
+      "first_time": 85,
+      "top_community": {
+        "यादव": 1583,
+        "देवी": 267,
+        "यादवनी": 114
+      }
+    },
+    {
+      "name": "आ.वि. मधेपुरा",
+      "municipality": "लोहरपट्टी नगरपालिका",
+      "ward": "2",
+      "total": 1816,
+      "male": 995,
+      "female": 821,
+      "swing_voters": 269,
+      "first_time": 81,
+      "top_community": {
+        "यादव": 404,
+        "देवी": 239,
+        "दास": 133
+      }
+    },
+    {
+      "name": "जनता आ.वि. तपनपुर",
+      "municipality": "लोहरपट्टी नगरपालिका",
+      "ward": "3",
+      "total": 1484,
+      "male": 802,
+      "female": 682,
+      "swing_voters": 135,
+      "first_time": 44,
+      "top_community": {
+        "यादव": 731,
+        "देवी": 157,
+        "खातुन": 136
+      }
+    },
+    {
+      "name": "जनता आ.वि. महदैया",
+      "municipality": "लोहरपट्टी नगरपालिका",
+      "ward": "3",
+      "total": 1614,
+      "male": 911,
+      "female": 703,
+      "swing_voters": 275,
+      "first_time": 83,
+      "top_community": {
+        "खातुन": 434,
+        "कवारी": 187,
+        "राईन": 177
+      }
+    },
+    {
+      "name": "लोहारपट्टी न.पा. वडा नं. ३ को कार्यालय, महदैया तपनपुर",
+      "municipality": "लोहरपट्टी नगरपालिका",
+      "ward": "3",
+      "total": 1076,
+      "male": 583,
+      "female": 493,
+      "swing_voters": 84,
+      "first_time": 13,
+      "top_community": {
+        "यादव": 291,
+        "सहनी": 159,
+        "देवी": 127
+      }
+    },
+    {
+      "name": "आधारभुत वि खुट्टा",
+      "municipality": "लोहरपट्टी नगरपालिका",
+      "ward": "4",
+      "total": 1487,
+      "male": 825,
+      "female": 662,
+      "swing_voters": 146,
+      "first_time": 50,
+      "top_community": {
+        "यादव": 653,
+        "देवी": 272,
+        "देबी": 156
+      }
+    },
+    {
+      "name": "मा.वि खुट्टापिपराढी",
+      "municipality": "लोहरपट्टी नगरपालिका",
+      "ward": "4",
+      "total": 2050,
+      "male": 1093,
+      "female": 957,
+      "swing_voters": 250,
+      "first_time": 54,
+      "top_community": {
+        "खातुन": 377,
+        "साह": 249,
+        "यादव": 245
+      }
+    },
+    {
+      "name": "रा मावि पिपराढी",
+      "municipality": "लोहरपट्टी नगरपालिका",
+      "ward": "4",
+      "total": 1340,
+      "male": 690,
+      "female": 650,
+      "swing_voters": 126,
+      "first_time": 30,
+      "top_community": {
+        "देवी": 309,
+        "यादव": 255,
+        "माझी": 126
+      }
+    },
+    {
+      "name": "अमर सहिद आ.वि डठोरा",
+      "municipality": "लोहरपट्टी नगरपालिका",
+      "ward": "5",
+      "total": 1253,
+      "male": 639,
+      "female": 614,
+      "swing_voters": 118,
+      "first_time": 33,
+      "top_community": {
+        "देवी": 281,
+        "खातुन": 116,
+        "मंडल": 99
+      }
+    },
+    {
+      "name": "भेरुखि मा.वि. लोहारपट्टी",
+      "municipality": "लोहरपट्टी नगरपालिका",
+      "ward": "5",
+      "total": 1567,
+      "male": 840,
+      "female": 727,
+      "swing_voters": 217,
+      "first_time": 43,
+      "top_community": {
+        "खातुन": 292,
+        "देवी": 209,
+        "शेष": 174
+      }
+    },
+    {
+      "name": "वडा कार्यालय भवन लोहारपट्टी",
+      "municipality": "लोहरपट्टी नगरपालिका",
+      "ward": "6",
+      "total": 1862,
+      "male": 987,
+      "female": 875,
+      "swing_voters": 265,
+      "first_time": 59,
+      "top_community": {
+        "साह": 350,
+        "देवी": 303,
+        "खातुन": 282
+      }
+    },
+    {
+      "name": "सार्वजनिक धर्मशाला",
+      "municipality": "लोहरपट्टी नगरपालिका",
+      "ward": "6",
+      "total": 1088,
+      "male": 596,
+      "female": 492,
+      "swing_voters": 117,
+      "first_time": 26,
+      "top_community": {
+        "साह": 196,
+        "देवी": 184,
+        "खातुन": 113
+      }
+    },
+    {
+      "name": "श्री जनता आधारभुत प्रावि भ्रमरपुरा",
+      "municipality": "लोहरपट्टी नगरपालिका",
+      "ward": "7",
+      "total": 2509,
+      "male": 1309,
+      "female": 1200,
+      "swing_voters": 261,
+      "first_time": 87,
+      "top_community": {
+        "देवी": 544,
+        "ठाकुर": 264,
+        "खातुन": 224
+      }
+    },
+    {
+      "name": "श्री राजदेव जमावि भ्रमरपुरा",
+      "municipality": "लोहरपट्टी नगरपालिका",
+      "ward": "7",
+      "total": 1300,
+      "male": 692,
+      "female": 608,
+      "swing_voters": 166,
+      "first_time": 61,
+      "top_community": {
+        "शर्मा": 271,
+        "देवी": 169,
+        "खातुन": 114
+      }
+    },
+    {
+      "name": "श्री जनता आधारभुत वि कविरगामा",
+      "municipality": "लोहरपट्टी नगरपालिका",
+      "ward": "8",
+      "total": 2799,
+      "male": 1499,
+      "female": 1300,
+      "swing_voters": 287,
+      "first_time": 96,
+      "top_community": {
+        "देवी": 552,
+        "यादव": 550,
+        "खातुन": 331
+      }
+    },
+    {
+      "name": "आ.वि. फुलबरिया",
+      "municipality": "लोहरपट्टी नगरपालिका",
+      "ward": "9",
+      "total": 1665,
+      "male": 898,
+      "female": 767,
+      "swing_voters": 203,
+      "first_time": 46,
+      "top_community": {
+        "यादव": 365,
+        "देवी": 341,
+        "खातुन": 137
+      }
+    }
+  ],
+  "rsp_members": {
+    "total": 766,
+    "members": []
+  },
+  "swing_voters": 13555,
+  "female_ratio": 45.3,
+  "first_time_voters": 3770,
+  "top_communities": {
+    "देवी": 15720,
+    "यादव": 14072,
+    "खातुन": 5789,
+    "साह": 4462,
+    "महतो": 1430,
+    "थारु": 908,
+    "ठाकुर": 886,
+    "सिंह": 801,
+    "कवारी": 561,
+    "झा": 540,
+    "शेष": 455,
+    "दास": 413,
+    "देबी": 329,
+    "चौधरी": 326,
+    "शर्मा": 271,
+    "सहनी": 255,
+    "पासवान": 243,
+    "मण्डल": 235,
+    "सदा": 233,
+    "पासमान": 198
+  },
+  "age_distribution": {
+    "36-50": 34049,
+    "26-35": 23059,
+    "51-65": 22631,
+    "65+": 18576,
+    "18-25": 9279
+  },
+  "average_age": 46.6,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Yadav": 110585,
+      "Musalman": 107170,
+      "Dhanuk": 44411,
+      "Koiri/Kushwaha": 38441,
+      "Teli": 27937,
+      "Chamar/Harijan/Ram": 22643,
+      "Musahar": 19342,
+      "Bhumihar": 15956,
+      "Magar": 14693,
+      "Dusadh/Pasawan/Pasi": 12850,
+      "Khatwe": 10825,
+      "Nuniya": 10706,
+      "Tharu": 10082,
+      "Sundi": 8781,
+      "Kshetri": 8570,
+      "Tamang": 8252,
+      "Tatma/Tatwa": 7903,
+      "Brahman - Hill": 6530,
+      "Brahman - Tarai": 6358,
+      "Mallaha": 6103,
+      "Bin": 4981,
+      "Kewat": 3575,
+      "Bishwokarma": 3499,
+      "Bantar/Sardar": 3187,
+      "Kalwar": 2970,
+      "Newa: (Newar)": 2720,
+      "Rajput": 2011,
+      "Pariyar": 1457,
+      "Sonar": 1378,
+      "Kurmi": 1049,
+      "Kanu": 953,
+      "Lohar": 848,
+      "Kumhar": 817
+    },
+    "religion": {
+      "hindu": 583668,
+      "islam": 109689,
+      "bouddha": 10941,
+      "christian": 1137,
+      "prakriti": 230,
+      "kirat": 219,
+      "jain": 26,
+      "sikha": 2,
+      "bon": 0,
+      "bahai": 0
+    },
+    "mother_tongue": {
+      "Maithili": 500705,
+      "Magahi": 77469,
+      "Urdu": 44000,
+      "Nepali": 39134,
+      "Bajjika": 12434,
+      "Magar Dhut": 12393,
+      "Tamang": 7098,
+      "Tharu": 6223,
+      "Musalman": 1636,
+      "Hindi": 1587,
+      "Nepalbhasha (Newari)": 1279,
+      "Bhujel": 265,
+      "Bhojpuri": 231,
+      "Rai": 216,
+      "Others": 134,
+      "Majhi": 37,
+      "Marwadi": 23,
+      "Rajbanshi": 13
+    },
+    "literacy": {
+      "read_write": 376738,
+      "read_only": 1868,
+      "cannot_read_write": 251883,
+      "total": 630594
+    },
+    "marital_status": {
+      "never_married": 187545,
+      "married": 336859,
+      "widow": 22111,
+      "divorced": 313,
+      "separated": 691
+    },
+    "total_ethnic_groups": 33,
+    "census_population": 706994,
+    "census_pop_male": 349159,
+    "census_pop_female": 357835
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 56752,
+    "total_parties": 47,
+    "winner_party": "LSP",
+    "winner_party_np": "लोकतान्त्रिक समाजवादी पार्टी नेपाल",
+    "winner_votes": 15725,
+    "rsp_votes": 891,
+    "rsp_vote_share": 1.57,
+    "rsp_rank": 10,
+    "rsp_gap_to_winner": 14834,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "लोकतान्त्रिक समाजवादी पार्टी नेपाल",
+        "party_abbrev": "LSP",
+        "votes": 15725,
+        "vote_share": 27.71
+      },
+      {
+        "rank": 2,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 10189,
+        "vote_share": 17.95
+      },
+      {
+        "rank": 3,
+        "party": "जनमत पार्टी",
+        "party_abbrev": "Janmat",
+        "votes": 7998,
+        "vote_share": 14.09
+      },
+      {
+        "rank": 4,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 5324,
+        "vote_share": 9.38
+      },
+      {
+        "rank": 5,
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 4613,
+        "vote_share": 8.13
+      },
+      {
+        "rank": 6,
+        "party": "तराई मधेश लोकतान्त्रिक पार्टी",
+        "party_abbrev": "तराई मधेश लोकतान्त्रिक पार्टी",
+        "votes": 2860,
+        "vote_share": 5.04
+      },
+      {
+        "rank": 7,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 2623,
+        "vote_share": 4.62
+      },
+      {
+        "rank": 8,
+        "party": "नेपाल संघीय समाजवादी पार्टी",
+        "party_abbrev": "नेपाल संघीय समाजवादी पार्टी",
+        "votes": 1553,
+        "vote_share": 2.74
+      },
+      {
+        "rank": 9,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 1218,
+        "vote_share": 2.15
+      },
+      {
+        "rank": 10,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 891,
+        "vote_share": 1.57
+      }
+    ]
+  }
+}

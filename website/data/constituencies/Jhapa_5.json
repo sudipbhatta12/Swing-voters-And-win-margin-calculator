@@ -1,0 +1,1366 @@
+{
+  "province": "Koshi Province",
+  "district": "Jhapa",
+  "constituency": 5,
+  "local_levels": [
+    "कमल गाउँपालिका",
+    "गौरादह नगरपालिका",
+    "गौरीगञ्‍ज गाउँपालिका",
+    "दमक नगरपालिका"
+  ],
+  "rsp_members": {
+    "Damak||1": 135,
+    "Damak||2": 185,
+    "Damak||3": 168,
+    "Damak||4": 371,
+    "Damak||5": 248,
+    "Damak||6": 57,
+    "Damak||7": 88,
+    "Damak||8": 119,
+    "Damak||9": 180,
+    "Damak||10": 105,
+    "Gauradhaha||1": 127,
+    "Gauradhaha||2": 143,
+    "Gauradhaha||3": 126,
+    "Gauradhaha||4": 173,
+    "Gauradhaha||5": 146,
+    "Gauradhaha||6": 65,
+    "Gauradhaha||7": 105,
+    "Gauradhaha||8": 101,
+    "Gauriganj||3": 58,
+    "Gauriganj||4": 9,
+    "Gauriganj||5": 14,
+    "Gauriganj||6": 44,
+    "Kamal||1": 60,
+    "Kamal||2": 63,
+    "Kamal||3": 74,
+    "Kamal||4": 71,
+    "Kamal||5": 93,
+    "Kamal||6": 83,
+    "Kamal||7": 62
+  },
+  "election_2079": {
+    "margin_absolute": 28576,
+    "margin_pct": 30.44,
+    "winner_party": "UML",
+    "runner_up_party": "NC",
+    "winner_party_np": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+    "runner_up_party_np": "नेपाली काँग्रेस",
+    "rsp_candidate": "शुरेस कुमार पोखरेल",
+    "rsp_votes": 11759,
+    "rsp_vote_share": 12.53,
+    "rsp_rank": 3,
+    "gap_to_winner_abs": 40560,
+    "gap_to_winner_pct": 43.21,
+    "winner_votes": 52319,
+    "winner_name": "के.पी शर्मा ओली",
+    "total_valid_votes": 93870,
+    "total_candidates": 25,
+    "runner_up_name": "खगेन्द्र अधिकारी",
+    "runner_up_votes": 23743,
+    "candidates": [
+      {
+        "name": "के.पी शर्मा ओली",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "party_abbrev": "UML",
+        "votes": 52319,
+        "rank": 1
+      },
+      {
+        "name": "खगेन्द्र अधिकारी",
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 23743,
+        "rank": 2
+      },
+      {
+        "name": "शुरेस कुमार पोखरेल",
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 11759,
+        "rank": 3
+      },
+      {
+        "name": "भीम राजवंशी",
+        "party": "जनमत पार्टी",
+        "party_abbrev": "Janmat",
+        "votes": 1485,
+        "rank": 4
+      },
+      {
+        "name": "कविन्द्र शेर्मा लिम्बु",
+        "party": "संघीय लोकतान्त्रिक राष्ट्रिय मञ्च",
+        "party_abbrev": "SLRM",
+        "votes": 1281,
+        "rank": 5
+      },
+      {
+        "name": "सान बहादुर मेचे",
+        "party": "मंगोल नेशनल अर्गनाइजेसन",
+        "party_abbrev": "MNO",
+        "votes": 744,
+        "rank": 6
+      },
+      {
+        "name": "ओम माया आङदेम्वे",
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 629,
+        "rank": 7
+      },
+      {
+        "name": "दिपक कुमार पाठक",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 356,
+        "rank": 8
+      },
+      {
+        "name": "रुद्र प्रसाद दाहाल",
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "नेपाल मजदुर किसान पार्टी",
+        "votes": 250,
+        "rank": 9
+      },
+      {
+        "name": "कल्पना लावती",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 224,
+        "rank": 10
+      },
+      {
+        "name": "पदम बहादुर जवेगु",
+        "party": "राष्ट्रिय जनमुक्ति पार्टी",
+        "party_abbrev": "RJP",
+        "votes": 214,
+        "rank": 11
+      },
+      {
+        "name": "केदार नाथ चापागाई",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 165,
+        "rank": 12
+      },
+      {
+        "name": "चन्द्र प्रसाद राजवंशी",
+        "party": "लोकतान्त्रिक समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "LSP",
+        "votes": 105,
+        "rank": 13
+      },
+      {
+        "name": "राजन चुडाल",
+        "party": "नेश्नलिष्ट पिपल्स पार्टी",
+        "party_abbrev": "नेश्नलिष्ट पिपल्स पार्टी",
+        "votes": 88,
+        "rank": 14
+      },
+      {
+        "name": "रोहीत प्रसाद पौड्याल",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 81,
+        "rank": 15
+      },
+      {
+        "name": "तुलसी राम काफ्ले",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 70,
+        "rank": 16
+      },
+      {
+        "name": "रेवती रमण खनाल",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 63,
+        "rank": 17
+      },
+      {
+        "name": "रामचन्द्र बानिया",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 57,
+        "rank": 18
+      },
+      {
+        "name": "सेखरनाथ सेडाई",
+        "party": "नेपाली कांग्रेस (बी.पी.)",
+        "party_abbrev": "NC-BP",
+        "votes": 51,
+        "rank": 19
+      },
+      {
+        "name": "इन्द्रमणी दाहाल",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 50,
+        "rank": 20
+      },
+      {
+        "name": "राम प्रसाद पाठक",
+        "party": "सचेत नेपाली पार्टी(एकल चुनाव चिन्ह)",
+        "party_abbrev": "सचेत नेपाली पार्टी(एकल चुनाव च",
+        "votes": 49,
+        "rank": 21
+      },
+      {
+        "name": "भेषराज भट्टराई",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 41,
+        "rank": 22
+      },
+      {
+        "name": "तिर्थेश्‍वर चौधरी",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 20,
+        "rank": 23
+      },
+      {
+        "name": "शान्ता अधिकारी",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 13,
+        "rank": 24
+      },
+      {
+        "name": "सिताराम पोख्रेल",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 13,
+        "rank": 25
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 163377,
+    "estimated_turnout": 99661,
+    "turnout_rate": 0.61,
+    "win_target": 44471,
+    "rsp_base_votes": 11759,
+    "swing_pool": 151618,
+    "votes_needed": 32712,
+    "required_capture_rate": 106.9,
+    "difficulty": "uphill",
+    "enp": 2.6,
+    "rsp_2079_votes": 11759,
+    "rsp_2079_share": 12.53
+  },
+  "total_voters": 163377,
+  "total_male": 81081,
+  "total_female": 82296,
+  "polling_stations": [
+    {
+      "name": "नरेन्द्र जनता मा.वि., सरङपाडा",
+      "municipality": "कमल गाउँपालिका",
+      "ward": "1",
+      "total": 2453,
+      "male": 1288,
+      "female": 1165,
+      "swing_voters": 403,
+      "first_time": 98,
+      "top_community": {
+        "भण्डारी": 137,
+        "कार्की": 135,
+        "खड्का": 110
+      }
+    },
+    {
+      "name": "बाँसबारी माध्यामिक विद्यालय, बाँसबारी",
+      "municipality": "कमल गाउँपालिका",
+      "ward": "1",
+      "total": 2759,
+      "male": 1453,
+      "female": 1306,
+      "swing_voters": 388,
+      "first_time": 91,
+      "top_community": {
+        "कार्की": 206,
+        "थापा": 106,
+        "खड्का": 92
+      }
+    },
+    {
+      "name": "कमला म.-आ. मा.वि., क्याम्पाबजार",
+      "municipality": "कमल गाउँपालिका",
+      "ward": "2",
+      "total": 2833,
+      "male": 1394,
+      "female": 1439,
+      "swing_voters": 450,
+      "first_time": 131,
+      "top_community": {
+        "श्रेष्ठ": 241,
+        "अधिकारी": 145,
+        "राई": 115
+      }
+    },
+    {
+      "name": "महेन्द्र रत्न मा.वि., समयगढ",
+      "municipality": "कमल गाउँपालिका",
+      "ward": "2",
+      "total": 2406,
+      "male": 1224,
+      "female": 1182,
+      "swing_voters": 340,
+      "first_time": 80,
+      "top_community": {
+        "श्रेष्ठ": 135,
+        "कार्की": 110,
+        "राई": 108
+      }
+    },
+    {
+      "name": "शहिद धर्मभक्त मा.वि., केरखा",
+      "municipality": "कमल गाउँपालिका",
+      "ward": "3",
+      "total": 5103,
+      "male": 2458,
+      "female": 2644,
+      "swing_voters": 786,
+      "first_time": 196,
+      "top_community": {
+        "राई": 279,
+        "लिम्बु": 233,
+        "अधिकारी": 175
+      }
+    },
+    {
+      "name": "सरस्वती माध्यामिक विद्यालय, मयुरभिट्टा",
+      "municipality": "कमल गाउँपालिका",
+      "ward": "4",
+      "total": 6032,
+      "male": 2954,
+      "female": 3078,
+      "swing_voters": 907,
+      "first_time": 206,
+      "top_community": {
+        "राई": 1251,
+        "श्रेष्ठ": 228,
+        "लिम्बु": 180
+      }
+    },
+    {
+      "name": "मंगलमय मा.वि., पाडाजुँगी",
+      "municipality": "कमल गाउँपालिका",
+      "ward": "5",
+      "total": 6651,
+      "male": 3209,
+      "female": 3442,
+      "swing_voters": 992,
+      "first_time": 233,
+      "top_community": {
+        "राई": 983,
+        "कार्की": 278,
+        "लिम्बु": 225
+      }
+    },
+    {
+      "name": "शहिद रत्न आ बि, सिम्ले",
+      "municipality": "कमल गाउँपालिका",
+      "ward": "5",
+      "total": 586,
+      "male": 314,
+      "female": 272,
+      "swing_voters": 90,
+      "first_time": 22,
+      "top_community": {
+        "राई": 73,
+        "लिम्बु": 72,
+        "सम्वाहाम्फे": 40
+      }
+    },
+    {
+      "name": "बाणी मा.वि., गोहाबारी",
+      "municipality": "कमल गाउँपालिका",
+      "ward": "6",
+      "total": 5885,
+      "male": 2875,
+      "female": 3010,
+      "swing_voters": 938,
+      "first_time": 234,
+      "top_community": {
+        "राई": 365,
+        "ताजपुरिया": 318,
+        "भण्डारी": 157
+      }
+    },
+    {
+      "name": "अरनिको आधारभूत विद्यालय, झरका",
+      "municipality": "कमल गाउँपालिका",
+      "ward": "7",
+      "total": 1163,
+      "male": 573,
+      "female": 590,
+      "swing_voters": 139,
+      "first_time": 31,
+      "top_community": {
+        "ताजपुरिया": 111,
+        "धिमाल": 71,
+        "कार्की": 39
+      }
+    },
+    {
+      "name": "पिङडांडा आधारभूत विद्यालय, पिङडांडा",
+      "municipality": "कमल गाउँपालिका",
+      "ward": "7",
+      "total": 1618,
+      "male": 778,
+      "female": 840,
+      "swing_voters": 190,
+      "first_time": 52,
+      "top_community": {
+        "राई": 338,
+        "धिमाल": 124,
+        "गुरुङ्ग": 116
+      }
+    },
+    {
+      "name": "सरस्वती मा.वि., रंगपुर",
+      "municipality": "कमल गाउँपालिका",
+      "ward": "7",
+      "total": 1834,
+      "male": 934,
+      "female": 900,
+      "swing_voters": 227,
+      "first_time": 53,
+      "top_community": {
+        "ताजपुरिया": 185,
+        "भण्डारी": 85,
+        "दंगाल": 69
+      }
+    },
+    {
+      "name": "सिंहदेवी आधारभूत विद्यालय, विष्णुकट्टा",
+      "municipality": "कमल गाउँपालिका",
+      "ward": "7",
+      "total": 1463,
+      "male": 696,
+      "female": 767,
+      "swing_voters": 197,
+      "first_time": 52,
+      "top_community": {
+        "राई": 210,
+        "लिम्बु": 117,
+        "विश्वकर्मा": 87
+      }
+    },
+    {
+      "name": "जनता मा.वि., गौरादह बजार",
+      "municipality": "गौरादह नगरपालिका",
+      "ward": "1",
+      "total": 4185,
+      "male": 2090,
+      "female": 2095,
+      "swing_voters": 675,
+      "first_time": 171,
+      "top_community": {
+        "ताजपुरिया": 211,
+        "कार्की": 177,
+        "दाहाल": 154
+      }
+    },
+    {
+      "name": "मोती मा.वि., सितापुरी",
+      "municipality": "गौरादह नगरपालिका",
+      "ward": "1",
+      "total": 2719,
+      "male": 1375,
+      "female": 1344,
+      "swing_voters": 383,
+      "first_time": 86,
+      "top_community": {
+        "श्रेष्ठ": 187,
+        "राई": 179,
+        "ताजपुरीया": 92
+      }
+    },
+    {
+      "name": "गौरादह कृषि क्याम्पस, गौरादह",
+      "municipality": "गौरादह नगरपालिका",
+      "ward": "2",
+      "total": 1621,
+      "male": 784,
+      "female": 837,
+      "swing_voters": 258,
+      "first_time": 54,
+      "top_community": {
+        "कार्की": 112,
+        "ताजपुरिया": 90,
+        "ताजपुरीया": 62
+      }
+    },
+    {
+      "name": "सरस्वती आधारभूत विद्यालय, हाँसखोरा",
+      "municipality": "गौरादह नगरपालिका",
+      "ward": "2",
+      "total": 1899,
+      "male": 967,
+      "female": 932,
+      "swing_voters": 253,
+      "first_time": 47,
+      "top_community": {
+        "ताजपुरिया": 170,
+        "खड्का": 90,
+        "दाहाल": 60
+      }
+    },
+    {
+      "name": "दुर्गादेवी प्रा.वि., जामबाडी",
+      "municipality": "गौरादह नगरपालिका",
+      "ward": "3",
+      "total": 1374,
+      "male": 692,
+      "female": 682,
+      "swing_voters": 187,
+      "first_time": 55,
+      "top_community": {
+        "कार्की": 173,
+        "अधिकारी": 86,
+        "खत्री": 43
+      }
+    },
+    {
+      "name": "सुर्यौदय आधारभूत विद्यालय, धिमधिमे",
+      "municipality": "गौरादह नगरपालिका",
+      "ward": "3",
+      "total": 2416,
+      "male": 1218,
+      "female": 1198,
+      "swing_voters": 401,
+      "first_time": 99,
+      "top_community": {
+        "कार्की": 171,
+        "अधिकारी": 144,
+        "दाहाल": 116
+      }
+    },
+    {
+      "name": "कञ्चनजंघा आधारभूत विद्यालय, मैदानघोपा",
+      "municipality": "गौरादह नगरपालिका",
+      "ward": "4",
+      "total": 1389,
+      "male": 709,
+      "female": 680,
+      "swing_voters": 192,
+      "first_time": 47,
+      "top_community": {
+        "ताजपुरीया": 223,
+        "दाहाल": 97,
+        "ताजपुरिया": 91
+      }
+    },
+    {
+      "name": "जनता आधारभूत विद्यालय, किस्तिचौन",
+      "municipality": "गौरादह नगरपालिका",
+      "ward": "4",
+      "total": 2157,
+      "male": 1066,
+      "female": 1091,
+      "swing_voters": 289,
+      "first_time": 60,
+      "top_community": {
+        "श्रेष्ठ": 240,
+        "तामाङ्ग": 141,
+        "कार्की": 93
+      }
+    },
+    {
+      "name": "डोरामारी मा.वि., डोरामारी",
+      "municipality": "गौरादह नगरपालिका",
+      "ward": "4",
+      "total": 1079,
+      "male": 574,
+      "female": 505,
+      "swing_voters": 176,
+      "first_time": 53,
+      "top_community": {
+        "कार्की": 122,
+        "भण्डारी": 122,
+        "कटुवाल": 70
+      }
+    },
+    {
+      "name": "भिमसेन माध्यामिक विद्यालय, मजुवा",
+      "municipality": "गौरादह नगरपालिका",
+      "ward": "4",
+      "total": 1610,
+      "male": 824,
+      "female": 786,
+      "swing_voters": 217,
+      "first_time": 51,
+      "top_community": {
+        "घिमिरे": 99,
+        "कार्की": 87,
+        "अधिकारी": 71
+      }
+    },
+    {
+      "name": "जनज्योति आधारभूत विद्यालय, तिसियाचौन",
+      "municipality": "गौरादह नगरपालिका",
+      "ward": "5",
+      "total": 520,
+      "male": 254,
+      "female": 266,
+      "swing_voters": 79,
+      "first_time": 26,
+      "top_community": {
+        "थापा": 58,
+        "चुडाल": 30,
+        "श्रेष्ठ": 29
+      }
+    },
+    {
+      "name": "जनता मा.वि., बालुबथान",
+      "municipality": "गौरादह नगरपालिका",
+      "ward": "5",
+      "total": 1860,
+      "male": 948,
+      "female": 912,
+      "swing_voters": 219,
+      "first_time": 43,
+      "top_community": {
+        "चेम्जोङ्ग": 84,
+        "थापा": 81,
+        "श्रेष्ठ": 66
+      }
+    },
+    {
+      "name": "भद्रकाली मा.वि., चप्रामारी",
+      "municipality": "गौरादह नगरपालिका",
+      "ward": "5",
+      "total": 1295,
+      "male": 657,
+      "female": 638,
+      "swing_voters": 186,
+      "first_time": 33,
+      "top_community": {
+        "शर्मा": 161,
+        "राजवंशी": 142,
+        "मिया": 53
+      }
+    },
+    {
+      "name": "स्कुलचौन मा.वि., स्कुलचौन",
+      "municipality": "गौरादह नगरपालिका",
+      "ward": "5",
+      "total": 2612,
+      "male": 1279,
+      "female": 1333,
+      "swing_voters": 421,
+      "first_time": 95,
+      "top_community": {
+        "श्रेष्ठ": 227,
+        "कार्की": 125,
+        "चौधरी": 102
+      }
+    },
+    {
+      "name": "जनज्योति मा.वि. दामना",
+      "municipality": "गौरादह नगरपालिका",
+      "ward": "6",
+      "total": 2245,
+      "male": 1165,
+      "female": 1080,
+      "swing_voters": 323,
+      "first_time": 68,
+      "top_community": {
+        "राजवंशी": 322,
+        "शर्मा": 240,
+        "गनगाई": 99
+      }
+    },
+    {
+      "name": "जनता आधारभूत विद्यालय, कोहोवरा",
+      "municipality": "गौरादह नगरपालिका",
+      "ward": "6",
+      "total": 2812,
+      "male": 1497,
+      "female": 1315,
+      "swing_voters": 373,
+      "first_time": 48,
+      "top_community": {
+        "ताजपुरिया": 587,
+        "ताजपुरीया": 198,
+        "राजवंशी": 156
+      }
+    },
+    {
+      "name": "गौरिया आधारभुत विद्यालय, गछियामारी",
+      "municipality": "गौरादह नगरपालिका",
+      "ward": "7",
+      "total": 1249,
+      "male": 636,
+      "female": 613,
+      "swing_voters": 173,
+      "first_time": 41,
+      "top_community": {
+        "राजवंशी": 158,
+        "खरेल": 82,
+        "बराल": 44
+      }
+    },
+    {
+      "name": "भारती आधारभूत विद्यालय, दुधाली",
+      "municipality": "गौरादह नगरपालिका",
+      "ward": "7",
+      "total": 1185,
+      "male": 582,
+      "female": 603,
+      "swing_voters": 154,
+      "first_time": 38,
+      "top_community": {
+        "राजवंशी": 313,
+        "तामाङ्ग": 54,
+        "कार्की": 48
+      }
+    },
+    {
+      "name": "श्री आधारभूत विद्यालय ग्वालडुब्बा",
+      "municipality": "गौरादह नगरपालिका",
+      "ward": "7",
+      "total": 3267,
+      "male": 1674,
+      "female": 1593,
+      "swing_voters": 520,
+      "first_time": 123,
+      "top_community": {
+        "राजवंशी": 461,
+        "माक्रा": 182,
+        "कार्की": 128
+      }
+    },
+    {
+      "name": "अरूणोदय आधारभूत विद्यालय, जुरोपानी",
+      "municipality": "गौरादह नगरपालिका",
+      "ward": "8",
+      "total": 2358,
+      "male": 1206,
+      "female": 1152,
+      "swing_voters": 367,
+      "first_time": 90,
+      "top_community": {
+        "राजवंशी": 564,
+        "कार्की": 116,
+        "माझी": 96
+      }
+    },
+    {
+      "name": "बैराती आ बि, बैराती",
+      "municipality": "गौरादह नगरपालिका",
+      "ward": "8",
+      "total": 1623,
+      "male": 832,
+      "female": 791,
+      "swing_voters": 195,
+      "first_time": 37,
+      "top_community": {
+        "राजवंशी": 453,
+        "ताजपुरीया": 290,
+        "ताजपुरिया": 127
+      }
+    },
+    {
+      "name": "गौरी आधारभूत विद्यालय, ठेकीटोला",
+      "municipality": "गौरीगञ्‍ज गाउँपालिका",
+      "ward": "3",
+      "total": 1814,
+      "male": 912,
+      "female": 902,
+      "swing_voters": 225,
+      "first_time": 37,
+      "top_community": {
+        "राई": 138,
+        "श्रेष्ठ": 100,
+        "माझी": 79
+      }
+    },
+    {
+      "name": "गौरीगञ्ज आधारभूत विद्यालय, गौरीगञ्ज",
+      "municipality": "गौरीगञ्‍ज गाउँपालिका",
+      "ward": "3",
+      "total": 1496,
+      "male": 730,
+      "female": 766,
+      "swing_voters": 215,
+      "first_time": 33,
+      "top_community": {
+        "महतो": 222,
+        "राजवंशी": 179,
+        "कार्की": 98
+      }
+    },
+    {
+      "name": "गौरीगञ्ज मा.वि., गौरीगञज",
+      "municipality": "गौरीगञ्‍ज गाउँपालिका",
+      "ward": "3",
+      "total": 2023,
+      "male": 1044,
+      "female": 979,
+      "swing_voters": 416,
+      "first_time": 107,
+      "top_community": {
+        "महतो": 209,
+        "साह": 155,
+        "राजवंशी": 152
+      }
+    },
+    {
+      "name": "सरस्वती आधारभूत विद्यालय, कदमगाछी",
+      "municipality": "गौरीगञ्‍ज गाउँपालिका",
+      "ward": "4",
+      "total": 2867,
+      "male": 1461,
+      "female": 1406,
+      "swing_voters": 466,
+      "first_time": 62,
+      "top_community": {
+        "गिरी": 589,
+        "ताजपुरिया": 483,
+        "ताजपुरीया": 467
+      }
+    },
+    {
+      "name": "जनता आधारभूत विद्यालय, चिलहरा",
+      "municipality": "गौरीगञ्‍ज गाउँपालिका",
+      "ward": "5",
+      "total": 1856,
+      "male": 971,
+      "female": 885,
+      "swing_voters": 269,
+      "first_time": 52,
+      "top_community": {
+        "राजवंशी": 371,
+        "ताजपुरिया": 271,
+        "गन्गाई": 218
+      }
+    },
+    {
+      "name": "जनता बालविकास आधारभूत विद्यालय, डांगीटोल",
+      "municipality": "गौरीगञ्‍ज गाउँपालिका",
+      "ward": "5",
+      "total": 902,
+      "male": 470,
+      "female": 432,
+      "swing_voters": 110,
+      "first_time": 19,
+      "top_community": {
+        "गन्गाई": 525,
+        "सिंह": 62,
+        "महतो": 59
+      }
+    },
+    {
+      "name": "खजुरगाछी मा.वि., खजुरगाछी",
+      "municipality": "गौरीगञ्‍ज गाउँपालिका",
+      "ward": "6",
+      "total": 2717,
+      "male": 1381,
+      "female": 1336,
+      "swing_voters": 533,
+      "first_time": 122,
+      "top_community": {
+        "यादव": 681,
+        "राजवंशी": 227,
+        "शाह": 101
+      }
+    },
+    {
+      "name": "राष्ट्रिय आधारभूत विद्यालय, गौरीयाडाँगी",
+      "municipality": "गौरीगञ्‍ज गाउँपालिका",
+      "ward": "6",
+      "total": 1446,
+      "male": 719,
+      "female": 727,
+      "swing_voters": 143,
+      "first_time": 27,
+      "top_community": {
+        "राजवंशी": 230,
+        "महतो": 180,
+        "मिया": 124
+      }
+    },
+    {
+      "name": "दमक न.पा. भवन",
+      "municipality": "दमक नगरपालिका",
+      "ward": "1",
+      "total": 6794,
+      "male": 3230,
+      "female": 3563,
+      "swing_voters": 1051,
+      "first_time": 283,
+      "top_community": {
+        "राई": 842,
+        "श्रेष्ठ": 398,
+        "कुमाल": 316
+      }
+    },
+    {
+      "name": "जनता आधारभूत विद्यालय, सानोबाह्रघरे",
+      "municipality": "दमक नगरपालिका",
+      "ward": "10",
+      "total": 1242,
+      "male": 618,
+      "female": 624,
+      "swing_voters": 181,
+      "first_time": 52,
+      "top_community": {
+        "भण्डारी": 135,
+        "भट्टराई": 93,
+        "राई": 84
+      }
+    },
+    {
+      "name": "पशुपति माध्यामिक विद्यालय, सानोबाह्रघरे",
+      "municipality": "दमक नगरपालिका",
+      "ward": "10",
+      "total": 1477,
+      "male": 736,
+      "female": 741,
+      "swing_voters": 205,
+      "first_time": 44,
+      "top_community": {
+        "धिमाल": 631,
+        "कार्की": 62,
+        "लिम्बु": 48
+      }
+    },
+    {
+      "name": "सिंहदेवी मा.वि., सानोबाह्रघरे",
+      "municipality": "दमक नगरपालिका",
+      "ward": "10",
+      "total": 2045,
+      "male": 1028,
+      "female": 1017,
+      "swing_voters": 378,
+      "first_time": 93,
+      "top_community": {
+        "धिमाल": 238,
+        "न्यौपाने": 181,
+        "श्रेष्ठ": 112
+      }
+    },
+    {
+      "name": "समाज सुधार प्रतिस्ठान, डाकेनी",
+      "municipality": "दमक नगरपालिका",
+      "ward": "2",
+      "total": 1570,
+      "male": 759,
+      "female": 811,
+      "swing_voters": 220,
+      "first_time": 55,
+      "top_community": {
+        "धिमाल": 270,
+        "श्रेष्ठ": 68,
+        "भट्टराई": 61
+      }
+    },
+    {
+      "name": "सरस्वती मा.वि., बेलडाँगी",
+      "municipality": "दमक नगरपालिका",
+      "ward": "2",
+      "total": 2490,
+      "male": 1207,
+      "female": 1283,
+      "swing_voters": 376,
+      "first_time": 91,
+      "top_community": {
+        "राई": 232,
+        "श्रेष्ठ": 130,
+        "मगर": 125
+      }
+    },
+    {
+      "name": "हिमालय मा.वि., हिमालीमार्ग",
+      "municipality": "दमक नगरपालिका",
+      "ward": "2",
+      "total": 2716,
+      "male": 1315,
+      "female": 1401,
+      "swing_voters": 442,
+      "first_time": 115,
+      "top_community": {
+        "धिमाल": 266,
+        "राई": 165,
+        "थापा": 146
+      }
+    },
+    {
+      "name": "चुलाचुली माध्यामिक विद्यालय, दुम्से",
+      "municipality": "दमक नगरपालिका",
+      "ward": "3",
+      "total": 3021,
+      "male": 1558,
+      "female": 1463,
+      "swing_voters": 479,
+      "first_time": 110,
+      "top_community": {
+        "राई": 196,
+        "तामाङ्ग": 162,
+        "भण्डारी": 129
+      }
+    },
+    {
+      "name": "जनज्योती आधारभूत विद्यालय, गोलाटार",
+      "municipality": "दमक नगरपालिका",
+      "ward": "3",
+      "total": 2176,
+      "male": 1055,
+      "female": 1121,
+      "swing_voters": 291,
+      "first_time": 58,
+      "top_community": {
+        "धिमाल": 317,
+        "खड्का": 118,
+        "मगर": 89
+      }
+    },
+    {
+      "name": "ढुकुरपानी मा.वि., ढुकुरपानी",
+      "municipality": "दमक नगरपालिका",
+      "ward": "3",
+      "total": 2825,
+      "male": 1367,
+      "female": 1458,
+      "swing_voters": 408,
+      "first_time": 96,
+      "top_community": {
+        "धिमाल": 348,
+        "श्रेष्ठ": 168,
+        "दाहाल": 124
+      }
+    },
+    {
+      "name": "कृष्ण माध्यामिक विद्यालय, कृष्णमन्दिर",
+      "municipality": "दमक नगरपालिका",
+      "ward": "4",
+      "total": 1839,
+      "male": 901,
+      "female": 938,
+      "swing_voters": 284,
+      "first_time": 73,
+      "top_community": {
+        "धिमाल": 225,
+        "दहाल": 103,
+        "दाहाल": 84
+      }
+    },
+    {
+      "name": "जनचेतना आधारभूत विद्यालय, अर्नाखाडी",
+      "municipality": "दमक नगरपालिका",
+      "ward": "4",
+      "total": 2225,
+      "male": 1069,
+      "female": 1156,
+      "swing_voters": 299,
+      "first_time": 39,
+      "top_community": {
+        "धिमाल": 467,
+        "कार्की": 119,
+        "भट्टराई": 92
+      }
+    },
+    {
+      "name": "वडा समिति कार्यालय, अडियामहल",
+      "municipality": "दमक नगरपालिका",
+      "ward": "4",
+      "total": 2994,
+      "male": 1459,
+      "female": 1535,
+      "swing_voters": 445,
+      "first_time": 109,
+      "top_community": {
+        "धिमाल": 311,
+        "कार्की": 157,
+        "विश्‍वकर्मा": 133
+      }
+    },
+    {
+      "name": "दिपिनी माध्यामिक विद्यालय, सिमलडांडा",
+      "municipality": "दमक नगरपालिका",
+      "ward": "5",
+      "total": 7984,
+      "male": 3854,
+      "female": 4130,
+      "swing_voters": 1262,
+      "first_time": 361,
+      "top_community": {
+        "राई": 535,
+        "कार्की": 287,
+        "भट्टराई": 266
+      }
+    },
+    {
+      "name": "सडक विभाग भवन, कोलेनी",
+      "municipality": "दमक नगरपालिका",
+      "ward": "6",
+      "total": 4460,
+      "male": 2254,
+      "female": 2206,
+      "swing_voters": 686,
+      "first_time": 182,
+      "top_community": {
+        "राई": 323,
+        "श्रेष्ठ": 323,
+        "शाह": 221
+      }
+    },
+    {
+      "name": "पृथ्वी माध्यामिक विद्यालय, राधाकृष्ण मन्दिर",
+      "municipality": "दमक नगरपालिका",
+      "ward": "7",
+      "total": 5523,
+      "male": 2722,
+      "female": 2801,
+      "swing_voters": 975,
+      "first_time": 268,
+      "top_community": {
+        "राई": 543,
+        "श्रेष्ठ": 355,
+        "शाह": 222
+      }
+    },
+    {
+      "name": "जनता माध्यामिक विद्यालय, आइतवारे",
+      "municipality": "दमक नगरपालिका",
+      "ward": "8",
+      "total": 6671,
+      "male": 3238,
+      "female": 3433,
+      "swing_voters": 1060,
+      "first_time": 280,
+      "top_community": {
+        "राई": 349,
+        "भट्टराई": 212,
+        "अधिकारी": 204
+      }
+    },
+    {
+      "name": "पाणिनी मा.वि., लामाटोली",
+      "municipality": "दमक नगरपालिका",
+      "ward": "9",
+      "total": 4157,
+      "male": 2000,
+      "female": 2157,
+      "swing_voters": 546,
+      "first_time": 100,
+      "top_community": {
+        "धिमाल": 449,
+        "तामाङ्ग": 171,
+        "श्रेष्‍ठ": 139
+      }
+    },
+    {
+      "name": "सरस्वती मा.वि., इटाभट्टा",
+      "municipality": "दमक नगरपालिका",
+      "ward": "9",
+      "total": 3788,
+      "male": 1844,
+      "female": 1944,
+      "swing_voters": 641,
+      "first_time": 191,
+      "top_community": {
+        "राई": 172,
+        "तामाङ्ग": 157,
+        "अधिकारी": 116
+      }
+    }
+  ],
+  "swing_voters": 24694,
+  "female_ratio": 50.4,
+  "first_time_voters": 5903,
+  "top_communities": {
+    "राई": 7480,
+    "राजवंशी": 3728,
+    "धिमाल": 3717,
+    "श्रेष्ठ": 3007,
+    "कार्की": 2843,
+    "ताजपुरिया": 2644,
+    "ताजपुरीया": 1332,
+    "अधिकारी": 941,
+    "लिम्बु": 875,
+    "भण्डारी": 765,
+    "गन्गाई": 743,
+    "भट्टराई": 724,
+    "तामाङ्ग": 685,
+    "यादव": 681,
+    "महतो": 670,
+    "दाहाल": 635,
+    "गिरी": 589,
+    "शाह": 544,
+    "खड्का": 410,
+    "शर्मा": 401
+  },
+  "age_distribution": {
+    "36-50": 54680,
+    "51-65": 36003,
+    "26-35": 33468,
+    "65+": 25171,
+    "18-25": 14057
+  },
+  "average_age": 46.4,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Brahman - Hill": 231192,
+      "Kshetri": 166702,
+      "Rajbansi": 78299,
+      "Yakthung/Limbu": 72134,
+      "Rai": 42596,
+      "Bishwokarma": 32910,
+      "Santhal": 31447,
+      "Tamang": 30258,
+      "Newa: (Newar)": 29963,
+      "Musalman": 24555,
+      "Pariyar": 14241,
+      "Magar": 12975,
+      "Tajpuriya": 12616,
+      "Gangai": 8996,
+      "Dhimal": 6160,
+      "Sanyasi/Dasnami": 4393,
+      "Yadav": 3181,
+      "Nuniya": 1817,
+      "Majhi": 1490,
+      "Meche": 1192,
+      "Teli": 557
+    },
+    "religion": {
+      "hindu": 784964,
+      "kirat": 93364,
+      "bouddha": 49093,
+      "islam": 33000,
+      "christian": 25826,
+      "prakriti": 6292,
+      "jain": 150,
+      "bon": 75,
+      "sikha": 32,
+      "bahai": 0
+    },
+    "mother_tongue": {
+      "Nepali": 610819,
+      "Rajbanshi": 83730,
+      "Yakthung/Limbu": 54028,
+      "Maithili": 41059,
+      "Santhali": 29524,
+      "Tamang": 19465,
+      "Rai": 17138,
+      "Ganagai": 16761,
+      "Tajpuriya": 12518,
+      "Magar Dhut": 6969,
+      "Urdu": 6280,
+      "Dhimal": 5732,
+      "Nepalbhasha (Newari)": 5348,
+      "Meche": 3450,
+      "Bangla": 3322,
+      "Tharu": 3133,
+      "Musalman": 2895,
+      "Bantawa": 2578,
+      "Marwadi": 1512,
+      "Danuwar": 829,
+      "Majhi": 739
+    },
+    "literacy": {
+      "read_write": 761465,
+      "read_only": 2446,
+      "cannot_read_write": 155813,
+      "total": 919771
+    },
+    "marital_status": {
+      "never_married": 263621,
+      "married": 513975,
+      "widow": 44152,
+      "divorced": 2605,
+      "separated": 7189
+    },
+    "total_ethnic_groups": 21,
+    "census_population": 998054,
+    "census_pop_male": 478509,
+    "census_pop_female": 519545
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 94931,
+    "total_parties": 47,
+    "winner_party": "CPN-ML",
+    "winner_party_np": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+    "winner_votes": 35872,
+    "rsp_votes": 18205,
+    "rsp_vote_share": 19.18,
+    "rsp_rank": 2,
+    "rsp_gap_to_winner": 17667,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 35872,
+        "vote_share": 37.79
+      },
+      {
+        "rank": 2,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 18205,
+        "vote_share": 19.18
+      },
+      {
+        "rank": 3,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 16859,
+        "vote_share": 17.76
+      },
+      {
+        "rank": 4,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 8680,
+        "vote_share": 9.14
+      },
+      {
+        "rank": 5,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 7370,
+        "vote_share": 7.76
+      },
+      {
+        "rank": 6,
+        "party": "जनमत पार्टी",
+        "party_abbrev": "Janmat",
+        "votes": 1850,
+        "vote_share": 1.95
+      },
+      {
+        "rank": 7,
+        "party": "संघीय लोकतान्त्रिक राष्ट्रिय मञ्च",
+        "party_abbrev": "SLRM",
+        "votes": 1447,
+        "vote_share": 1.52
+      },
+      {
+        "rank": 8,
+        "party": "मंगोल नेशनल अर्गनाइजेशन",
+        "party_abbrev": "MNO",
+        "votes": 878,
+        "vote_share": 0.92
+      },
+      {
+        "rank": 9,
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 775,
+        "vote_share": 0.82
+      },
+      {
+        "rank": 10,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 556,
+        "vote_share": 0.59
+      }
+    ]
+  }
+}

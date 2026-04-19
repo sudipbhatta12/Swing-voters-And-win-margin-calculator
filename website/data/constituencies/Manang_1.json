@@ -1,0 +1,667 @@
+{
+  "province": "Gandaki Province",
+  "district": "Manang",
+  "constituency": 1,
+  "local_levels": [
+    "चामे गाउँपालिका",
+    "नार्पा भूमि गाउँपालिका",
+    "नासोँ गाउँपालिका",
+    "मनाङ ङिस्याङ गाउँपालिका"
+  ],
+  "rsp_members": {
+    "total": 18,
+    "members": []
+  },
+  "election_2079": {
+    "margin_absolute": 328,
+    "margin_pct": 6.8,
+    "winner_party": "NC",
+    "runner_up_party": "UML",
+    "winner_party_np": "नेपाली काँग्रेस",
+    "runner_up_party_np": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+    "rsp_candidate": "मुख्या गुरुङ",
+    "rsp_votes": 5,
+    "rsp_vote_share": 0.1,
+    "rsp_rank": 3,
+    "gap_to_winner_abs": 2570,
+    "gap_to_winner_pct": 53.24,
+    "winner_votes": 2575,
+    "winner_name": "टेक बहादुर गुरुङ",
+    "total_valid_votes": 4827,
+    "total_candidates": 3,
+    "runner_up_name": "पोल्देन छोपाङ गुरुङ्ग",
+    "runner_up_votes": 2247,
+    "candidates": [
+      {
+        "name": "टेक बहादुर गुरुङ",
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 2575,
+        "rank": 1
+      },
+      {
+        "name": "पोल्देन छोपाङ गुरुङ्ग",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "party_abbrev": "UML",
+        "votes": 2247,
+        "rank": 2
+      },
+      {
+        "name": "मुख्या गुरुङ",
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 5,
+        "rank": 3
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 7000,
+    "estimated_turnout": 4690,
+    "turnout_rate": 0.67,
+    "win_target": 2189,
+    "rsp_base_votes": 5,
+    "swing_pool": 1420,
+    "votes_needed": 2184,
+    "required_capture_rate": 153.8,
+    "difficulty": "uphill",
+    "enp": 2.0,
+    "rsp_2079_votes": 5,
+    "rsp_2079_share": 0.1
+  },
+  "total_voters": 7000,
+  "total_male": 3377,
+  "total_female": 3623,
+  "polling_stations": [
+    {
+      "name": "गौरीशंकर आ.वि., तिमाङ",
+      "municipality": "चामे गाउँपालिका",
+      "ward": "1",
+      "total": 187,
+      "male": 84,
+      "female": 103,
+      "swing_voters": 52,
+      "first_time": 19,
+      "top_community": {
+        "गुरुङ": 115,
+        "घले": 24,
+        "लामा": 8
+      }
+    },
+    {
+      "name": "दिनदयालु आधारभुत विद्यालय, थानचोक",
+      "municipality": "चामे गाउँपालिका",
+      "ward": "2",
+      "total": 176,
+      "male": 88,
+      "female": 88,
+      "swing_voters": 38,
+      "first_time": 13,
+      "top_community": {
+        "घले": 71,
+        "गुरुङ": 69,
+        "लामा": 5
+      }
+    },
+    {
+      "name": "३ नं. वडा कार्यालय भवन, कोतो",
+      "municipality": "चामे गाउँपालिका",
+      "ward": "3",
+      "total": 195,
+      "male": 91,
+      "female": 104,
+      "swing_voters": 47,
+      "first_time": 15,
+      "top_community": {
+        "लामा": 78,
+        "गुरुङ": 57,
+        "घले": 11
+      }
+    },
+    {
+      "name": "लोकप्रिय मा.वि., चामे",
+      "municipality": "चामे गाउँपालिका",
+      "ward": "4",
+      "total": 192,
+      "male": 99,
+      "female": 93,
+      "swing_voters": 39,
+      "first_time": 16,
+      "top_community": {
+        "लामा": 84,
+        "गुरुङ": 34,
+        "श्रेष्ठ": 9
+      }
+    },
+    {
+      "name": "५ न. वडा कार्यालय भवन, चामे",
+      "municipality": "चामे गाउँपालिका",
+      "ward": "5",
+      "total": 97,
+      "male": 48,
+      "female": 49,
+      "swing_voters": 18,
+      "first_time": 1,
+      "top_community": {
+        "लामा": 32,
+        "गुरुङ": 25,
+        "घले": 8
+      }
+    },
+    {
+      "name": "१ नं. वडा कार्यालय भवन, नार गाँउ",
+      "municipality": "नार्पा भूमि गाउँपालिका",
+      "ward": "1",
+      "total": 99,
+      "male": 44,
+      "female": 55,
+      "swing_voters": 27,
+      "first_time": 9,
+      "top_community": {
+        "लामा": 78,
+        "घले": 15,
+        "गुरुङ": 2
+      }
+    },
+    {
+      "name": "नार आधारभूत विद्यालय, नार",
+      "municipality": "नार्पा भूमि गाउँपालिका",
+      "ward": "2",
+      "total": 101,
+      "male": 46,
+      "female": 55,
+      "swing_voters": 16,
+      "first_time": 5,
+      "top_community": {
+        "लामा": 83,
+        "गुरुङ": 10,
+        "घले": 4
+      }
+    },
+    {
+      "name": "साम्डुछिरिङ गुम्वा, नार",
+      "municipality": "नार्पा भूमि गाउँपालिका",
+      "ward": "3",
+      "total": 122,
+      "male": 49,
+      "female": 73,
+      "swing_voters": 20,
+      "first_time": 4,
+      "top_community": {
+        "लामा": 106,
+        "गुरुङ": 10,
+        "घले": 2
+      }
+    },
+    {
+      "name": "फू आधारभूत विद्यालय भवन, फू",
+      "municipality": "नार्पा भूमि गाउँपालिका",
+      "ward": "4",
+      "total": 88,
+      "male": 41,
+      "female": 47,
+      "swing_voters": 22,
+      "first_time": 7,
+      "top_community": {
+        "लामा": 76,
+        "गुरुङ": 5,
+        "घले": 3
+      }
+    },
+    {
+      "name": "५ नं. वडा कार्यालय भवन, फू",
+      "municipality": "नार्पा भूमि गाउँपालिका",
+      "ward": "5",
+      "total": 78,
+      "male": 41,
+      "female": 37,
+      "swing_voters": 23,
+      "first_time": 11,
+      "top_community": {
+        "लामा": 74,
+        "गुरुङ": 1,
+        "धले": 1
+      }
+    },
+    {
+      "name": "भानु मा.वि., ताल",
+      "municipality": "नासोँ गाउँपालिका",
+      "ward": "1",
+      "total": 301,
+      "male": 146,
+      "female": 155,
+      "swing_voters": 86,
+      "first_time": 24,
+      "top_community": {
+        "गुरुङ": 241,
+        "लामा": 23,
+        "घले": 9
+      }
+    },
+    {
+      "name": "मनसुरी आधारभूत विद्यालय नाचै",
+      "municipality": "नासोँ गाउँपालिका",
+      "ward": "2",
+      "total": 223,
+      "male": 114,
+      "female": 109,
+      "swing_voters": 47,
+      "first_time": 8,
+      "top_community": {
+        "गुरुङ": 212,
+        "गुरुङ्ग": 4,
+        "गूरुङ": 3
+      }
+    },
+    {
+      "name": "नासोँ गाँउपालिका कार्यालय भवन, धारापानी",
+      "municipality": "नासोँ गाउँपालिका",
+      "ward": "3",
+      "total": 175,
+      "male": 86,
+      "female": 89,
+      "swing_voters": 42,
+      "first_time": 13,
+      "top_community": {
+        "गुरुङ": 154,
+        "गुरुङ्ग": 5,
+        "तामाङ": 3
+      }
+    },
+    {
+      "name": "सरस्वती आ.वि., ओडार",
+      "municipality": "नासोँ गाउँपालिका",
+      "ward": "4",
+      "total": 278,
+      "male": 138,
+      "female": 140,
+      "swing_voters": 62,
+      "first_time": 21,
+      "top_community": {
+        "गुरुङ": 217,
+        "वि.क.": 7,
+        "परियार": 7
+      }
+    },
+    {
+      "name": "प्रकाश ज्योती मा.वि., थोचे",
+      "municipality": "नासोँ गाउँपालिका",
+      "ward": "5",
+      "total": 143,
+      "male": 60,
+      "female": 83,
+      "swing_voters": 24,
+      "first_time": 5,
+      "top_community": {
+        "लामा": 79,
+        "गुरुङ": 18,
+        "पुनेल": 15
+      }
+    },
+    {
+      "name": "हिमज्योति आ.वि. तिल्चे",
+      "municipality": "नासोँ गाउँपालिका",
+      "ward": "6",
+      "total": 151,
+      "male": 66,
+      "female": 85,
+      "swing_voters": 40,
+      "first_time": 10,
+      "top_community": {
+        "गुरुङ": 99,
+        "लामा": 25,
+        "गुरुङ्ग": 9
+      }
+    },
+    {
+      "name": "हिमज्योती आधारभूत विद्यालय (पुरानो भवन गोने)",
+      "municipality": "नासोँ गाउँपालिका",
+      "ward": "7",
+      "total": 162,
+      "male": 68,
+      "female": 94,
+      "swing_voters": 38,
+      "first_time": 14,
+      "top_community": {
+        "गुरुङ": 123,
+        "घले": 14,
+        "गुरुङ्ग": 11
+      }
+    },
+    {
+      "name": "जनविकास आधारभूत विद्यालय, ताचै",
+      "municipality": "नासोँ गाउँपालिका",
+      "ward": "8",
+      "total": 337,
+      "male": 161,
+      "female": 176,
+      "swing_voters": 81,
+      "first_time": 29,
+      "top_community": {
+        "गुरुङ": 161,
+        "घले": 116,
+        "शेरचन": 11
+      }
+    },
+    {
+      "name": "पशुपति आधारभूत विद्यालय, वगरछाप",
+      "municipality": "नासोँ गाउँपालिका",
+      "ward": "9",
+      "total": 171,
+      "male": 77,
+      "female": 94,
+      "swing_voters": 26,
+      "first_time": 8,
+      "top_community": {
+        "लामा": 92,
+        "गुरुङ": 28,
+        "ठकुरी": 12
+      }
+    },
+    {
+      "name": "पिसाङ आधारभूत विद्यालय भवन, पिसाङ",
+      "municipality": "मनाङ ङिस्याङ गाउँपालिका",
+      "ward": "1",
+      "total": 471,
+      "male": 234,
+      "female": 237,
+      "swing_voters": 56,
+      "first_time": 20,
+      "top_community": {
+        "गुरुङ": 263,
+        "गुरुङ्ग": 89,
+        "घले": 47
+      }
+    },
+    {
+      "name": "घ्यारु आधारभूत विद्यालय, घ्यारु",
+      "municipality": "मनाङ ङिस्याङ गाउँपालिका",
+      "ward": "2",
+      "total": 330,
+      "male": 166,
+      "female": 164,
+      "swing_voters": 25,
+      "first_time": 5,
+      "top_community": {
+        "गुरुङ": 140,
+        "गुरुङ्ग": 117,
+        "लामा": 33
+      }
+    },
+    {
+      "name": "डावल आ.वि. डावल",
+      "municipality": "मनाङ ङिस्याङ गाउँपालिका",
+      "ward": "3",
+      "total": 446,
+      "male": 231,
+      "female": 215,
+      "swing_voters": 51,
+      "first_time": 8,
+      "top_community": {
+        "गुरुङ": 152,
+        "गुरुङ्ग": 117,
+        "घले": 77
+      }
+    },
+    {
+      "name": "हुम्डे आ.वि. भवन, हुम्डे",
+      "municipality": "मनाङ ङिस्याङ गाउँपालिका",
+      "ward": "4",
+      "total": 217,
+      "male": 112,
+      "female": 105,
+      "swing_voters": 26,
+      "first_time": 11,
+      "top_community": {
+        "गुरुङ": 133,
+        "गुरुङ्ग": 26,
+        "घले": 26
+      }
+    },
+    {
+      "name": "भ्राका आधारभूत विद्यालय भवन, भ्राका",
+      "municipality": "मनाङ ङिस्याङ गाउँपालिका",
+      "ward": "5",
+      "total": 584,
+      "male": 280,
+      "female": 304,
+      "swing_voters": 49,
+      "first_time": 11,
+      "top_community": {
+        "गुरुङ": 184,
+        "घले": 163,
+        "गुरुङ्ग": 138
+      }
+    },
+    {
+      "name": "अन्नपुर्ण मा.वि. भवन, मनाङ",
+      "municipality": "मनाङ ङिस्याङ गाउँपालिका",
+      "ward": "6",
+      "total": 496,
+      "male": 247,
+      "female": 249,
+      "swing_voters": 37,
+      "first_time": 11,
+      "top_community": {
+        "गुरुङ": 255,
+        "गुरुङ्ग": 108,
+        "घले": 46
+      }
+    },
+    {
+      "name": "टंकी आधारभूत विद्यालय, टंकीमनाङ",
+      "municipality": "मनाङ ङिस्याङ गाउँपालिका",
+      "ward": "7",
+      "total": 331,
+      "male": 156,
+      "female": 175,
+      "swing_voters": 27,
+      "first_time": 4,
+      "top_community": {
+        "गुरुङ": 203,
+        "गुरुङ्ग": 80,
+        "घले": 13
+      }
+    },
+    {
+      "name": "८ न. वडा कार्यालय, भवन",
+      "municipality": "मनाङ ङिस्याङ गाउँपालिका",
+      "ward": "8",
+      "total": 516,
+      "male": 245,
+      "female": 271,
+      "swing_voters": 42,
+      "first_time": 11,
+      "top_community": {
+        "गुरुङ": 309,
+        "गुरुङ्ग": 105,
+        "घले": 35
+      }
+    },
+    {
+      "name": "तिलिचो आधारभूत विद्यालय, खाङ्सार",
+      "municipality": "मनाङ ङिस्याङ गाउँपालिका",
+      "ward": "9",
+      "total": 333,
+      "male": 159,
+      "female": 174,
+      "swing_voters": 40,
+      "first_time": 6,
+      "top_community": {
+        "गुरुङ": 220,
+        "गुरुङ्ग": 65,
+        "घले": 24
+      }
+    }
+  ],
+  "swing_voters": 1101,
+  "female_ratio": 51.8,
+  "first_time_voters": 319,
+  "top_communities": {
+    "गुरुङ": 3440,
+    "लामा": 876,
+    "गुरुङ्ग": 874,
+    "घले": 708,
+    "पुनेल": 15,
+    "ठकुरी": 12,
+    "शेरचन": 11,
+    "श्रेष्ठ": 9,
+    "वि.क.": 7,
+    "परियार": 7,
+    "गूरुङ": 3,
+    "तामाङ": 3,
+    "धले": 1
+  },
+  "age_distribution": {
+    "36-50": 2107,
+    "65+": 1464,
+    "51-65": 1441,
+    "26-35": 1367,
+    "18-25": 621
+  },
+  "average_age": 47.8,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Gurung": 2519,
+      "Others": 639,
+      "Bhote": 352,
+      "Ghale": 320,
+      "Bishwokarma": 243,
+      "Tamang": 200,
+      "Magar": 163,
+      "Brahman - Hill": 132,
+      "Kshetri": 125,
+      "Newa: (Newar)": 50,
+      "Rai": 36,
+      "Pariyar": 26,
+      "Thakali": 22
+    },
+    "religion": {
+      "bouddha": 2723,
+      "hindu": 1743,
+      "bon": 347,
+      "christian": 117,
+      "kirat": 3,
+      "prakriti": 3,
+      "islam": 2,
+      "jain": 0,
+      "bahai": 0,
+      "sikha": 0
+    },
+    "mother_tongue": {
+      "Gurung": 1867,
+      "Manange": 908,
+      "Nepali": 877,
+      "Nar-Phu": 363,
+      "Tibetan": 281,
+      "Tamang": 158,
+      "Others": 149,
+      "Ghale": 107,
+      "Magar Dhut": 78,
+      "Dumi": 38,
+      "Rai": 24,
+      "Nepalbhasha (Newari)": 23,
+      "Bhojpuri": 20
+    },
+    "literacy": {
+      "read_write": 3501,
+      "read_only": 142,
+      "cannot_read_write": 1020,
+      "total": 4663
+    },
+    "marital_status": {
+      "never_married": 1305,
+      "married": 2798,
+      "widow": 257,
+      "divorced": 23,
+      "separated": 31
+    },
+    "total_ethnic_groups": 13,
+    "census_population": 5658,
+    "census_pop_male": 3192,
+    "census_pop_female": 2466
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 5090,
+    "total_parties": 47,
+    "winner_party": "NC",
+    "winner_party_np": "नेपाली काँग्रेस",
+    "winner_votes": 2430,
+    "rsp_votes": 146,
+    "rsp_vote_share": 2.87,
+    "rsp_rank": 3,
+    "rsp_gap_to_winner": 2284,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 2430,
+        "vote_share": 47.74
+      },
+      {
+        "rank": 2,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 2191,
+        "vote_share": 43.05
+      },
+      {
+        "rank": 3,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 146,
+        "vote_share": 2.87
+      },
+      {
+        "rank": 4,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 133,
+        "vote_share": 2.61
+      },
+      {
+        "rank": 5,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 76,
+        "vote_share": 1.49
+      },
+      {
+        "rank": 6,
+        "party": "नागरिक उन्मुक्ति पार्टी",
+        "party_abbrev": "NUP",
+        "votes": 57,
+        "vote_share": 1.12
+      },
+      {
+        "rank": 7,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 17,
+        "vote_share": 0.33
+      },
+      {
+        "rank": 8,
+        "party": "एकल चिन्ह  गितार (सामाजिक एकता पार्टी/नेपाल कम्युनिष्ट पार्टी (समाजवादी)/नेपाल दलित पार्टी )",
+        "party_abbrev": "एकल चिन्ह  गितार (सामाजिक एकता",
+        "votes": 10,
+        "vote_share": 0.2
+      },
+      {
+        "rank": 9,
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 8,
+        "vote_share": 0.16
+      },
+      {
+        "rank": 10,
+        "party": "हाम्रो नेपाली पार्टी",
+        "party_abbrev": "HNP",
+        "votes": 4,
+        "vote_share": 0.08
+      }
+    ]
+  }
+}

@@ -1,0 +1,1522 @@
+{
+  "province": "Madhesh Province",
+  "district": "Bara",
+  "constituency": 3,
+  "local_levels": [
+    "कलैया उपमहानगरपालिका",
+    "जीतपुरसिमरा उपमहानगरपालिका",
+    "फेटा गाउँपालिका"
+  ],
+  "rsp_members": {
+    "total": 2009,
+    "members": []
+  },
+  "election_2079": {
+    "margin_absolute": 2972,
+    "margin_pct": 4.67,
+    "winner_party": "UML",
+    "runner_up_party": "JSP",
+    "winner_party_np": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+    "runner_up_party_np": "जनता समाजवादी पार्टी, नेपाल",
+    "rsp_candidate": "सुरेन्द्र शर्मा",
+    "rsp_votes": 3579,
+    "rsp_vote_share": 5.63,
+    "rsp_rank": 4,
+    "winner_votes": 20251,
+    "winner_name": "ज्वाला कुमारी साह",
+    "total_valid_votes": 63615,
+    "total_candidates": 18,
+    "runner_up_name": "रामवावु कुमार यादव",
+    "runner_up_votes": 17279,
+    "gap_to_winner_abs": 16672,
+    "gap_to_winner_pct": 26.21,
+    "candidates": [
+      {
+        "name": "ज्वाला कुमारी साह",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "party_abbrev": "UML",
+        "votes": 20251,
+        "rank": 1
+      },
+      {
+        "name": "रामवावु कुमार यादव",
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 17279,
+        "rank": 2
+      },
+      {
+        "name": "लालबाबु सि‌ह भुइहार",
+        "party": "लोकतान्त्रिक समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "LSP",
+        "votes": 11964,
+        "rank": 3
+      },
+      {
+        "name": "सुरेन्द्र शर्मा",
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 3579,
+        "rank": 4
+      },
+      {
+        "name": "राधिका देवी साह",
+        "party": "जनमत पार्टी",
+        "party_abbrev": "Janmat",
+        "votes": 3331,
+        "rank": 5
+      },
+      {
+        "name": "कलामुदीन अंसारी",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 1878,
+        "rank": 6
+      },
+      {
+        "name": "नरेश कुमार चौलागाई",
+        "party": "एकीकृत शक्ति नेपाल",
+        "party_abbrev": "एकीकृत शक्ति नेपाल",
+        "votes": 1075,
+        "rank": 7
+      },
+      {
+        "name": "महम्मद शानी ठकुराई",
+        "party": "नेपाल लोकतान्त्रिक पार्टी",
+        "party_abbrev": "नेपाल लोकतान्त्रिक पार्टी",
+        "votes": 1044,
+        "rank": 8
+      },
+      {
+        "name": "रुपनारायण ठाकुर लोहार",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 765,
+        "rank": 9
+      },
+      {
+        "name": "चन्द्र प्रकाश सुवेदी",
+        "party": "हाम्रो नेपाली पार्टी",
+        "party_abbrev": "HNP",
+        "votes": 672,
+        "rank": 10
+      },
+      {
+        "name": "राजेन्द्र प्रसाद जैसवार",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी नेपाल",
+        "party_abbrev": "RPP-N",
+        "votes": 604,
+        "rank": 11
+      },
+      {
+        "name": "नुर महमद हवारी धोवी",
+        "party": "मंगोल नेशनल अर्गनाइजेसन",
+        "party_abbrev": "MNO",
+        "votes": 373,
+        "rank": 12
+      },
+      {
+        "name": "भिखारी राउत थारु",
+        "party": "नागरिक उन्मुक्ति पार्टी",
+        "party_abbrev": "NUP",
+        "votes": 336,
+        "rank": 13
+      },
+      {
+        "name": "अमिरी साह तेली",
+        "party": "विवेकशील साझा पार्टी",
+        "party_abbrev": "विवेकशील साझा पार्टी",
+        "votes": 193,
+        "rank": 14
+      },
+      {
+        "name": "महमुदिन मिया अंसारी",
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "नेपाल मजदुर किसान पार्टी",
+        "votes": 118,
+        "rank": 15
+      },
+      {
+        "name": "गोपाल दास",
+        "party": "नेपाल जनता पार्टी",
+        "party_abbrev": "नेपाल जनता पार्टी",
+        "votes": 117,
+        "rank": 16
+      },
+      {
+        "name": "दिनेश्‍वर झा",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 22,
+        "rank": 17
+      },
+      {
+        "name": "मनोज प‌डित कुम्हार",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 14,
+        "rank": 18
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 114164,
+    "estimated_turnout": 64707,
+    "turnout_rate": 0.57,
+    "win_target": 17213,
+    "rsp_base_votes": 3579,
+    "swing_pool": 110585,
+    "votes_needed": 13634,
+    "required_capture_rate": 56.9,
+    "difficulty": "uphill",
+    "enp": 4.6,
+    "rsp_2079_votes": 3579,
+    "rsp_2079_share": 5.63
+  },
+  "total_voters": 114164,
+  "total_male": 62624,
+  "total_female": 51540,
+  "polling_stations": [
+    {
+      "name": "चन्द्र मा.वि. कलैया",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "1",
+      "total": 1540,
+      "male": 814,
+      "female": 726,
+      "swing_voters": 268,
+      "first_time": 84,
+      "top_community": {
+        "साह": 87,
+        "देवी": 79,
+        "अधिकारी": 67
+      }
+    },
+    {
+      "name": "देवकीलाल धर्मशाला, भरतचोक",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "1",
+      "total": 1708,
+      "male": 945,
+      "female": 763,
+      "swing_voters": 266,
+      "first_time": 70,
+      "top_community": {
+        "साह": 178,
+        "दास": 121,
+        "कानु": 110
+      }
+    },
+    {
+      "name": "नमुना आ.वि. कलैया",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "1",
+      "total": 1597,
+      "male": 894,
+      "female": 703,
+      "swing_voters": 243,
+      "first_time": 72,
+      "top_community": {
+        "धानुक": 271,
+        "यादव": 215,
+        "महतो": 127
+      }
+    },
+    {
+      "name": "ने.रा.मा.वि. मटिअर्वा",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "10",
+      "total": 2546,
+      "male": 1404,
+      "female": 1142,
+      "swing_voters": 481,
+      "first_time": 219,
+      "top_community": {
+        "खातुन": 333,
+        "देवी": 231,
+        "साह": 164
+      }
+    },
+    {
+      "name": "स्वास्थ्यचौकी निलकण्ठवा",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "10",
+      "total": 1801,
+      "male": 1015,
+      "female": 786,
+      "swing_voters": 271,
+      "first_time": 89,
+      "top_community": {
+        "खातुन": 272,
+        "देवी": 198,
+        "अंसारी": 188
+      }
+    },
+    {
+      "name": "ने.रा.आ.वि. बिश्वम्भरपुर",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "11",
+      "total": 1411,
+      "male": 808,
+      "female": 603,
+      "swing_voters": 277,
+      "first_time": 113,
+      "top_community": {
+        "अंसारी": 225,
+        "खातुन": 188,
+        "कुशवाहा": 178
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि. घोघलडिया",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "11",
+      "total": 1593,
+      "male": 902,
+      "female": 691,
+      "swing_voters": 275,
+      "first_time": 99,
+      "top_community": {
+        "चौधरी": 157,
+        "अंसारी": 118,
+        "देवी": 116
+      }
+    },
+    {
+      "name": "ने.रा.आ.वि. धर्मनगर",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "12",
+      "total": 2262,
+      "male": 1248,
+      "female": 1014,
+      "swing_voters": 314,
+      "first_time": 104,
+      "top_community": {
+        "केशरी": 420,
+        "देवी": 186,
+        "धानुक": 141
+      }
+    },
+    {
+      "name": "ने.रा.आ.वि. सितलपुर",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "12",
+      "total": 1495,
+      "male": 859,
+      "female": 636,
+      "swing_voters": 245,
+      "first_time": 88,
+      "top_community": {
+        "यादव": 190,
+        "कानु": 167,
+        "खातुन": 142
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि. छोटकी, फुलवरिया",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "13",
+      "total": 829,
+      "male": 486,
+      "female": 343,
+      "swing_voters": 139,
+      "first_time": 40,
+      "top_community": {
+        "यादव": 196,
+        "अहिर": 59,
+        "देवी": 49
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि. बलिरामपुर",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "13",
+      "total": 1928,
+      "male": 1111,
+      "female": 817,
+      "swing_voters": 297,
+      "first_time": 115,
+      "top_community": {
+        "कुर्मी": 194,
+        "देवी": 148,
+        "यादव": 125
+      }
+    },
+    {
+      "name": "ने.रा.आ.वि. बधवन",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "14",
+      "total": 2250,
+      "male": 1225,
+      "female": 1025,
+      "swing_voters": 405,
+      "first_time": 145,
+      "top_community": {
+        "देवी": 182,
+        "जयसवाल": 152,
+        "चौधरी": 136
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि. भवरा",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "14",
+      "total": 1241,
+      "male": 695,
+      "female": 546,
+      "swing_voters": 197,
+      "first_time": 63,
+      "top_community": {
+        "यादव": 188,
+        "देवी": 135,
+        "खातुन": 114
+      }
+    },
+    {
+      "name": "दलित आधारभूत विद्यालय सोनरनिया",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "15",
+      "total": 275,
+      "male": 158,
+      "female": 117,
+      "swing_voters": 32,
+      "first_time": 9,
+      "top_community": {
+        "चौधरी": 42,
+        "यादव": 39,
+        "हजरा": 29
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि. खमवा",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "15",
+      "total": 695,
+      "male": 403,
+      "female": 292,
+      "swing_voters": 108,
+      "first_time": 40,
+      "top_community": {
+        "यादव": 195,
+        "राउत": 59,
+        "खातुन": 57
+      }
+    },
+    {
+      "name": "श्री महावीर ने.रा.आ.वि. बकुलहर",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "15",
+      "total": 1549,
+      "male": 856,
+      "female": 693,
+      "swing_voters": 297,
+      "first_time": 96,
+      "top_community": {
+        "सहनी": 380,
+        "खातुन": 351,
+        "अंसारी": 336
+      }
+    },
+    {
+      "name": "ने.रा.आ.वि. झिटकैया",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "16",
+      "total": 1736,
+      "male": 1005,
+      "female": 731,
+      "swing_voters": 255,
+      "first_time": 95,
+      "top_community": {
+        "यादव": 176,
+        "धानुक": 127,
+        "देवी": 125
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि. मझौलिया",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "16",
+      "total": 1702,
+      "male": 948,
+      "female": 754,
+      "swing_voters": 267,
+      "first_time": 90,
+      "top_community": {
+        "खातुन": 226,
+        "अंसारी": 186,
+        "राम": 176
+      }
+    },
+    {
+      "name": "ब्रहम बाबा स्थान, सोनरनिया",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "16",
+      "total": 384,
+      "male": 211,
+      "female": 173,
+      "swing_voters": 55,
+      "first_time": 10,
+      "top_community": {
+        "चौधरी": 124,
+        "राम": 26,
+        "थरुनी": 23
+      }
+    },
+    {
+      "name": "ने.रा.प्रा,बि. मोतीसर",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "18",
+      "total": 1668,
+      "male": 942,
+      "female": 726,
+      "swing_voters": 296,
+      "first_time": 86,
+      "top_community": {
+        "कानु": 269,
+        "देवी": 221,
+        "साह": 198
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि. मनगडुवा",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "18",
+      "total": 1239,
+      "male": 678,
+      "female": 561,
+      "swing_voters": 141,
+      "first_time": 54,
+      "top_community": {
+        "देवी": 264,
+        "धानुक": 139,
+        "महतो": 82
+      }
+    },
+    {
+      "name": "सिचाई भवन पतौरा",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "18",
+      "total": 550,
+      "male": 315,
+      "female": 235,
+      "swing_voters": 81,
+      "first_time": 36,
+      "top_community": {
+        "देवी": 80,
+        "कुर्मी": 71,
+        "साह": 45
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि. रघुनाथपुर",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "19",
+      "total": 1425,
+      "male": 798,
+      "female": 627,
+      "swing_voters": 229,
+      "first_time": 91,
+      "top_community": {
+        "खातुन": 280,
+        "ठकुराई": 156,
+        "पंडित": 97
+      }
+    },
+    {
+      "name": "हेल्थ पोष्ट भवन पञ्चायनपुर",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "19",
+      "total": 1306,
+      "male": 734,
+      "female": 572,
+      "swing_voters": 221,
+      "first_time": 92,
+      "top_community": {
+        "कुर्मी": 221,
+        "पटेल": 134,
+        "अंसारी": 121
+      }
+    },
+    {
+      "name": "अमर मा.वि. दोहोरी",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "2",
+      "total": 1189,
+      "male": 681,
+      "female": 507,
+      "swing_voters": 188,
+      "first_time": 77,
+      "top_community": {
+        "महतो": 146,
+        "देवी": 120,
+        "राम": 73
+      }
+    },
+    {
+      "name": "कवलपुर रामजानकी मठ",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "2",
+      "total": 289,
+      "male": 168,
+      "female": 121,
+      "swing_voters": 57,
+      "first_time": 17,
+      "top_community": {
+        "यादव": 85,
+        "देवी": 30,
+        "अहिर": 27
+      }
+    },
+    {
+      "name": "जिल्ला बालबिकास भवनहल",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "2",
+      "total": 1689,
+      "male": 966,
+      "female": 723,
+      "swing_voters": 260,
+      "first_time": 97,
+      "top_community": {
+        "यादव": 212,
+        "कुर्मी": 133,
+        "देवी": 127
+      }
+    },
+    {
+      "name": "ने.रा.‍मा.बि. बसतपुर",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "20",
+      "total": 2616,
+      "male": 1481,
+      "female": 1135,
+      "swing_voters": 587,
+      "first_time": 224,
+      "top_community": {
+        "खातुन": 353,
+        "साह": 203,
+        "देवी": 183
+      }
+    },
+    {
+      "name": "स्वास्थ्य चौकी बसतपुर",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "20",
+      "total": 2076,
+      "male": 1138,
+      "female": 938,
+      "swing_voters": 226,
+      "first_time": 74,
+      "top_community": {
+        "खातुन": 454,
+        "अंसारी": 249,
+        "साह": 104
+      }
+    },
+    {
+      "name": "गाबिस कार्यालय भोडाहा",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "21",
+      "total": 1078,
+      "male": 606,
+      "female": 472,
+      "swing_voters": 186,
+      "first_time": 61,
+      "top_community": {
+        "चौधरी": 233,
+        "साह": 119,
+        "यादव": 63
+      }
+    },
+    {
+      "name": "तपि मा.वि. भोडाहा",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "21",
+      "total": 1016,
+      "male": 597,
+      "female": 419,
+      "swing_voters": 121,
+      "first_time": 38,
+      "top_community": {
+        "यादव": 228,
+        "खातुन": 77,
+        "अहिर": 70
+      }
+    },
+    {
+      "name": "मदरशा इस्लाहुल आधारभूत विद्यालय भोडाहा",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "22",
+      "total": 866,
+      "male": 483,
+      "female": 383,
+      "swing_voters": 120,
+      "first_time": 45,
+      "top_community": {
+        "खातुन": 182,
+        "अंसारी": 134,
+        "साह": 48
+      }
+    },
+    {
+      "name": "शिवराधिका आधारभूत विद्यालय, भोडाहा",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "22",
+      "total": 1168,
+      "male": 672,
+      "female": 496,
+      "swing_voters": 180,
+      "first_time": 60,
+      "top_community": {
+        "साह": 130,
+        "यादव": 110,
+        "चमार": 104
+      }
+    },
+    {
+      "name": "गाबिस भवन भतौडा",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "23",
+      "total": 2702,
+      "male": 1521,
+      "female": 1181,
+      "swing_voters": 436,
+      "first_time": 148,
+      "top_community": {
+        "कुर्मी": 343,
+        "देवी": 309,
+        "पटेल": 309
+      }
+    },
+    {
+      "name": "ने.रा.मा.बि. मनहर्वा",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "24",
+      "total": 441,
+      "male": 233,
+      "female": 208,
+      "swing_voters": 118,
+      "first_time": 24,
+      "top_community": {
+        "चौधरी": 229,
+        "थरुनी": 42,
+        "थारु": 23
+      }
+    },
+    {
+      "name": "रामजानकी प्रा.बि. सखुई",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "24",
+      "total": 1859,
+      "male": 1018,
+      "female": 841,
+      "swing_voters": 268,
+      "first_time": 84,
+      "top_community": {
+        "चौधरी": 524,
+        "यादव": 179,
+        "राम": 106
+      }
+    },
+    {
+      "name": "ने.रा.आ.वि. सिसहनिया",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "25",
+      "total": 2461,
+      "male": 1384,
+      "female": 1077,
+      "swing_voters": 443,
+      "first_time": 177,
+      "top_community": {
+        "देवी": 232,
+        "कुर्मी": 207,
+        "पटेल": 166
+      }
+    },
+    {
+      "name": "ने.रा.मा.बि. सिसवा महेशपुर",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "26",
+      "total": 1149,
+      "male": 628,
+      "female": 521,
+      "swing_voters": 247,
+      "first_time": 100,
+      "top_community": {
+        "यादव": 243,
+        "खातुन": 109,
+        "देवी": 88
+      }
+    },
+    {
+      "name": "राधाकृष्ण आधारभूत विद्यालयमहेशपुर",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "26",
+      "total": 1392,
+      "male": 776,
+      "female": 616,
+      "swing_voters": 186,
+      "first_time": 66,
+      "top_community": {
+        "यादव": 181,
+        "खातुन": 146,
+        "देवी": 83
+      }
+    },
+    {
+      "name": "ने.रा.आ.वि. बिजुलपुर",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "27",
+      "total": 1956,
+      "male": 1078,
+      "female": 878,
+      "swing_voters": 240,
+      "first_time": 74,
+      "top_community": {
+        "अंसारी": 200,
+        "यादव": 199,
+        "लहेरा": 165
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि. बरेवा",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "27",
+      "total": 1016,
+      "male": 569,
+      "female": 447,
+      "swing_voters": 159,
+      "first_time": 35,
+      "top_community": {
+        "सहनी": 170,
+        "कुशवाहा": 136,
+        "देवी": 100
+      }
+    },
+    {
+      "name": "जनता आ.वि. भवानीपुर",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "3",
+      "total": 1623,
+      "male": 936,
+      "female": 687,
+      "swing_voters": 317,
+      "first_time": 97,
+      "top_community": {
+        "मंसुर": 247,
+        "खातुन": 200,
+        "साह": 114
+      }
+    },
+    {
+      "name": "ने.रा. आधारभूत विद्यालय बैद्धनाथपुर",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "3",
+      "total": 1550,
+      "male": 911,
+      "female": 639,
+      "swing_voters": 285,
+      "first_time": 111,
+      "top_community": {
+        "कुर्मी": 157,
+        "कानु": 138,
+        "पटेल": 122
+      }
+    },
+    {
+      "name": "गाबिस भवन पुरानो, कलैया",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "4",
+      "total": 1504,
+      "male": 796,
+      "female": 708,
+      "swing_voters": 303,
+      "first_time": 98,
+      "top_community": {
+        "साह": 224,
+        "कलवार": 84,
+        "देवी": 71
+      }
+    },
+    {
+      "name": "मालपोत कार्यालय भवन",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "4",
+      "total": 1065,
+      "male": 589,
+      "female": 475,
+      "swing_voters": 178,
+      "first_time": 74,
+      "top_community": {
+        "साह": 143,
+        "कलवार": 86,
+        "देवी": 50
+      }
+    },
+    {
+      "name": "कन्या मा.वि. घुसुकपुर",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "5",
+      "total": 1961,
+      "male": 1069,
+      "female": 892,
+      "swing_voters": 331,
+      "first_time": 120,
+      "top_community": {
+        "साह": 137,
+        "कुमारी": 107,
+        "सोनार": 102
+      }
+    },
+    {
+      "name": "रामराज क्याम्पस बरेवा",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "5",
+      "total": 1139,
+      "male": 586,
+      "female": 553,
+      "swing_voters": 191,
+      "first_time": 56,
+      "top_community": {
+        "खातुन": 129,
+        "यादव": 67,
+        "मंसुर": 53
+      }
+    },
+    {
+      "name": "मदरसा मा.वि. कलैया",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "6",
+      "total": 2912,
+      "male": 1647,
+      "female": 1265,
+      "swing_voters": 503,
+      "first_time": 150,
+      "top_community": {
+        "साह": 213,
+        "खातुन": 212,
+        "देवी": 208
+      }
+    },
+    {
+      "name": "दलित आधारभूत विद्यालय",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "7",
+      "total": 1630,
+      "male": 905,
+      "female": 725,
+      "swing_voters": 267,
+      "first_time": 87,
+      "top_community": {
+        "यादव": 321,
+        "पासवान": 79,
+        "अहिर": 79
+      }
+    },
+    {
+      "name": "दुर्गा मा.वि. कलैया रंगपुर",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "7",
+      "total": 1713,
+      "male": 958,
+      "female": 755,
+      "swing_voters": 298,
+      "first_time": 108,
+      "top_community": {
+        "अंसारी": 317,
+        "खातुन": 278,
+        "यादव": 155
+      }
+    },
+    {
+      "name": "माध्यामिक विद्यालय, देबीगञ्ज",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "8",
+      "total": 1170,
+      "male": 631,
+      "female": 539,
+      "swing_voters": 221,
+      "first_time": 71,
+      "top_community": {
+        "कहार": 87,
+        "देवी": 83,
+        "सोनार": 68
+      }
+    },
+    {
+      "name": "मोख्तम बरेवा",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "8",
+      "total": 774,
+      "male": 424,
+      "female": 350,
+      "swing_voters": 172,
+      "first_time": 60,
+      "top_community": {
+        "खातुन": 139,
+        "अंसारी": 95,
+        "यादव": 81
+      }
+    },
+    {
+      "name": "ने.रा. आधारभूत विद्यालयरामपुर, खश्राहा",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "9",
+      "total": 549,
+      "male": 301,
+      "female": 248,
+      "swing_voters": 117,
+      "first_time": 35,
+      "top_community": {
+        "अंसारी": 75,
+        "खातुन": 65,
+        "यादव": 45
+      }
+    },
+    {
+      "name": "ने.रा.आ.वि. रामपुर",
+      "municipality": "कलैया उपमहानगरपालिका",
+      "ward": "9",
+      "total": 2333,
+      "male": 1308,
+      "female": 1025,
+      "swing_voters": 337,
+      "first_time": 116,
+      "top_community": {
+        "अंसारी": 403,
+        "खातुन": 275,
+        "चौहान": 178
+      }
+    },
+    {
+      "name": "ने.रा.आ.वि. अम्बडार",
+      "municipality": "जीतपुरसिमरा उपमहानगरपालिका",
+      "ward": "11",
+      "total": 1201,
+      "male": 671,
+      "female": 530,
+      "swing_voters": 136,
+      "first_time": 38,
+      "top_community": {
+        "चौधरी": 153,
+        "थारु": 117,
+        "देवी": 117
+      }
+    },
+    {
+      "name": "ने.रा.आ.वि. खैरवा",
+      "municipality": "जीतपुरसिमरा उपमहानगरपालिका",
+      "ward": "11",
+      "total": 1472,
+      "male": 809,
+      "female": 663,
+      "swing_voters": 157,
+      "first_time": 27,
+      "top_community": {
+        "चौधरी": 378,
+        "थारु": 119,
+        "यादव": 100
+      }
+    },
+    {
+      "name": "ने.रा. माध्यामिक विद्यालय पिपरीया",
+      "municipality": "जीतपुरसिमरा उपमहानगरपालिका",
+      "ward": "12",
+      "total": 492,
+      "male": 257,
+      "female": 235,
+      "swing_voters": 71,
+      "first_time": 20,
+      "top_community": {
+        "चौधरी": 134,
+        "थारु": 81,
+        "थरुनी": 60
+      }
+    },
+    {
+      "name": "ने.रा.मा.वि. फत्तेपुर",
+      "municipality": "जीतपुरसिमरा उपमहानगरपालिका",
+      "ward": "12",
+      "total": 2401,
+      "male": 1269,
+      "female": 1132,
+      "swing_voters": 328,
+      "first_time": 63,
+      "top_community": {
+        "चौधरी": 658,
+        "थारु": 288,
+        "थरुनी": 210
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि. पोता",
+      "municipality": "जीतपुरसिमरा उपमहानगरपालिका",
+      "ward": "13",
+      "total": 1261,
+      "male": 651,
+      "female": 610,
+      "swing_voters": 169,
+      "first_time": 31,
+      "top_community": {
+        "चौधरी": 651,
+        "थरुनी": 126,
+        "थारु": 108
+      }
+    },
+    {
+      "name": "ने.जनता मा.वि. राज्रघाट",
+      "municipality": "जीतपुरसिमरा उपमहानगरपालिका",
+      "ward": "14",
+      "total": 2074,
+      "male": 1066,
+      "female": 1008,
+      "swing_voters": 374,
+      "first_time": 91,
+      "top_community": {
+        "गौतम": 80,
+        "अधिकारी": 77,
+        "श्रेष्ठ": 71
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि. चौधरीटोल",
+      "municipality": "जीतपुरसिमरा उपमहानगरपालिका",
+      "ward": "14",
+      "total": 1088,
+      "male": 511,
+      "female": 577,
+      "swing_voters": 86,
+      "first_time": 15,
+      "top_community": {
+        "चौधरी": 113,
+        "थारु": 99,
+        "सापकोटा": 70
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि. बेहरी",
+      "municipality": "जीतपुरसिमरा उपमहानगरपालिका",
+      "ward": "14",
+      "total": 596,
+      "male": 300,
+      "female": 296,
+      "swing_voters": 89,
+      "first_time": 12,
+      "top_community": {
+        "चौधरी": 138,
+        "महतो": 105,
+        "खातुन": 41
+      }
+    },
+    {
+      "name": "ने.रा. मा.बि., डुमरवाना",
+      "municipality": "जीतपुरसिमरा उपमहानगरपालिका",
+      "ward": "15",
+      "total": 2618,
+      "male": 1276,
+      "female": 1342,
+      "swing_voters": 410,
+      "first_time": 92,
+      "top_community": {
+        "घले": 207,
+        "अधिकारी": 149,
+        "चौधरी": 132
+      }
+    },
+    {
+      "name": "बालबिकास आ.वि. भवानीपुर",
+      "municipality": "जीतपुरसिमरा उपमहानगरपालिका",
+      "ward": "15",
+      "total": 1548,
+      "male": 747,
+      "female": 801,
+      "swing_voters": 150,
+      "first_time": 30,
+      "top_community": {
+        "चौधरी": 101,
+        "श्रेष्ठ": 91,
+        "अधिकारी": 57
+      }
+    },
+    {
+      "name": "ने.रा. माध्यामिक विद्यालय, टागिया",
+      "municipality": "जीतपुरसिमरा उपमहानगरपालिका",
+      "ward": "16",
+      "total": 3476,
+      "male": 1825,
+      "female": 1651,
+      "swing_voters": 562,
+      "first_time": 123,
+      "top_community": {
+        "मगर": 508,
+        "मुक्तान": 188,
+        "तामाङ्ग": 147
+      }
+    },
+    {
+      "name": "ने.रा.मा.बि. डकाहा",
+      "municipality": "जीतपुरसिमरा उपमहानगरपालिका",
+      "ward": "16",
+      "total": 792,
+      "male": 405,
+      "female": 387,
+      "swing_voters": 112,
+      "first_time": 12,
+      "top_community": {
+        "मगर": 199,
+        "तामाङ्ग": 56,
+        "तामाङ्": 29
+      }
+    },
+    {
+      "name": "ने.रा.मा.वि. सखुवाघाट",
+      "municipality": "जीतपुरसिमरा उपमहानगरपालिका",
+      "ward": "16",
+      "total": 2118,
+      "male": 1039,
+      "female": 1079,
+      "swing_voters": 308,
+      "first_time": 55,
+      "top_community": {
+        "मगर": 173,
+        "राई": 123,
+        "श्रेष्ठ": 95
+      }
+    },
+    {
+      "name": "नेरानिमावि कतर्वा",
+      "municipality": "जीतपुरसिमरा उपमहानगरपालिका",
+      "ward": "16",
+      "total": 700,
+      "male": 382,
+      "female": 318,
+      "swing_voters": 83,
+      "first_time": 33,
+      "top_community": {
+        "चौधरी": 126,
+        "रिमाल": 46,
+        "मैनाली": 35
+      }
+    },
+    {
+      "name": "ने.रा.मा.बि. जैतापुर",
+      "municipality": "जीतपुरसिमरा उपमहानगरपालिका",
+      "ward": "17",
+      "total": 1201,
+      "male": 609,
+      "female": 592,
+      "swing_voters": 156,
+      "first_time": 33,
+      "top_community": {
+        "चौधरी": 281,
+        "थरुनी": 126,
+        "थारु": 72
+      }
+    },
+    {
+      "name": "ने.रा.मा.वि. रघुनाथपुर",
+      "municipality": "जीतपुरसिमरा उपमहानगरपालिका",
+      "ward": "17",
+      "total": 1921,
+      "male": 992,
+      "female": 929,
+      "swing_voters": 248,
+      "first_time": 49,
+      "top_community": {
+        "चौधरी": 312,
+        "थरुनी": 70,
+        "कार्की": 52
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि. बडहर्वा",
+      "municipality": "जीतपुरसिमरा उपमहानगरपालिका",
+      "ward": "18",
+      "total": 2512,
+      "male": 1350,
+      "female": 1162,
+      "swing_voters": 358,
+      "first_time": 82,
+      "top_community": {
+        "मगर": 126,
+        "चौधरी": 87,
+        "बरही": 82
+      }
+    },
+    {
+      "name": "बालबालिका प्रावि लामिडाँडा",
+      "municipality": "जीतपुरसिमरा उपमहानगरपालिका",
+      "ward": "18",
+      "total": 1008,
+      "male": 519,
+      "female": 489,
+      "swing_voters": 133,
+      "first_time": 23,
+      "top_community": {
+        "चौधरी": 109,
+        "माझी": 75,
+        "लामा": 45
+      }
+    },
+    {
+      "name": "ने.रा.आ.वि. जोतपुर",
+      "municipality": "फेटा गाउँपालिका",
+      "ward": "5",
+      "total": 1060,
+      "male": 602,
+      "female": 458,
+      "swing_voters": 194,
+      "first_time": 52,
+      "top_community": {
+        "अंसारी": 265,
+        "खातुन": 213,
+        "धानुक": 115
+      }
+    },
+    {
+      "name": "ने.रा.प्रा.बि. पुरैनिया",
+      "municipality": "फेटा गाउँपालिका",
+      "ward": "6",
+      "total": 1680,
+      "male": 904,
+      "female": 776,
+      "swing_voters": 288,
+      "first_time": 100,
+      "top_community": {
+        "खातुन": 670,
+        "ठकुराई": 219,
+        "अंसारी": 215
+      }
+    },
+    {
+      "name": "ने.रा.आ.वि. गम्हरिया",
+      "municipality": "फेटा गाउँपालिका",
+      "ward": "7",
+      "total": 2453,
+      "male": 1407,
+      "female": 1046,
+      "swing_voters": 399,
+      "first_time": 129,
+      "top_community": {
+        "खातुन": 378,
+        "अंसारी": 341,
+        "साह": 239
+      }
+    },
+    {
+      "name": "नेराप्रावि कन्चनपुर कुकुरभुका",
+      "municipality": "फेटा गाउँपालिका",
+      "ward": "7",
+      "total": 878,
+      "male": 519,
+      "female": 359,
+      "swing_voters": 179,
+      "first_time": 71,
+      "top_community": {
+        "देवी": 111,
+        "यादव": 87,
+        "साह": 76
+      }
+    }
+  ],
+  "swing_voters": 18192,
+  "female_ratio": 45.1,
+  "first_time_voters": 5765,
+  "top_communities": {
+    "खातुन": 5884,
+    "चौधरी": 4818,
+    "देवी": 3926,
+    "यादव": 3680,
+    "अंसारी": 3468,
+    "साह": 2422,
+    "कुर्मी": 1326,
+    "मगर": 1006,
+    "थारु": 907,
+    "धानुक": 793,
+    "पटेल": 731,
+    "कानु": 684,
+    "थरुनी": 657,
+    "सहनी": 550,
+    "महतो": 460,
+    "केशरी": 420,
+    "राम": 381,
+    "ठकुराई": 375,
+    "अधिकारी": 350,
+    "कुशवाहा": 314
+  },
+  "age_distribution": {
+    "36-50": 36098,
+    "26-35": 25239,
+    "51-65": 23676,
+    "65+": 18058,
+    "18-25": 11095
+  },
+  "average_age": 45.8,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Musalman": 108670,
+      "Yadav": 83266,
+      "Tharu": 75069,
+      "Kanu": 33591,
+      "Chamar/Harijan/Ram": 30181,
+      "Tamang": 29781,
+      "Koiri/Kushwaha": 28703,
+      "Kurmi": 28426,
+      "Teli": 27807,
+      "Brahman - Hill": 19521,
+      "Dusadh/Pasawan/Pasi": 18219,
+      "Kshetri": 17530,
+      "Dhanuk": 16909,
+      "Kalwar": 12493,
+      "Mallaha": 10780,
+      "Bin": 9737,
+      "Magar": 6837,
+      "Kumhar": 6823,
+      "Nuniya": 5317,
+      "Newa: (Newar)": 4732,
+      "Baraee": 3541,
+      "Musahar": 2644,
+      "Majhi": 2333,
+      "Sonar": 1903,
+      "Brahman - Tarai": 1778,
+      "Lohar": 1494,
+      "Tatma/Tatwa": 1329,
+      "Bishwokarma": 909,
+      "Rajput": 753,
+      "Rajbhar": 564,
+      "Rai": 538
+    },
+    "religion": {
+      "hindu": 615973,
+      "islam": 111843,
+      "bouddha": 30883,
+      "christian": 2151,
+      "kirat": 322,
+      "prakriti": 75,
+      "sikha": 6,
+      "jain": 3,
+      "bon": 0,
+      "bahai": 0
+    },
+    "mother_tongue": {
+      "Bhojpuri": 563042,
+      "Tharu": 65695,
+      "Nepali": 64656,
+      "Tamang": 25311,
+      "Urdu": 15888,
+      "Bajjika": 13046,
+      "Magar Dhut": 3192,
+      "Maithili": 2841,
+      "Nepalbhasha (Newari)": 2231,
+      "Oraon/Kudukh": 763,
+      "Rai": 293,
+      "Musalman": 230,
+      "Majhi": 216,
+      "Others": 204,
+      "Sanskrit": 186,
+      "Marwadi": 165,
+      "Chepang": 117,
+      "Hindi": 111,
+      "Magahi": 10
+    },
+    "literacy": {
+      "read_write": 440579,
+      "read_only": 1563,
+      "cannot_read_write": 241476,
+      "total": 683637
+    },
+    "marital_status": {
+      "never_married": 201179,
+      "married": 373582,
+      "widow": 21422,
+      "divorced": 266,
+      "separated": 785
+    },
+    "total_ethnic_groups": 31,
+    "census_population": 763137,
+    "census_pop_male": 389787,
+    "census_pop_female": 373350
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 64432,
+    "total_parties": 47,
+    "winner_party": "CPN-ML",
+    "winner_party_np": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+    "winner_votes": 14973,
+    "rsp_votes": 5095,
+    "rsp_vote_share": 7.91,
+    "rsp_rank": 5,
+    "rsp_gap_to_winner": 9878,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 14973,
+        "vote_share": 23.24
+      },
+      {
+        "rank": 2,
+        "party": "जनता समाजवादी पार्टी, नेपाल",
+        "party_abbrev": "JSP",
+        "votes": 12698,
+        "vote_share": 19.71
+      },
+      {
+        "rank": 3,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 9585,
+        "vote_share": 14.88
+      },
+      {
+        "rank": 4,
+        "party": "जनमत पार्टी",
+        "party_abbrev": "Janmat",
+        "votes": 5225,
+        "vote_share": 8.11
+      },
+      {
+        "rank": 5,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 5095,
+        "vote_share": 7.91
+      },
+      {
+        "rank": 6,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 4609,
+        "vote_share": 7.15
+      },
+      {
+        "rank": 7,
+        "party": "नागरिक उन्मुक्ति पार्टी",
+        "party_abbrev": "NUP",
+        "votes": 2011,
+        "vote_share": 3.12
+      },
+      {
+        "rank": 8,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 1813,
+        "vote_share": 2.81
+      },
+      {
+        "rank": 9,
+        "party": "लोकतान्त्रिक समाजवादी पार्टी नेपाल",
+        "party_abbrev": "LSP",
+        "votes": 1429,
+        "vote_share": 2.22
+      },
+      {
+        "rank": 10,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 983,
+        "vote_share": 1.53
+      }
+    ]
+  }
+}

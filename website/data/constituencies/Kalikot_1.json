@@ -1,0 +1,1815 @@
+{
+  "province": "Karnali Province",
+  "district": "Kalikot",
+  "constituency": 1,
+  "local_levels": [
+    "खाँडाचक्र नगरपालिका",
+    "तिलागुफा नगरपालिका",
+    "नरहरिनाथ गाउँपालिका",
+    "पचालझरना गाउँपालिका",
+    "पलाता गाउँपालिका",
+    "महावै गाउँपालिका",
+    "रास्कोट नगरपालिका",
+    "शुभ कालीका गाउँपालिका",
+    "सान्नी त्रिवेणी गाउँपालिका"
+  ],
+  "rsp_members": {
+    "total": 2288,
+    "members": []
+  },
+  "election_2079": {
+    "margin_absolute": 7009,
+    "margin_pct": 15.83,
+    "winner_party": "Maoist",
+    "runner_up_party": "UML",
+    "winner_party_np": "नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)(एकल चुनाव चिन्ह)",
+    "runner_up_party_np": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+    "rsp_votes": 0,
+    "rsp_vote_share": 0,
+    "rsp_rank": 0,
+    "rsp_candidate": "",
+    "winner_votes": 23727,
+    "winner_name": "महेन्द्र बहादुर शाही",
+    "total_valid_votes": 44266,
+    "total_candidates": 7,
+    "runner_up_name": "श्री नगीन्द्र शाही",
+    "runner_up_votes": 16718,
+    "gap_to_winner_abs": 0,
+    "gap_to_winner_pct": 0,
+    "candidates": [
+      {
+        "name": "महेन्द्र बहादुर शाही",
+        "party": "नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)(एकल चुनाव चिन्ह)",
+        "party_abbrev": "Maoist",
+        "votes": 23727,
+        "rank": 1
+      },
+      {
+        "name": "श्री नगीन्द्र शाही",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "party_abbrev": "UML",
+        "votes": 16718,
+        "rank": 2
+      },
+      {
+        "name": "धन बहादुर बुढा",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 1593,
+        "rank": 3
+      },
+      {
+        "name": "खड्ग राज शाही",
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "नेपाल मजदुर किसान पार्टी",
+        "votes": 1102,
+        "rank": 4
+      },
+      {
+        "name": "काशी चन्द्र बराल",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 906,
+        "rank": 5
+      },
+      {
+        "name": "पंख बहादुर विष्ट",
+        "party": "नेपाली कांग्रेस (बी.पी.)",
+        "party_abbrev": "NC-BP",
+        "votes": 138,
+        "rank": 6
+      },
+      {
+        "name": "धन प्रसाद पाण्डे",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 82,
+        "rank": 7
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 84646,
+    "estimated_turnout": 55866,
+    "turnout_rate": 0.66,
+    "win_target": 20168,
+    "rsp_base_votes": 0,
+    "swing_pool": 24118,
+    "votes_needed": 20168,
+    "required_capture_rate": 83.6,
+    "difficulty": "uphill",
+    "enp": 2.3,
+    "rsp_2079_votes": 0,
+    "rsp_2079_share": 0
+  },
+  "total_voters": 84646,
+  "total_male": 44603,
+  "total_female": 40043,
+  "polling_stations": [
+    {
+      "name": "श्री महादेव आ.वि. बालमन्दिर, मान्मबजार",
+      "municipality": "खाँडाचक्र नगरपालिका",
+      "ward": "1",
+      "total": 871,
+      "male": 412,
+      "female": 459,
+      "swing_voters": 204,
+      "first_time": 54,
+      "top_community": {
+        "शाही": 347,
+        "कामी": 109,
+        "लोहार": 27
+      }
+    },
+    {
+      "name": "श्री बिजोशी आ.वि. चौकी",
+      "municipality": "खाँडाचक्र नगरपालिका",
+      "ward": "10",
+      "total": 879,
+      "male": 468,
+      "female": 411,
+      "swing_voters": 200,
+      "first_time": 33,
+      "top_community": {
+        "शाही": 602,
+        "दमाई": 54,
+        "मल्ल": 43
+      }
+    },
+    {
+      "name": "श्री चुलिमालिका मा. वि. बदालकोट",
+      "municipality": "खाँडाचक्र नगरपालिका",
+      "ward": "11",
+      "total": 811,
+      "male": 414,
+      "female": 397,
+      "swing_voters": 254,
+      "first_time": 63,
+      "top_community": {
+        "शाही": 361,
+        "रोकाया": 75,
+        "गिरी": 65
+      }
+    },
+    {
+      "name": "श्री पञ्चदेव मा.वि., मान्म",
+      "municipality": "खाँडाचक्र नगरपालिका",
+      "ward": "2",
+      "total": 986,
+      "male": 512,
+      "female": 474,
+      "swing_voters": 287,
+      "first_time": 52,
+      "top_community": {
+        "शाही": 222,
+        "दमाई": 157,
+        "बराल": 69
+      }
+    },
+    {
+      "name": "श्री भवानी आ.वि.मेग्र",
+      "municipality": "खाँडाचक्र नगरपालिका",
+      "ward": "2",
+      "total": 696,
+      "male": 360,
+      "female": 336,
+      "swing_voters": 88,
+      "first_time": 23,
+      "top_community": {
+        "कामी": 271,
+        "पाण्डे": 147,
+        "विष्ट": 60
+      }
+    },
+    {
+      "name": "श्री सालडाडाँ आ.वि.पोरीपाली",
+      "municipality": "खाँडाचक्र नगरपालिका",
+      "ward": "2",
+      "total": 372,
+      "male": 186,
+      "female": 186,
+      "swing_voters": 48,
+      "first_time": 7,
+      "top_community": {
+        "शाही": 169,
+        "कामी": 63,
+        "मल्ल": 46
+      }
+    },
+    {
+      "name": "श्री जनजीवन मा.बि. ताडि",
+      "municipality": "खाँडाचक्र नगरपालिका",
+      "ward": "3",
+      "total": 1006,
+      "male": 502,
+      "female": 504,
+      "swing_voters": 304,
+      "first_time": 83,
+      "top_community": {
+        "पाण्डे": 589,
+        "शाही": 128,
+        "पाण्‍डे": 115
+      }
+    },
+    {
+      "name": "श्री सालडाडा आधारभुत विध्यालय",
+      "municipality": "खाँडाचक्र नगरपालिका",
+      "ward": "4",
+      "total": 1010,
+      "male": 521,
+      "female": 489,
+      "swing_voters": 261,
+      "first_time": 67,
+      "top_community": {
+        "आचार्य": 340,
+        "कामी": 243,
+        "वि.क.": 75
+      }
+    },
+    {
+      "name": "श्री चुली मालिका मा.बि. घोडेना",
+      "municipality": "खाँडाचक्र नगरपालिका",
+      "ward": "5",
+      "total": 1288,
+      "male": 666,
+      "female": 622,
+      "swing_voters": 292,
+      "first_time": 70,
+      "top_community": {
+        "शाही": 451,
+        "कार्की": 194,
+        "चौलागाई": 153
+      }
+    },
+    {
+      "name": "श्री दुर्गा भवानि आधारभुत विध्यालय दाहा",
+      "municipality": "खाँडाचक्र नगरपालिका",
+      "ward": "6",
+      "total": 1436,
+      "male": 754,
+      "female": 682,
+      "swing_voters": 317,
+      "first_time": 91,
+      "top_community": {
+        "शाही": 830,
+        "नेपाली": 143,
+        "भट्टराई": 88
+      }
+    },
+    {
+      "name": "श्री कालिका मा.बि., सिमकोट, पिली",
+      "municipality": "खाँडाचक्र नगरपालिका",
+      "ward": "7",
+      "total": 637,
+      "male": 313,
+      "female": 324,
+      "swing_voters": 151,
+      "first_time": 33,
+      "top_community": {
+        "मल्ल": 280,
+        "कार्की": 145,
+        "शाही": 69
+      }
+    },
+    {
+      "name": "श्री जनप्रभात मा.वि. सेरावाडा",
+      "municipality": "खाँडाचक्र नगरपालिका",
+      "ward": "8",
+      "total": 458,
+      "male": 242,
+      "female": 216,
+      "swing_voters": 108,
+      "first_time": 29,
+      "top_community": {
+        "मल्ल": 223,
+        "चौलागाई": 114,
+        "अधिकारी": 31
+      }
+    },
+    {
+      "name": "श्री लिंगासैनी मा.वि.दशाला",
+      "municipality": "खाँडाचक्र नगरपालिका",
+      "ward": "8",
+      "total": 678,
+      "male": 361,
+      "female": 317,
+      "swing_voters": 165,
+      "first_time": 22,
+      "top_community": {
+        "चौलागाई": 206,
+        "मल्ल": 139,
+        "सार्की": 65
+      }
+    },
+    {
+      "name": "श्री ९ नं. वडा कार्यालय पाखा",
+      "municipality": "खाँडाचक्र नगरपालिका",
+      "ward": "9",
+      "total": 811,
+      "male": 417,
+      "female": 394,
+      "swing_voters": 172,
+      "first_time": 34,
+      "top_community": {
+        "मल्ल": 159,
+        "विष्ट": 110,
+        "अधिकारी": 101
+      }
+    },
+    {
+      "name": "श्री कालिका आ.वि. ढाँडभिग्म",
+      "municipality": "तिलागुफा नगरपालिका",
+      "ward": "1",
+      "total": 443,
+      "male": 234,
+      "female": 209,
+      "swing_voters": 127,
+      "first_time": 21,
+      "top_community": {
+        "बुढा": 198,
+        "वुढा": 65,
+        "नेपाली": 44
+      }
+    },
+    {
+      "name": "श्री मालिका मा.बि.नारायणीचौर नाग्म ।",
+      "municipality": "तिलागुफा नगरपालिका",
+      "ward": "1",
+      "total": 731,
+      "male": 388,
+      "female": 343,
+      "swing_voters": 161,
+      "first_time": 41,
+      "top_community": {
+        "कटुवाल": 94,
+        "महतारा": 77,
+        "शाही": 76
+      }
+    },
+    {
+      "name": "श्री कालिका आ.वि रानावाडा",
+      "municipality": "तिलागुफा नगरपालिका",
+      "ward": "10",
+      "total": 147,
+      "male": 84,
+      "female": 63,
+      "swing_voters": 19,
+      "first_time": 0,
+      "top_community": {
+        "राना": 102,
+        "थापा": 36,
+        "क्षेत्री": 2
+      }
+    },
+    {
+      "name": "श्री महादेव मा.वि. रुडु",
+      "municipality": "तिलागुफा नगरपालिका",
+      "ward": "10",
+      "total": 444,
+      "male": 247,
+      "female": 197,
+      "swing_voters": 68,
+      "first_time": 21,
+      "top_community": {
+        "थापा": 284,
+        "रोकाया": 124,
+        "राना": 6
+      }
+    },
+    {
+      "name": "श्री कालिका आ.वि. कामखेत",
+      "municipality": "तिलागुफा नगरपालिका",
+      "ward": "11",
+      "total": 182,
+      "male": 83,
+      "female": 99,
+      "swing_voters": 45,
+      "first_time": 19,
+      "top_community": {
+        "शाही": 172,
+        "दमाई": 6,
+        "शाहि": 3
+      }
+    },
+    {
+      "name": "श्री राष्ट्रिय मा.वि. ढिम्निया",
+      "municipality": "तिलागुफा नगरपालिका",
+      "ward": "11",
+      "total": 661,
+      "male": 357,
+      "female": 304,
+      "swing_voters": 142,
+      "first_time": 37,
+      "top_community": {
+        "शाही": 471,
+        "कामी": 44,
+        "राना": 34
+      }
+    },
+    {
+      "name": "श्री दुर्गा .मा.बि. रतडा ।",
+      "municipality": "तिलागुफा नगरपालिका",
+      "ward": "2",
+      "total": 519,
+      "male": 275,
+      "female": 244,
+      "swing_voters": 81,
+      "first_time": 22,
+      "top_community": {
+        "बोहरा": 197,
+        "वोहरा": 66,
+        "विश्‍वकर्मा": 34
+      }
+    },
+    {
+      "name": "श्री महादेव मा.वि. फोइकोट ।",
+      "municipality": "तिलागुफा नगरपालिका",
+      "ward": "3",
+      "total": 1102,
+      "male": 600,
+      "female": 502,
+      "swing_voters": 296,
+      "first_time": 81,
+      "top_community": {
+        "शाही": 370,
+        "पाण्डे": 183,
+        "हमाल": 114
+      }
+    },
+    {
+      "name": "श्री कालिका मा.बि. राचुली ।",
+      "municipality": "तिलागुफा नगरपालिका",
+      "ward": "4",
+      "total": 638,
+      "male": 330,
+      "female": 308,
+      "swing_voters": 149,
+      "first_time": 39,
+      "top_community": {
+        "शाही": 461,
+        "वि.क.": 27,
+        "क": 23
+      }
+    },
+    {
+      "name": "श्री कालिका मा.बि. खल्ला ।",
+      "municipality": "तिलागुफा नगरपालिका",
+      "ward": "5",
+      "total": 784,
+      "male": 420,
+      "female": 364,
+      "swing_voters": 226,
+      "first_time": 61,
+      "top_community": {
+        "न्यौपाने": 213,
+        "सार्की": 88,
+        "जैसी": 68
+      }
+    },
+    {
+      "name": "श्री सत्यदेवि आधारभुत विध्यालय जुविथा",
+      "municipality": "तिलागुफा नगरपालिका",
+      "ward": "6",
+      "total": 1142,
+      "male": 580,
+      "female": 562,
+      "swing_voters": 297,
+      "first_time": 74,
+      "top_community": {
+        "शाही": 1051,
+        "दमाई": 34,
+        "सुनार": 12
+      }
+    },
+    {
+      "name": "श्री कालिका मा.बि., छाप्रे ।",
+      "municipality": "तिलागुफा नगरपालिका",
+      "ward": "7",
+      "total": 1366,
+      "male": 729,
+      "female": 637,
+      "swing_voters": 292,
+      "first_time": 68,
+      "top_community": {
+        "शाही": 578,
+        "भण्डारा": 160,
+        "रावत": 115
+      }
+    },
+    {
+      "name": "श्री नैनेलदेब मा.बि. ओखरभिट्टा, ब्रम्हस्थान ।",
+      "municipality": "तिलागुफा नगरपालिका",
+      "ward": "8",
+      "total": 760,
+      "male": 416,
+      "female": 344,
+      "swing_voters": 175,
+      "first_time": 41,
+      "top_community": {
+        "न्यौपाने": 325,
+        "लोहार": 63,
+        "चौलागाई": 53
+      }
+    },
+    {
+      "name": "श्री मष्टा आ.वि. परवाडा",
+      "municipality": "तिलागुफा नगरपालिका",
+      "ward": "9",
+      "total": 832,
+      "male": 445,
+      "female": 387,
+      "swing_voters": 238,
+      "first_time": 76,
+      "top_community": {
+        "खत्री": 190,
+        "उपाध्याय": 118,
+        "ढकाल": 87
+      }
+    },
+    {
+      "name": "श्री सत्य नारायण आ.वि लुव्र",
+      "municipality": "तिलागुफा नगरपालिका",
+      "ward": "9",
+      "total": 88,
+      "male": 46,
+      "female": 42,
+      "swing_voters": 13,
+      "first_time": 1,
+      "top_community": {
+        "कटुवाल": 81,
+        "रोकाया(कटुवाल)": 2,
+        "थापा(कटुवाल)": 1
+      }
+    },
+    {
+      "name": "श्री सरस्वती आ.वि. भात्तडी ।",
+      "municipality": "तिलागुफा नगरपालिका",
+      "ward": "9",
+      "total": 286,
+      "male": 174,
+      "female": 112,
+      "swing_voters": 83,
+      "first_time": 26,
+      "top_community": {
+        "कोइराला": 129,
+        "कोईराला": 70,
+        "पाण्डे": 23
+      }
+    },
+    {
+      "name": "श्री नन्दादेबी मा.वि.कोटबाडा।",
+      "municipality": "नरहरिनाथ गाउँपालिका",
+      "ward": "1",
+      "total": 589,
+      "male": 302,
+      "female": 287,
+      "swing_voters": 222,
+      "first_time": 55,
+      "top_community": {
+        "बिष्ट": 146,
+        "विष्‍ट": 143,
+        "विष्ट": 111
+      }
+    },
+    {
+      "name": "श्री नुवादेव आ.वि. सोतरगाउँ",
+      "municipality": "नरहरिनाथ गाउँपालिका",
+      "ward": "1",
+      "total": 620,
+      "male": 324,
+      "female": 296,
+      "swing_voters": 93,
+      "first_time": 28,
+      "top_community": {
+        "विष्‍ट": 185,
+        "विष्ट": 106,
+        "बिष्‍ट": 57
+      }
+    },
+    {
+      "name": "श्री चौथिकोट आ.वि.मजिउन",
+      "municipality": "नरहरिनाथ गाउँपालिका",
+      "ward": "2",
+      "total": 936,
+      "male": 502,
+      "female": 434,
+      "swing_voters": 206,
+      "first_time": 33,
+      "top_community": {
+        "विष्‍ट": 123,
+        "दमाई": 114,
+        "बिष्ट": 103
+      }
+    },
+    {
+      "name": "श्री रुपादेवी मा.वि.डाँडाखोला",
+      "municipality": "नरहरिनाथ गाउँपालिका",
+      "ward": "2",
+      "total": 504,
+      "male": 270,
+      "female": 234,
+      "swing_voters": 84,
+      "first_time": 25,
+      "top_community": {
+        "महतारा": 122,
+        "कामी": 106,
+        "दमाई": 52
+      }
+    },
+    {
+      "name": "श्री गाउँपालिका भवन कुमालगाउँ",
+      "municipality": "नरहरिनाथ गाउँपालिका",
+      "ward": "3",
+      "total": 1519,
+      "male": 782,
+      "female": 737,
+      "swing_voters": 357,
+      "first_time": 85,
+      "top_community": {
+        "बुढा": 441,
+        "उपाध्याय": 177,
+        "वुढा": 137
+      }
+    },
+    {
+      "name": "श्री नन्दादेवी आ.वि. खाति रुप्सा",
+      "municipality": "नरहरिनाथ गाउँपालिका",
+      "ward": "4",
+      "total": 656,
+      "male": 332,
+      "female": 324,
+      "swing_voters": 222,
+      "first_time": 32,
+      "top_community": {
+        "सहकारी": 467,
+        "बुढा": 98,
+        "वुढा": 10
+      }
+    },
+    {
+      "name": "श्री रामचन्द्र आ.वि. अदेला",
+      "municipality": "नरहरिनाथ गाउँपालिका",
+      "ward": "4",
+      "total": 590,
+      "male": 327,
+      "female": 263,
+      "swing_voters": 108,
+      "first_time": 34,
+      "top_community": {
+        "सहकारी": 435,
+        "बुढा": 51,
+        "महतारा": 20
+      }
+    },
+    {
+      "name": "श्री विश्वकुना मा.वि.माझगोठी",
+      "municipality": "नरहरिनाथ गाउँपालिका",
+      "ward": "4",
+      "total": 419,
+      "male": 217,
+      "female": 202,
+      "swing_voters": 78,
+      "first_time": 12,
+      "top_community": {
+        "बुढा": 157,
+        "कामी": 88,
+        "वुढा": 36
+      }
+    },
+    {
+      "name": "श्री जनता मा.वि रुप्सा",
+      "municipality": "नरहरिनाथ गाउँपालिका",
+      "ward": "5",
+      "total": 1293,
+      "male": 672,
+      "female": 621,
+      "swing_voters": 257,
+      "first_time": 74,
+      "top_community": {
+        "सहकारी": 1011,
+        "बोगटी": 44,
+        "बुढा": 26
+      }
+    },
+    {
+      "name": "श्री नन्दा देवी मा. बि. सेरापाटा ।",
+      "municipality": "नरहरिनाथ गाउँपालिका",
+      "ward": "6",
+      "total": 1111,
+      "male": 572,
+      "female": 539,
+      "swing_voters": 223,
+      "first_time": 43,
+      "top_community": {
+        "बटाला": 208,
+        "कामी": 173,
+        "शाही": 164
+      }
+    },
+    {
+      "name": "श्री धाचुकोट आधारभुत विध्यालय",
+      "municipality": "नरहरिनाथ गाउँपालिका",
+      "ward": "7",
+      "total": 575,
+      "male": 292,
+      "female": 283,
+      "swing_voters": 153,
+      "first_time": 28,
+      "top_community": {
+        "बटाला": 241,
+        "बुढा": 115,
+        "शाही": 39
+      }
+    },
+    {
+      "name": "श्री रुपादेवी आ.वि.उच्छव",
+      "municipality": "नरहरिनाथ गाउँपालिका",
+      "ward": "7",
+      "total": 635,
+      "male": 333,
+      "female": 302,
+      "swing_voters": 94,
+      "first_time": 38,
+      "top_community": {
+        "बटाला": 192,
+        "शाही": 111,
+        "बुढा": 68
+      }
+    },
+    {
+      "name": "श्री मंगलासैनी मा.वि.खिरचौका",
+      "municipality": "नरहरिनाथ गाउँपालिका",
+      "ward": "8",
+      "total": 1647,
+      "male": 875,
+      "female": 772,
+      "swing_voters": 384,
+      "first_time": 85,
+      "top_community": {
+        "विष्‍ट": 393,
+        "विष्ट": 255,
+        "बिष्‍ट": 222
+      }
+    },
+    {
+      "name": "श्री चौथा आधारभुत विध्यालय",
+      "municipality": "नरहरिनाथ गाउँपालिका",
+      "ward": "9",
+      "total": 1149,
+      "male": 632,
+      "female": 517,
+      "swing_voters": 282,
+      "first_time": 47,
+      "top_community": {
+        "शाही": 367,
+        "सार्की": 170,
+        "दमाई": 156
+      }
+    },
+    {
+      "name": "श्री जनप्रभात मा.वि. श्रीकोट।",
+      "municipality": "नरहरिनाथ गाउँपालिका",
+      "ward": "9",
+      "total": 820,
+      "male": 435,
+      "female": 385,
+      "swing_voters": 150,
+      "first_time": 41,
+      "top_community": {
+        "शाही": 232,
+        "बोहरा": 174,
+        "बोहोरा": 108
+      }
+    },
+    {
+      "name": "श्री सरस्वती मा.बि.सिकु ।",
+      "municipality": "पचालझरना गाउँपालिका",
+      "ward": "1",
+      "total": 782,
+      "male": 418,
+      "female": 364,
+      "swing_voters": 164,
+      "first_time": 38,
+      "top_community": {
+        "खड्का": 140,
+        "न्यौपाने": 127,
+        "सार्की": 100
+      }
+    },
+    {
+      "name": "श्री कालिका मा.वि. खयरकोट धमाली",
+      "municipality": "पचालझरना गाउँपालिका",
+      "ward": "2",
+      "total": 602,
+      "male": 310,
+      "female": 292,
+      "swing_voters": 136,
+      "first_time": 25,
+      "top_community": {
+        "कठायत": 269,
+        "कामी": 94,
+        "तिरुवा": 66
+      }
+    },
+    {
+      "name": "श्री जनता मा.बि.खार्दु।",
+      "municipality": "पचालझरना गाउँपालिका",
+      "ward": "3",
+      "total": 859,
+      "male": 447,
+      "female": 412,
+      "swing_voters": 189,
+      "first_time": 45,
+      "top_community": {
+        "कठायत": 320,
+        "ऐडी": 210,
+        "बस्नेत": 91
+      }
+    },
+    {
+      "name": "श्री चुलिमालिका आ.वि.लाफा",
+      "municipality": "पचालझरना गाउँपालिका",
+      "ward": "4",
+      "total": 273,
+      "male": 128,
+      "female": 145,
+      "swing_voters": 67,
+      "first_time": 15,
+      "top_community": {
+        "न्यौपाने": 86,
+        "नेपाली": 28,
+        "न्‍यौपाने": 21
+      }
+    },
+    {
+      "name": "श्री ज्ञानोदय मा.वि.राम्नाकोट।",
+      "municipality": "पचालझरना गाउँपालिका",
+      "ward": "4",
+      "total": 376,
+      "male": 211,
+      "female": 165,
+      "swing_voters": 95,
+      "first_time": 31,
+      "top_community": {
+        "सेजुवाल": 241,
+        "रोकाया": 40,
+        "बम": 29
+      }
+    },
+    {
+      "name": "श्री पञ्चकालिका.मा.बि. वाँझकोट।",
+      "municipality": "पचालझरना गाउँपालिका",
+      "ward": "5",
+      "total": 971,
+      "male": 516,
+      "female": 455,
+      "swing_voters": 219,
+      "first_time": 53,
+      "top_community": {
+        "बम": 273,
+        "शाही": 215,
+        "आचार्य": 141
+      }
+    },
+    {
+      "name": "श्री जनप्रिय मा.वि. बोलुगाउ",
+      "municipality": "पचालझरना गाउँपालिका",
+      "ward": "6",
+      "total": 939,
+      "male": 523,
+      "female": 416,
+      "swing_voters": 169,
+      "first_time": 49,
+      "top_community": {
+        "संज्याल": 404,
+        "बुढा": 282,
+        "संञ्याल": 73
+      }
+    },
+    {
+      "name": "श्री प‌ंगेलीदेवी मा.बि.नुवाघर।",
+      "municipality": "पचालझरना गाउँपालिका",
+      "ward": "7",
+      "total": 1062,
+      "male": 578,
+      "female": 484,
+      "swing_voters": 201,
+      "first_time": 63,
+      "top_community": {
+        "बोहोरा": 233,
+        "ऐडी": 229,
+        "बोहरा": 165
+      }
+    },
+    {
+      "name": "श्री सरस्वाती मा. वि. भिट्टा",
+      "municipality": "पचालझरना गाउँपालिका",
+      "ward": "8",
+      "total": 1060,
+      "male": 560,
+      "female": 500,
+      "swing_voters": 252,
+      "first_time": 62,
+      "top_community": {
+        "शाही": 219,
+        "संज्याल": 193,
+        "सार्की": 100
+      }
+    },
+    {
+      "name": "श्री कर्णाली आ.वि. तिखाती",
+      "municipality": "पचालझरना गाउँपालिका",
+      "ward": "9",
+      "total": 384,
+      "male": 207,
+      "female": 177,
+      "swing_voters": 75,
+      "first_time": 18,
+      "top_community": {
+        "तिरुवा": 188,
+        "शाही": 126,
+        "दमाई": 19
+      }
+    },
+    {
+      "name": "श्री कालिकादेवी आ.वि.कोटीला",
+      "municipality": "पचालझरना गाउँपालिका",
+      "ward": "9",
+      "total": 230,
+      "male": 122,
+      "female": 108,
+      "swing_voters": 57,
+      "first_time": 18,
+      "top_community": {
+        "शाही": 216,
+        "शाहि": 9,
+        "तिरुवा": 3
+      }
+    },
+    {
+      "name": "श्री कालिका मा.वि.पुलाहा",
+      "municipality": "पलाता गाउँपालिका",
+      "ward": "1",
+      "total": 726,
+      "male": 396,
+      "female": 330,
+      "swing_voters": 161,
+      "first_time": 56,
+      "top_community": {
+        "भण्डारी": 261,
+        "बुढा": 127,
+        "सार्की": 70
+      }
+    },
+    {
+      "name": "श्री गणेश आ.वि. खाडा जयकुला",
+      "municipality": "पलाता गाउँपालिका",
+      "ward": "1",
+      "total": 419,
+      "male": 227,
+      "female": 192,
+      "swing_voters": 74,
+      "first_time": 22,
+      "top_community": {
+        "न्यौपाने": 321,
+        "उपाध्याय": 27,
+        "हमाल": 16
+      }
+    },
+    {
+      "name": "श्री सरस्वती .मा.बि., राडुनेटा ।",
+      "municipality": "पलाता गाउँपालिका",
+      "ward": "2",
+      "total": 1376,
+      "male": 785,
+      "female": 591,
+      "swing_voters": 285,
+      "first_time": 97,
+      "top_community": {
+        "प्याकुरेल": 330,
+        "न्यौपाने": 278,
+        "कामी": 112
+      }
+    },
+    {
+      "name": "श्री खापरदेव मा.वि. पनेरा",
+      "municipality": "पलाता गाउँपालिका",
+      "ward": "3",
+      "total": 1272,
+      "male": 729,
+      "female": 543,
+      "swing_voters": 265,
+      "first_time": 73,
+      "top_community": {
+        "रोकाया": 480,
+        "बम": 217,
+        "कामी": 139
+      }
+    },
+    {
+      "name": "श्री कालिका आ.वि.छलाहा",
+      "municipality": "पलाता गाउँपालिका",
+      "ward": "4",
+      "total": 714,
+      "male": 399,
+      "female": 315,
+      "swing_voters": 136,
+      "first_time": 45,
+      "top_community": {
+        "बुढा": 198,
+        "महतारा": 156,
+        "कामी": 62
+      }
+    },
+    {
+      "name": "श्री कर्णाली मा.वि. खिन, खेतगोडे",
+      "municipality": "पलाता गाउँपालिका",
+      "ward": "5",
+      "total": 499,
+      "male": 275,
+      "female": 224,
+      "swing_voters": 104,
+      "first_time": 25,
+      "top_community": {
+        "बम": 233,
+        "कामी": 94,
+        "शाही": 26
+      }
+    },
+    {
+      "name": "श्री जाँफे आ.वि. खिन कालिकोट",
+      "municipality": "पलाता गाउँपालिका",
+      "ward": "6",
+      "total": 218,
+      "male": 143,
+      "female": 75,
+      "swing_voters": 65,
+      "first_time": 12,
+      "top_community": {
+        "धामी": 71,
+        "बम": 25,
+        "कामी": 24
+      }
+    },
+    {
+      "name": "श्री देउली मा. बि.उखाडी",
+      "municipality": "पलाता गाउँपालिका",
+      "ward": "6",
+      "total": 624,
+      "male": 354,
+      "female": 270,
+      "swing_voters": 77,
+      "first_time": 28,
+      "top_community": {
+        "बुढा": 302,
+        "बम": 66,
+        "रोकाया": 65
+      }
+    },
+    {
+      "name": "श्री दैनिकर मा.वि.गडवाली‚फागोटी",
+      "municipality": "पलाता गाउँपालिका",
+      "ward": "7",
+      "total": 730,
+      "male": 403,
+      "female": 327,
+      "swing_voters": 143,
+      "first_time": 36,
+      "top_community": {
+        "बम": 155,
+        "धामी": 118,
+        "कामी": 105
+      }
+    },
+    {
+      "name": "श्री माडुगडा आधारभुत विद्यालय‚पारौटी",
+      "municipality": "पलाता गाउँपालिका",
+      "ward": "7",
+      "total": 349,
+      "male": 198,
+      "female": 151,
+      "swing_voters": 61,
+      "first_time": 24,
+      "top_community": {
+        "बम": 265,
+        "विष्‍ट": 14,
+        "बिष्‍ट": 13
+      }
+    },
+    {
+      "name": "श्री दुदेसिल्लो मा.बि., बेसैनकोट ।",
+      "municipality": "पलाता गाउँपालिका",
+      "ward": "8",
+      "total": 750,
+      "male": 422,
+      "female": 328,
+      "swing_voters": 152,
+      "first_time": 54,
+      "top_community": {
+        "बम": 314,
+        "रोकाया": 302,
+        "वम": 28
+      }
+    },
+    {
+      "name": "श्री उज्वल आ.वि दुवाडिचौर",
+      "municipality": "पलाता गाउँपालिका",
+      "ward": "9",
+      "total": 192,
+      "male": 111,
+      "female": 81,
+      "swing_voters": 29,
+      "first_time": 9,
+      "top_community": {
+        "कामी": 37,
+        "सार्की": 29,
+        "विष्‍ट": 21
+      }
+    },
+    {
+      "name": "श्री सरस्वती मा.वि. थिर्पु ।",
+      "municipality": "पलाता गाउँपालिका",
+      "ward": "9",
+      "total": 807,
+      "male": 414,
+      "female": 393,
+      "swing_voters": 190,
+      "first_time": 42,
+      "top_community": {
+        "बम": 490,
+        "शाही": 47,
+        "कामी": 36
+      }
+    },
+    {
+      "name": "जगनाथ आ.वि. कतमपुर",
+      "municipality": "महावै गाउँपालिका",
+      "ward": "1",
+      "total": 506,
+      "male": 247,
+      "female": 259,
+      "swing_voters": 159,
+      "first_time": 29,
+      "top_community": {
+        "शाही": 459,
+        "शाहि": 6,
+        ")": 6
+      }
+    },
+    {
+      "name": "श्री देव मा.वि.ओदा",
+      "municipality": "महावै गाउँपालिका",
+      "ward": "2",
+      "total": 1023,
+      "male": 526,
+      "female": 497,
+      "swing_voters": 245,
+      "first_time": 45,
+      "top_community": {
+        "सिंह": 437,
+        "काफ्ले": 80,
+        "कामी": 54
+      }
+    },
+    {
+      "name": "श्री डाँफे आ.वि.नकु",
+      "municipality": "महावै गाउँपालिका",
+      "ward": "3",
+      "total": 912,
+      "male": 475,
+      "female": 437,
+      "swing_voters": 223,
+      "first_time": 38,
+      "top_community": {
+        "सिंह": 422,
+        "शाही": 149,
+        "सिहं": 77
+      }
+    },
+    {
+      "name": "श्री संगीन आ.वि. माझगाउँ",
+      "municipality": "महावै गाउँपालिका",
+      "ward": "4",
+      "total": 737,
+      "male": 387,
+      "female": 350,
+      "swing_voters": 177,
+      "first_time": 44,
+      "top_community": {
+        "सिंह": 277,
+        "शाही": 194,
+        "रावत": 68
+      }
+    },
+    {
+      "name": "श्री कालिका मा.बि. गेला ।",
+      "municipality": "महावै गाउँपालिका",
+      "ward": "5",
+      "total": 915,
+      "male": 476,
+      "female": 439,
+      "swing_voters": 194,
+      "first_time": 38,
+      "top_community": {
+        "शाही": 258,
+        "उपाध्याय": 72,
+        "पोख्रेल": 54
+      }
+    },
+    {
+      "name": "श्री ६ नं वडा कार्यालय कुनि",
+      "municipality": "महावै गाउँपालिका",
+      "ward": "6",
+      "total": 862,
+      "male": 433,
+      "female": 429,
+      "swing_voters": 206,
+      "first_time": 39,
+      "top_community": {
+        "शाही": 596,
+        "थापा": 58,
+        "सुनार": 55
+      }
+    },
+    {
+      "name": "श्री राम मा.बि. राम्नीकोटवाडा",
+      "municipality": "महावै गाउँपालिका",
+      "ward": "7",
+      "total": 645,
+      "male": 337,
+      "female": 308,
+      "swing_voters": 147,
+      "first_time": 39,
+      "top_community": {
+        "अधिकारी": 163,
+        "शाही": 53,
+        "तिरुवा": 49
+      }
+    },
+    {
+      "name": "श्री सुन्दर आ.वि. रामपुर",
+      "municipality": "रास्कोट नगरपालिका",
+      "ward": "1",
+      "total": 1404,
+      "male": 734,
+      "female": 670,
+      "swing_voters": 343,
+      "first_time": 75,
+      "top_community": {
+        "शाही": 479,
+        "बम": 144,
+        "न्यौपाने": 135
+      }
+    },
+    {
+      "name": "श्री मोतिरामा मा.वि. सेराचौर",
+      "municipality": "रास्कोट नगरपालिका",
+      "ward": "2",
+      "total": 1065,
+      "male": 558,
+      "female": 507,
+      "swing_voters": 255,
+      "first_time": 60,
+      "top_community": {
+        "सिम्खाडा": 136,
+        "उपाध्याय": 108,
+        "सार्की": 96
+      }
+    },
+    {
+      "name": "श्री मालिका आ.वि. कोलीगाउ।",
+      "municipality": "रास्कोट नगरपालिका",
+      "ward": "3",
+      "total": 999,
+      "male": 535,
+      "female": 464,
+      "swing_voters": 232,
+      "first_time": 55,
+      "top_community": {
+        "योगी": 256,
+        "सार्की": 196,
+        "कुमाल": 189
+      }
+    },
+    {
+      "name": "श्री रमालमष्टो आ.वि.स्यूना",
+      "municipality": "रास्कोट नगरपालिका",
+      "ward": "4",
+      "total": 1028,
+      "male": 535,
+      "female": 493,
+      "swing_voters": 228,
+      "first_time": 41,
+      "top_community": {
+        "शाही": 312,
+        "सार्की": 196,
+        "संज्याल": 147
+      }
+    },
+    {
+      "name": "श्री बडिमालिका मा.वि. स्युना, रासकोट",
+      "municipality": "रास्कोट नगरपालिका",
+      "ward": "5",
+      "total": 1437,
+      "male": 744,
+      "female": 693,
+      "swing_voters": 328,
+      "first_time": 50,
+      "top_community": {
+        "शाही": 708,
+        "तिरुवा": 102,
+        "सुनार": 98
+      }
+    },
+    {
+      "name": "श्री पिपलकोट आधारभुत विध्यालय बड्डाला",
+      "municipality": "रास्कोट नगरपालिका",
+      "ward": "6",
+      "total": 1092,
+      "male": 580,
+      "female": 512,
+      "swing_voters": 231,
+      "first_time": 36,
+      "top_community": {
+        "फर्साल": 268,
+        "सार्की": 148,
+        "फडेरा": 141
+      }
+    },
+    {
+      "name": "श्री पञ्च आ.वि. तोली फुकोट",
+      "municipality": "रास्कोट नगरपालिका",
+      "ward": "7",
+      "total": 635,
+      "male": 325,
+      "female": 310,
+      "swing_voters": 156,
+      "first_time": 29,
+      "top_community": {
+        "महतारा": 164,
+        "शाही": 98,
+        "रोकाया": 78
+      }
+    },
+    {
+      "name": "श्री जनजागृती मा.वि. डुँग्रिडाँडा",
+      "municipality": "रास्कोट नगरपालिका",
+      "ward": "8",
+      "total": 1639,
+      "male": 856,
+      "female": 783,
+      "swing_voters": 389,
+      "first_time": 82,
+      "top_community": {
+        "बराल": 396,
+        "न्यौपाने": 327,
+        "धमाला": 163
+      }
+    },
+    {
+      "name": "श्री पिङ्गलादेवी आ.वि. तलकोट",
+      "municipality": "रास्कोट नगरपालिका",
+      "ward": "9",
+      "total": 1217,
+      "male": 632,
+      "female": 585,
+      "swing_voters": 266,
+      "first_time": 55,
+      "top_community": {
+        "तिरुवा": 184,
+        "बराल": 174,
+        "न्यौपाने": 141
+      }
+    },
+    {
+      "name": "श्री जनता मा.वि. छाती तिजथला",
+      "municipality": "शुभ कालीका गाउँपालिका",
+      "ward": "1",
+      "total": 498,
+      "male": 264,
+      "female": 234,
+      "swing_voters": 115,
+      "first_time": 28,
+      "top_community": {
+        "सुनार": 102,
+        "रामजाली": 51,
+        "मगर": 42
+      }
+    },
+    {
+      "name": "श्री कालिका मा.वि. बालाचौर भर्ता",
+      "municipality": "शुभ कालीका गाउँपालिका",
+      "ward": "2",
+      "total": 1282,
+      "male": 653,
+      "female": 629,
+      "swing_voters": 307,
+      "first_time": 89,
+      "top_community": {
+        "शाही": 421,
+        "कामी": 181,
+        "अधिकारी": 132
+      }
+    },
+    {
+      "name": "श्री जनज्योती मा.वि भर्ता",
+      "municipality": "शुभ कालीका गाउँपालिका",
+      "ward": "3",
+      "total": 1917,
+      "male": 983,
+      "female": 934,
+      "swing_voters": 443,
+      "first_time": 113,
+      "top_community": {
+        "शाही": 664,
+        "अधिकारी": 293,
+        "धिताल": 224
+      }
+    },
+    {
+      "name": "श्री महादेब मा.वि. राराकाटिया।",
+      "municipality": "शुभ कालीका गाउँपालिका",
+      "ward": "4",
+      "total": 1365,
+      "male": 734,
+      "female": 631,
+      "swing_voters": 296,
+      "first_time": 84,
+      "top_community": {
+        "सुनार": 358,
+        "शाही": 321,
+        "चौलागाई": 250
+      }
+    },
+    {
+      "name": "श्री दाहाल आ.वि.सुकाटीया",
+      "municipality": "शुभ कालीका गाउँपालिका",
+      "ward": "5",
+      "total": 1152,
+      "male": 589,
+      "female": 563,
+      "swing_voters": 278,
+      "first_time": 76,
+      "top_community": {
+        "शाही": 511,
+        "रोकाया": 116,
+        "अधिकारी": 78
+      }
+    },
+    {
+      "name": "श्री चन्द्र सुर्य मा.बि. हाउडी।",
+      "municipality": "शुभ कालीका गाउँपालिका",
+      "ward": "6",
+      "total": 1083,
+      "male": 560,
+      "female": 523,
+      "swing_voters": 315,
+      "first_time": 105,
+      "top_community": {
+        "आचार्य": 397,
+        "शाही": 331,
+        "खत्री": 111
+      }
+    },
+    {
+      "name": "श्री पञ्चकालिका मा.बि. कालिका ।",
+      "municipality": "शुभ कालीका गाउँपालिका",
+      "ward": "7",
+      "total": 918,
+      "male": 472,
+      "female": 446,
+      "swing_voters": 252,
+      "first_time": 64,
+      "top_community": {
+        "शाही": 467,
+        "कामी": 90,
+        "उपाध्याय": 48
+      }
+    },
+    {
+      "name": "श्री स्वास्थ्य चौकी भवन देवलडाडाँ",
+      "municipality": "शुभ कालीका गाउँपालिका",
+      "ward": "8",
+      "total": 1094,
+      "male": 552,
+      "female": 542,
+      "swing_voters": 274,
+      "first_time": 63,
+      "top_community": {
+        "शाही": 282,
+        "महतारा": 275,
+        "सेजुवाल": 222
+      }
+    },
+    {
+      "name": "श्री अम्बिका आधारभुत विध्यालय",
+      "municipality": "सान्नी त्रिवेणी गाउँपालिका",
+      "ward": "1",
+      "total": 977,
+      "male": 518,
+      "female": 459,
+      "swing_voters": 244,
+      "first_time": 53,
+      "top_community": {
+        "सार्की": 196,
+        "जैसी": 186,
+        "गिरी": 169
+      }
+    },
+    {
+      "name": "श्री मष्टा मा.वि बुठिके",
+      "municipality": "सान्नी त्रिवेणी गाउँपालिका",
+      "ward": "2",
+      "total": 930,
+      "male": 490,
+      "female": 440,
+      "swing_voters": 198,
+      "first_time": 44,
+      "top_community": {
+        "बुढा": 275,
+        "बटाला": 82,
+        "दमाई": 73
+      }
+    },
+    {
+      "name": "श्री विद्याज्योती मा.वि.देवपुर लुयाँटा",
+      "municipality": "सान्नी त्रिवेणी गाउँपालिका",
+      "ward": "3",
+      "total": 855,
+      "male": 453,
+      "female": 402,
+      "swing_voters": 209,
+      "first_time": 58,
+      "top_community": {
+        "देवकोटा": 626,
+        "देबकोटा": 59,
+        "सार्की": 32
+      }
+    },
+    {
+      "name": "श्री जनज्योती मा.वि. तिकुवा",
+      "municipality": "सान्नी त्रिवेणी गाउँपालिका",
+      "ward": "4",
+      "total": 341,
+      "male": 190,
+      "female": 151,
+      "swing_voters": 79,
+      "first_time": 16,
+      "top_community": {
+        "ऐडी": 71,
+        "बोहोरा": 62,
+        "धामी": 47
+      }
+    },
+    {
+      "name": "श्री मालिका आधारभुत विद्यालय",
+      "municipality": "सान्नी त्रिवेणी गाउँपालिका",
+      "ward": "4",
+      "total": 699,
+      "male": 356,
+      "female": 343,
+      "swing_voters": 180,
+      "first_time": 34,
+      "top_community": {
+        "शाही": 368,
+        "योगी": 68,
+        "तिरुवा": 45
+      }
+    },
+    {
+      "name": "श्री कालिका माध्यमिक विद्यालय ,डांडाखेत पञ्चकोट।",
+      "municipality": "सान्नी त्रिवेणी गाउँपालिका",
+      "ward": "5",
+      "total": 784,
+      "male": 410,
+      "female": 374,
+      "swing_voters": 191,
+      "first_time": 37,
+      "top_community": {
+        "बम": 494,
+        "शाही": 86,
+        "तिरुवा": 54
+      }
+    },
+    {
+      "name": "श्री पंचदेवल मा.वि.मेहलमुडी",
+      "municipality": "सान्नी त्रिवेणी गाउँपालिका",
+      "ward": "6",
+      "total": 1316,
+      "male": 694,
+      "female": 622,
+      "swing_voters": 323,
+      "first_time": 65,
+      "top_community": {
+        "संज्याल": 312,
+        "सार्की": 164,
+        "धामी": 124
+      }
+    },
+    {
+      "name": "श्री ठिगेल्नी आ.वि. किर्तिपूर",
+      "municipality": "सान्नी त्रिवेणी गाउँपालिका",
+      "ward": "7",
+      "total": 482,
+      "male": 240,
+      "female": 242,
+      "swing_voters": 127,
+      "first_time": 25,
+      "top_community": {
+        "सिम्खाडा": 186,
+        "धमाला": 53,
+        "सिमखाडा": 40
+      }
+    },
+    {
+      "name": "श्री डाफे .मा.बि. मुम्राकोट",
+      "municipality": "सान्नी त्रिवेणी गाउँपालिका",
+      "ward": "8",
+      "total": 1496,
+      "male": 786,
+      "female": 710,
+      "swing_voters": 295,
+      "first_time": 73,
+      "top_community": {
+        "बुढा": 358,
+        "खत्री": 264,
+        "तिरुवा": 163
+      }
+    }
+  ],
+  "swing_voters": 19447,
+  "female_ratio": 47.3,
+  "first_time_voters": 4671,
+  "top_communities": {
+    "शाही": 14877,
+    "बम": 2705,
+    "बुढा": 2696,
+    "कामी": 2125,
+    "न्यौपाने": 1953,
+    "सहकारी": 1913,
+    "सार्की": 1650,
+    "रोकाया": 1280,
+    "सिंह": 1136,
+    "संज्याल": 1056,
+    "पाण्डे": 942,
+    "मल्ल": 890,
+    "विष्‍ट": 879,
+    "आचार्य": 878,
+    "तिरुवा": 854,
+    "महतारा": 814,
+    "अधिकारी": 798,
+    "चौलागाई": 776,
+    "बटाला": 723,
+    "दमाई": 665
+  },
+  "age_distribution": {
+    "36-50": 24175,
+    "26-35": 20966,
+    "51-65": 16638,
+    "65+": 11502,
+    "18-25": 11365
+  },
+  "average_age": 43.9,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Kshetri": 42819,
+      "Thakuri": 35498,
+      "Bishwokarma": 27195,
+      "Brahman - Hill": 22042,
+      "Pariyar": 8134,
+      "Mijar": 5668,
+      "Sanyasi/Dasnami": 1309,
+      "Kumal": 837,
+      "Magar": 587,
+      "Others": 211,
+      "Sunuwar": 176,
+      "Gharti/Bhujel": 133,
+      "Bhote": 50,
+      "Gaderi/Bhediyar": 40,
+      "Kathabaniyan": 12,
+      "Kori": 11
+    },
+    "religion": {
+      "hindu": 144532,
+      "christian": 189,
+      "bouddha": 91,
+      "islam": 8,
+      "prakriti": 7,
+      "kirat": 1,
+      "bon": 0,
+      "jain": 0,
+      "bahai": 0,
+      "sikha": 0
+    },
+    "mother_tongue": {
+      "Nepali": 106022,
+      "Khash": 38016,
+      "Magar Kham": 479,
+      "Others": 138,
+      "Magar Dhut": 128,
+      "Bajureli": 22,
+      "Tharu": 13,
+      "Avadhi": 10
+    },
+    "literacy": {
+      "read_write": 93117,
+      "read_only": 801,
+      "cannot_read_write": 34124,
+      "total": 128214
+    },
+    "marital_status": {
+      "never_married": 41808,
+      "married": 64413,
+      "widow": 4786,
+      "divorced": 59,
+      "separated": 150
+    },
+    "total_ethnic_groups": 16,
+    "census_population": 145292,
+    "census_pop_male": 72245,
+    "census_pop_female": 73047
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 43714,
+    "total_parties": 47,
+    "winner_party": "Maoist",
+    "winner_party_np": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+    "winner_votes": 14229,
+    "rsp_votes": 601,
+    "rsp_vote_share": 1.37,
+    "rsp_rank": 7,
+    "rsp_gap_to_winner": 13628,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 14229,
+        "vote_share": 32.55
+      },
+      {
+        "rank": 2,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 12564,
+        "vote_share": 28.74
+      },
+      {
+        "rank": 3,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 10585,
+        "vote_share": 24.21
+      },
+      {
+        "rank": 4,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 2053,
+        "vote_share": 4.7
+      },
+      {
+        "rank": 5,
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "NMKP",
+        "votes": 1340,
+        "vote_share": 3.07
+      },
+      {
+        "rank": 6,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 1273,
+        "vote_share": 2.91
+      },
+      {
+        "rank": 7,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 601,
+        "vote_share": 1.37
+      },
+      {
+        "rank": 8,
+        "party": "राष्ट्रिय जनमोर्चा",
+        "party_abbrev": "RJM",
+        "votes": 176,
+        "vote_share": 0.4
+      },
+      {
+        "rank": 9,
+        "party": "नेपाल कम्युनिष्ट पार्टी(मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 164,
+        "vote_share": 0.38
+      },
+      {
+        "rank": 10,
+        "party": "नेपाल कम्युनिष्ट पार्टी माओवादी समाजवादी",
+        "party_abbrev": "Maoist",
+        "votes": 114,
+        "vote_share": 0.26
+      }
+    ]
+  }
+}

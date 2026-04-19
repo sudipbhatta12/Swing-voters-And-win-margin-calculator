@@ -1,0 +1,1081 @@
+{
+  "province": "Lumbini Province",
+  "district": "Dang",
+  "constituency": 2,
+  "local_levels": [
+    "घोराही उपमहानगरपालिका",
+    "तुल्सीपुर उपमहानगरपालिका",
+    "बंगलाचुली गाउँपालिका"
+  ],
+  "rsp_members": {
+    "total": 2326,
+    "members": []
+  },
+  "election_2079": {
+    "margin_absolute": 193,
+    "margin_pct": 0.26,
+    "winner_party": "Maoist",
+    "runner_up_party": "UML",
+    "winner_party_np": "नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)(एकल चुनाव चिन्ह)",
+    "runner_up_party_np": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+    "rsp_candidate": "बिशाल अधिकारी",
+    "rsp_votes": 15861,
+    "rsp_vote_share": 21.28,
+    "rsp_rank": 3,
+    "gap_to_winner_abs": 11019,
+    "gap_to_winner_pct": 14.78,
+    "winner_votes": 26880,
+    "winner_name": "रेखा शर्मा",
+    "total_valid_votes": 74530,
+    "total_candidates": 15,
+    "runner_up_name": "शंकर पोख्रेल",
+    "runner_up_votes": 26687,
+    "candidates": [
+      {
+        "name": "रेखा शर्मा",
+        "party": "नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)(एकल चुनाव चिन्ह)",
+        "party_abbrev": "Maoist",
+        "votes": 26880,
+        "rank": 1
+      },
+      {
+        "name": "शंकर पोख्रेल",
+        "party": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+        "party_abbrev": "UML",
+        "votes": 26687,
+        "rank": 2
+      },
+      {
+        "name": "बिशाल अधिकारी",
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 15861,
+        "rank": 3
+      },
+      {
+        "name": "भोलानाथ योगी",
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 2273,
+        "rank": 4
+      },
+      {
+        "name": "खडक बहादुर बुढा मगर",
+        "party": "मंगोल नेशनल अर्गनाइजेसन",
+        "party_abbrev": "MNO",
+        "votes": 967,
+        "rank": 5
+      },
+      {
+        "name": "नेत्र प्रसाद पाण्डेय",
+        "party": "नेपाल कम्युनिष्ट पार्टी (मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 484,
+        "rank": 6
+      },
+      {
+        "name": "रेशम  चौधरी",
+        "party": "नागरिक उन्मुक्ति पार्टी",
+        "party_abbrev": "NUP",
+        "votes": 482,
+        "rank": 7
+      },
+      {
+        "name": "शसीराम चौधरी",
+        "party": "हाम्रो नेपाली पार्टी",
+        "party_abbrev": "HNP",
+        "votes": 271,
+        "rank": 8
+      },
+      {
+        "name": "गीता रावत",
+        "party": "नेपाल आमा पार्टी(एकल चुनाव चिन्ह)",
+        "party_abbrev": "नेपाल आमा पार्टी(एकल चुनाव चिन",
+        "votes": 197,
+        "rank": 9
+      },
+      {
+        "name": "कृष्ण बहादुर डाँगी",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 158,
+        "rank": 10
+      },
+      {
+        "name": "गोविन्द प्रसाद शर्मा",
+        "party": "नेपाली कांग्रेस (बी.पी.)",
+        "party_abbrev": "NC-BP",
+        "votes": 91,
+        "rank": 11
+      },
+      {
+        "name": "यमलाल जि.सी.",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 88,
+        "rank": 12
+      },
+      {
+        "name": "रामचन्द्र खड्का",
+        "party": "मौलिक जरोकिलो पार्टी",
+        "party_abbrev": "मौलिक जरोकिलो पार्टी",
+        "votes": 52,
+        "rank": 13
+      },
+      {
+        "name": "आसा राम वैद्य",
+        "party": "नेपाल मजदुर किसान पार्टी",
+        "party_abbrev": "नेपाल मजदुर किसान पार्टी",
+        "votes": 24,
+        "rank": 14
+      },
+      {
+        "name": "भुपनाथ अर्जेल",
+        "party": "स्वतन्त्र",
+        "party_abbrev": "IND",
+        "votes": 15,
+        "rank": 15
+      }
+    ]
+  },
+  "path_to_victory": {
+    "total_voters": 140964,
+    "estimated_turnout": 88808,
+    "turnout_rate": 0.63,
+    "win_target": 22848,
+    "rsp_base_votes": 15861,
+    "swing_pool": 125103,
+    "votes_needed": 6987,
+    "required_capture_rate": 24.1,
+    "difficulty": "competitive",
+    "enp": 3.3,
+    "rsp_2079_votes": 15861,
+    "rsp_2079_share": 21.28
+  },
+  "total_voters": 140964,
+  "total_male": 68558,
+  "total_female": 72406,
+  "polling_stations": [
+    {
+      "name": "सिद्धरत्ननाथ मा.बि. नारायणपुर",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "10",
+      "total": 7935,
+      "male": 3750,
+      "female": 4185,
+      "swing_voters": 1378,
+      "first_time": 307,
+      "top_community": {
+        "चौधरी": 2001,
+        "थारु": 382,
+        "थरुनी": 334
+      }
+    },
+    {
+      "name": "प्रा.बि. शिवपुर",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "11",
+      "total": 2717,
+      "male": 1317,
+      "female": 1400,
+      "swing_voters": 429,
+      "first_time": 89,
+      "top_community": {
+        "चौधरी": 217,
+        "रोका": 167,
+        "वली": 148
+      }
+    },
+    {
+      "name": "बालकल्याण आ.बि खैरा",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "11",
+      "total": 2861,
+      "male": 1408,
+      "female": 1452,
+      "swing_voters": 475,
+      "first_time": 78,
+      "top_community": {
+        "चौधरी": 1011,
+        "थारु": 144,
+        "डाँगी": 136
+      }
+    },
+    {
+      "name": "मा.वि. रत्नपुर",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "12",
+      "total": 2361,
+      "male": 1152,
+      "female": 1209,
+      "swing_voters": 358,
+      "first_time": 70,
+      "top_community": {
+        "चौधरी": 227,
+        "मगर": 119,
+        "बस्नेत": 99
+      }
+    },
+    {
+      "name": "मा.वि. हापुर बिजौरी",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "12",
+      "total": 5795,
+      "male": 2866,
+      "female": 2929,
+      "swing_voters": 979,
+      "first_time": 217,
+      "top_community": {
+        "चौधरी": 671,
+        "मगर": 382,
+        "बुढा": 222
+      }
+    },
+    {
+      "name": "बराहक्षेत्र मा.बि. सेवार बनगाउँ",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "13",
+      "total": 6513,
+      "male": 3015,
+      "female": 3498,
+      "swing_voters": 1153,
+      "first_time": 292,
+      "top_community": {
+        "मगर": 1106,
+        "चौधरी": 546,
+        "गिरी": 368
+      }
+    },
+    {
+      "name": "बालमन्दिर प्रा.बि. घोराही",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "14",
+      "total": 6618,
+      "male": 3127,
+      "female": 3491,
+      "swing_voters": 1078,
+      "first_time": 262,
+      "top_community": {
+        "चौधरी": 664,
+        "मगर": 602,
+        "श्रेष्ठ": 270
+      }
+    },
+    {
+      "name": "पद्मोदय पब्लिक नमुना मावि भरतपुर",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "15",
+      "total": 10969,
+      "male": 5316,
+      "female": 5653,
+      "swing_voters": 1834,
+      "first_time": 483,
+      "top_community": {
+        "चौधरी": 664,
+        "श्रेष्ठ": 594,
+        "मगर": 368
+      }
+    },
+    {
+      "name": "आ.वि. ,बाहुनडाँडा",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "16",
+      "total": 2303,
+      "male": 1109,
+      "female": 1194,
+      "swing_voters": 367,
+      "first_time": 70,
+      "top_community": {
+        "चौधरी": 708,
+        "थारु": 122,
+        "थापा": 104
+      }
+    },
+    {
+      "name": "प्रा.बि. सानी अम्बापुर",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "16",
+      "total": 3465,
+      "male": 1652,
+      "female": 1813,
+      "swing_voters": 590,
+      "first_time": 128,
+      "top_community": {
+        "चौधरी": 1115,
+        "भण्डारी": 136,
+        "मगर": 124
+      }
+    },
+    {
+      "name": "गोरक्ष रत्ननाथ मा.बि. चौधेरा",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "17",
+      "total": 2795,
+      "male": 1343,
+      "female": 1452,
+      "swing_voters": 510,
+      "first_time": 160,
+      "top_community": {
+        "चौधरी": 854,
+        "योगी": 211,
+        "मगर": 186
+      }
+    },
+    {
+      "name": "प्रा.बि. कर्जाहि गैरागाउ",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "17",
+      "total": 3242,
+      "male": 1584,
+      "female": 1658,
+      "swing_voters": 535,
+      "first_time": 149,
+      "top_community": {
+        "चौधरी": 1238,
+        "अधिकारी": 109,
+        "मगर": 105
+      }
+    },
+    {
+      "name": "प्रा.बि. हरिद्धार",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "17",
+      "total": 2458,
+      "male": 1174,
+      "female": 1284,
+      "swing_voters": 424,
+      "first_time": 138,
+      "top_community": {
+        "चौधरी": 952,
+        "मगर": 149,
+        "आचार्य": 81
+      }
+    },
+    {
+      "name": "बेलघारी आ.वि. बेलघारी",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "18",
+      "total": 2070,
+      "male": 1008,
+      "female": 1062,
+      "swing_voters": 310,
+      "first_time": 80,
+      "top_community": {
+        "चौधरी": 204,
+        "मगर": 145,
+        "पुरी": 71
+      }
+    },
+    {
+      "name": "मावि रझेना",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "18",
+      "total": 5575,
+      "male": 2599,
+      "female": 2976,
+      "swing_voters": 941,
+      "first_time": 214,
+      "top_community": {
+        "मगर": 563,
+        "चौधरी": 381,
+        "पुन": 331
+      }
+    },
+    {
+      "name": "भगवती आ.वि. होडवाङ्ग",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "19",
+      "total": 2538,
+      "male": 1319,
+      "female": 1219,
+      "swing_voters": 477,
+      "first_time": 97,
+      "top_community": {
+        "मगर": 768,
+        "पुन": 247,
+        "क्षेत्री": 129
+      }
+    },
+    {
+      "name": "राजा रजवाली प्रा.बि. राम्चे",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "19",
+      "total": 2000,
+      "male": 1078,
+      "female": 922,
+      "swing_voters": 369,
+      "first_time": 71,
+      "top_community": {
+        "मगर": 666,
+        "पुन": 135,
+        "सार्की": 105
+      }
+    },
+    {
+      "name": "आ.वि. सुनपुर",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "4",
+      "total": 2135,
+      "male": 1032,
+      "female": 1103,
+      "swing_voters": 349,
+      "first_time": 80,
+      "top_community": {
+        "चौधरी": 318,
+        "पौडेल": 100,
+        "पाण्डेय": 86
+      }
+    },
+    {
+      "name": "प्रा.बि. सवारीकोट",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "4",
+      "total": 933,
+      "male": 451,
+      "female": 482,
+      "swing_voters": 121,
+      "first_time": 23,
+      "top_community": {
+        "मगर": 422,
+        "पुन": 77,
+        "घर्ती": 70
+      }
+    },
+    {
+      "name": "मा.वि. डाँडागाउँ ,गोग्ली",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "4",
+      "total": 1553,
+      "male": 777,
+      "female": 776,
+      "swing_voters": 245,
+      "first_time": 59,
+      "top_community": {
+        "चौधरी": 370,
+        "सुवेदी": 60,
+        "देवकोटा": 60
+      }
+    },
+    {
+      "name": "वडा कार्यालय भवन वडा नं. ४",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "4",
+      "total": 1568,
+      "male": 738,
+      "female": 830,
+      "swing_voters": 276,
+      "first_time": 72,
+      "top_community": {
+        "चौधरी": 200,
+        "भण्डारी": 111,
+        "आचार्य": 85
+      }
+    },
+    {
+      "name": "प्रा.बि. गुरुवागाउ",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "6",
+      "total": 5026,
+      "male": 2511,
+      "female": 2515,
+      "swing_voters": 850,
+      "first_time": 175,
+      "top_community": {
+        "चौधरी": 1522,
+        "वली": 351,
+        "मगर": 211
+      }
+    },
+    {
+      "name": "जनभावना सामुदायिक बन समूहको भवन घुस्रा",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "7",
+      "total": 2121,
+      "male": 1032,
+      "female": 1089,
+      "swing_voters": 313,
+      "first_time": 49,
+      "top_community": {
+        "चौधरी": 1091,
+        "योगी": 114,
+        "शाह": 95
+      }
+    },
+    {
+      "name": "मा.बि. सौडियार",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "7",
+      "total": 2506,
+      "male": 1216,
+      "female": 1290,
+      "swing_voters": 421,
+      "first_time": 76,
+      "top_community": {
+        "चौधरी": 1780,
+        "मगर": 52,
+        "थरुनी": 47
+      }
+    },
+    {
+      "name": "माता पबित्रा देबी साङवेद संस्कृत आ.वि. सुक्रवार",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "7",
+      "total": 1024,
+      "male": 500,
+      "female": 524,
+      "swing_voters": 154,
+      "first_time": 21,
+      "top_community": {
+        "चौधरी": 629,
+        "वली": 34,
+        "क्षेत्री": 22
+      }
+    },
+    {
+      "name": "नारायण प्रा.वि., सेवार ढिकपुर",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "8",
+      "total": 3317,
+      "male": 1625,
+      "female": 1692,
+      "swing_voters": 609,
+      "first_time": 116,
+      "top_community": {
+        "चौधरी": 998,
+        "वली": 248,
+        "डाँगी": 220
+      }
+    },
+    {
+      "name": "सर्वौदय आ.वि. बुधौरा",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "8",
+      "total": 2411,
+      "male": 1185,
+      "female": 1226,
+      "swing_voters": 438,
+      "first_time": 61,
+      "top_community": {
+        "चौधरी": 1320,
+        "थारु": 148,
+        "थरुनी": 140
+      }
+    },
+    {
+      "name": "जनता प्रा.बि. अस्परी मुकुन्डाडा",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "9",
+      "total": 2256,
+      "male": 1108,
+      "female": 1148,
+      "swing_voters": 369,
+      "first_time": 69,
+      "top_community": {
+        "चौधरी": 664,
+        "डाँगी": 154,
+        "के.सी.": 141
+      }
+    },
+    {
+      "name": "नरदेबी मा.बि. तेघरा",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "9",
+      "total": 2150,
+      "male": 1025,
+      "female": 1125,
+      "swing_voters": 367,
+      "first_time": 70,
+      "top_community": {
+        "चौधरी": 591,
+        "शाह": 143,
+        "बस्नेत": 113
+      }
+    },
+    {
+      "name": "प्रा.वि. त्रिबेणी कर्मडुवा, ढिकपुर",
+      "municipality": "घोराही उपमहानगरपालिका",
+      "ward": "9",
+      "total": 1590,
+      "male": 779,
+      "female": 811,
+      "swing_voters": 305,
+      "first_time": 77,
+      "top_community": {
+        "चौधरी": 585,
+        "डाँगी": 80,
+        "के.सी.": 61
+      }
+    },
+    {
+      "name": "लक्ष्मी आ.वि. लक्ष्मीपुर",
+      "municipality": "तुल्सीपुर उपमहानगरपालिका",
+      "ward": "16",
+      "total": 6283,
+      "male": 3142,
+      "female": 3141,
+      "swing_voters": 1031,
+      "first_time": 168,
+      "top_community": {
+        "चौधरी": 2418,
+        "बस्नेत": 450,
+        "के.सी.": 278
+      }
+    },
+    {
+      "name": "जनकल्याण मा.वि. दुधरास",
+      "municipality": "तुल्सीपुर उपमहानगरपालिका",
+      "ward": "17",
+      "total": 2820,
+      "male": 1385,
+      "female": 1435,
+      "swing_voters": 449,
+      "first_time": 74,
+      "top_community": {
+        "चौधरी": 833,
+        "बस्नेत": 177,
+        "नेपाली": 152
+      }
+    },
+    {
+      "name": "दिपेन्द्र मा.बि. मानपुर",
+      "municipality": "तुल्सीपुर उपमहानगरपालिका",
+      "ward": "17",
+      "total": 3496,
+      "male": 1671,
+      "female": 1825,
+      "swing_voters": 604,
+      "first_time": 99,
+      "top_community": {
+        "चौधरी": 681,
+        "वली": 321,
+        "बस्नेत": 200
+      }
+    },
+    {
+      "name": "वडा कार्यालय भवन वडा नं. १८",
+      "municipality": "तुल्सीपुर उपमहानगरपालिका",
+      "ward": "18",
+      "total": 3375,
+      "male": 1619,
+      "female": 1756,
+      "swing_voters": 539,
+      "first_time": 119,
+      "top_community": {
+        "चौधरी": 780,
+        "वली": 152,
+        "बस्नेत": 138
+      }
+    },
+    {
+      "name": "शु्भकोटी प्रा.बि. मनिकापुर",
+      "municipality": "तुल्सीपुर उपमहानगरपालिका",
+      "ward": "18",
+      "total": 2915,
+      "male": 1433,
+      "female": 1482,
+      "swing_voters": 514,
+      "first_time": 87,
+      "top_community": {
+        "नेपाली": 349,
+        "वली": 308,
+        "खड्का": 217
+      }
+    },
+    {
+      "name": "जनता विद्दापिठ बिजौरी",
+      "municipality": "तुल्सीपुर उपमहानगरपालिका",
+      "ward": "19",
+      "total": 1873,
+      "male": 868,
+      "female": 1005,
+      "swing_voters": 330,
+      "first_time": 55,
+      "top_community": {
+        "चौधरी": 418,
+        "खड्का": 103,
+        "वली": 62
+      }
+    },
+    {
+      "name": "नवजागरण आ.वि. कुटीचौर",
+      "municipality": "तुल्सीपुर उपमहानगरपालिका",
+      "ward": "19",
+      "total": 3086,
+      "male": 1542,
+      "female": 1544,
+      "swing_voters": 431,
+      "first_time": 44,
+      "top_community": {
+        "वली": 302,
+        "मगर": 294,
+        "खड्का": 221
+      }
+    },
+    {
+      "name": "महेन्द्र मा.बि. वोझपोखरा",
+      "municipality": "बंगलाचुली गाउँपालिका",
+      "ward": "1",
+      "total": 1857,
+      "male": 867,
+      "female": 990,
+      "swing_voters": 357,
+      "first_time": 87,
+      "top_community": {
+        "मगर": 413,
+        "कामी": 142,
+        "सार्की": 92
+      }
+    },
+    {
+      "name": "कालिका प्रा.वि. , बढिपोखरा",
+      "municipality": "बंगलाचुली गाउँपालिका",
+      "ward": "2",
+      "total": 719,
+      "male": 345,
+      "female": 374,
+      "swing_voters": 129,
+      "first_time": 36,
+      "top_community": {
+        "मगर": 266,
+        "कामी": 62,
+        "पुन": 35
+      }
+    },
+    {
+      "name": "प्रा.वि. मरपेस",
+      "municipality": "बंगलाचुली गाउँपालिका",
+      "ward": "2",
+      "total": 934,
+      "male": 461,
+      "female": 473,
+      "swing_voters": 206,
+      "first_time": 55,
+      "top_community": {
+        "मगर": 293,
+        "पुन": 92,
+        "सुनार": 88
+      }
+    },
+    {
+      "name": "महेन्द्र मावि श्रीवारी",
+      "municipality": "बंगलाचुली गाउँपालिका",
+      "ward": "3",
+      "total": 1560,
+      "male": 723,
+      "female": 837,
+      "swing_voters": 268,
+      "first_time": 46,
+      "top_community": {
+        "खत्री": 162,
+        "सार्की": 119,
+        "क्षेत्री": 100
+      }
+    },
+    {
+      "name": "मावि भेडाबारी, मुलाबारी",
+      "municipality": "बंगलाचुली गाउँपालिका",
+      "ward": "3",
+      "total": 523,
+      "male": 270,
+      "female": 253,
+      "swing_voters": 72,
+      "first_time": 11,
+      "top_community": {
+        "सार्की": 93,
+        "मगर": 50,
+        "खत्री": 42
+      }
+    },
+    {
+      "name": "सरस्वती सामुदायिक भवन लेकतापा",
+      "municipality": "बंगलाचुली गाउँपालिका",
+      "ward": "3",
+      "total": 411,
+      "male": 191,
+      "female": 220,
+      "swing_voters": 71,
+      "first_time": 15,
+      "top_community": {
+        "पुन": 73,
+        "मगर": 39,
+        "कामी": 33
+      }
+    },
+    {
+      "name": "गढी सामुदायिक वनको भवन",
+      "municipality": "बंगलाचुली गाउँपालिका",
+      "ward": "4",
+      "total": 2075,
+      "male": 1004,
+      "female": 1071,
+      "swing_voters": 347,
+      "first_time": 80,
+      "top_community": {
+        "मगर": 185,
+        "पुन": 177,
+        "डाँगी": 157
+      }
+    },
+    {
+      "name": "महेन्द्र आ. वि. तापा",
+      "municipality": "बंगलाचुली गाउँपालिका",
+      "ward": "4",
+      "total": 372,
+      "male": 156,
+      "female": 216,
+      "swing_voters": 55,
+      "first_time": 8,
+      "top_community": {
+        "कामी": 51,
+        "पुन": 44,
+        "घर्ती": 31
+      }
+    },
+    {
+      "name": "सुधा मावि झेल्नेटा बी ब्लक",
+      "municipality": "बंगलाचुली गाउँपालिका",
+      "ward": "5",
+      "total": 2125,
+      "male": 1084,
+      "female": 1041,
+      "swing_voters": 318,
+      "first_time": 74,
+      "top_community": {
+        "मगर": 496,
+        "वली": 471,
+        "क्षेत्री": 169
+      }
+    },
+    {
+      "name": "आधारभूत स्वास्थ्य केन्द्र भवन भुटनेटा",
+      "municipality": "बंगलाचुली गाउँपालिका",
+      "ward": "6",
+      "total": 1860,
+      "male": 923,
+      "female": 937,
+      "swing_voters": 304,
+      "first_time": 42,
+      "top_community": {
+        "खत्री": 322,
+        "मगर": 243,
+        "डाँगी": 161
+      }
+    },
+    {
+      "name": "सरस्वती मा.बि., जबरकोट",
+      "municipality": "बंगलाचुली गाउँपालिका",
+      "ward": "7",
+      "total": 2073,
+      "male": 1141,
+      "female": 932,
+      "swing_voters": 419,
+      "first_time": 101,
+      "top_community": {
+        "मगर": 845,
+        "खत्री": 80,
+        "थापा": 79
+      }
+    },
+    {
+      "name": "मावि हाँसीपुर",
+      "municipality": "बंगलाचुली गाउँपालिका",
+      "ward": "8",
+      "total": 1803,
+      "male": 937,
+      "female": 866,
+      "swing_voters": 347,
+      "first_time": 78,
+      "top_community": {
+        "मगर": 681,
+        "खत्री": 197,
+        "गाहा": 127
+      }
+    }
+  ],
+  "swing_voters": 23815,
+  "female_ratio": 51.4,
+  "first_time_voters": 5132,
+  "top_communities": {
+    "चौधरी": 26651,
+    "मगर": 9773,
+    "वली": 2397,
+    "पुन": 1211,
+    "बस्नेत": 1177,
+    "डाँगी": 908,
+    "श्रेष्ठ": 864,
+    "खत्री": 803,
+    "थारु": 796,
+    "खड्का": 541,
+    "थरुनी": 521,
+    "नेपाली": 501,
+    "के.सी.": 480,
+    "क्षेत्री": 420,
+    "सार्की": 409,
+    "गिरी": 368,
+    "योगी": 325,
+    "कामी": 288,
+    "भण्डारी": 247,
+    "शाह": 238
+  },
+  "age_distribution": {
+    "36-50": 45617,
+    "26-35": 36209,
+    "51-65": 28801,
+    "65+": 18487,
+    "18-25": 11850
+  },
+  "average_age": 44.8,
+  "census_macrodata": {
+    "caste_ethnicity": {
+      "Kshetri": 178551,
+      "Tharu": 177872,
+      "Magar": 97428,
+      "Brahman - Hill": 63140,
+      "Bishwokarma": 45850,
+      "Pariyar": 19077,
+      "Sanyasi/Dasnami": 11907,
+      "Mijar": 10358,
+      "Yadav": 9263,
+      "Kumal": 9242,
+      "Thakuri": 8284,
+      "Musalman": 3261,
+      "Newa: (Newar)": 3018,
+      "Brahman - Tarai": 2001,
+      "Sunuwar": 496,
+      "Chamar/Harijan/Ram": 449,
+      "Others": 59
+    },
+    "religion": {
+      "hindu": 639022,
+      "christian": 11929,
+      "islam": 7113,
+      "prakriti": 6269,
+      "bouddha": 5932,
+      "kirat": 51,
+      "bahai": 22,
+      "bon": 11,
+      "sikha": 3,
+      "jain": 0
+    },
+    "mother_tongue": {
+      "Nepali": 450278,
+      "Tharu": 174181,
+      "Magar Dhut": 14209,
+      "Avadhi": 13920,
+      "Magar Kham": 7594,
+      "Hindi": 3147,
+      "Nepalbhasha (Newari)": 1352,
+      "Kumal": 1013,
+      "Gurung": 719,
+      "Bhojpuri": 672,
+      "Urdu": 496,
+      "Maithili": 270,
+      "Musalman": 148,
+      "Others": 122,
+      "Chhantyal": 35,
+      "Jumli": 26,
+      "Khash": 22,
+      "Sanskrit": 10
+    },
+    "literacy": {
+      "read_write": 501622,
+      "read_only": 2163,
+      "cannot_read_write": 112997,
+      "total": 617041
+    },
+    "marital_status": {
+      "never_married": 175128,
+      "married": 352661,
+      "widow": 24038,
+      "divorced": 1007,
+      "separated": 2179
+    },
+    "total_ethnic_groups": 17,
+    "census_population": 674993,
+    "census_pop_male": 320573,
+    "census_pop_female": 354420
+  },
+  "election_2079_pr": {
+    "total_valid_votes": 74499,
+    "total_parties": 47,
+    "winner_party": "CPN-ML",
+    "winner_party_np": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+    "winner_votes": 23568,
+    "rsp_votes": 13033,
+    "rsp_vote_share": 17.49,
+    "rsp_rank": 3,
+    "rsp_gap_to_winner": 10535,
+    "top_parties": [
+      {
+        "rank": 1,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत मार्क्सवादी लेनिनवादी)",
+        "party_abbrev": "CPN-ML",
+        "votes": 23568,
+        "vote_share": 31.64
+      },
+      {
+        "rank": 2,
+        "party": "नेपाली काँग्रेस",
+        "party_abbrev": "NC",
+        "votes": 19591,
+        "vote_share": 26.3
+      },
+      {
+        "rank": 3,
+        "party": "राष्ट्रिय स्वतन्त्र पार्टी",
+        "party_abbrev": "RSP",
+        "votes": 13033,
+        "vote_share": 17.49
+      },
+      {
+        "rank": 4,
+        "party": "एकल चिन्ह  गोलाकारभित्र हँसिया हथौडा (नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)/नेपाल समाजवादी पार्टी)",
+        "party_abbrev": "Maoist",
+        "votes": 10820,
+        "vote_share": 14.52
+      },
+      {
+        "rank": 5,
+        "party": "राष्ट्रिय प्रजातन्त्र पार्टी",
+        "party_abbrev": "RPP",
+        "votes": 3095,
+        "vote_share": 4.15
+      },
+      {
+        "rank": 6,
+        "party": "मंगोल नेशनल अर्गनाइजेशन",
+        "party_abbrev": "MNO",
+        "votes": 943,
+        "vote_share": 1.27
+      },
+      {
+        "rank": 7,
+        "party": "नेपाल कम्युनिष्ट पार्टी (एकीकृत समाजवादी)",
+        "party_abbrev": "CPN-US",
+        "votes": 782,
+        "vote_share": 1.05
+      },
+      {
+        "rank": 8,
+        "party": "नागरिक उन्मुक्ति पार्टी",
+        "party_abbrev": "NUP",
+        "votes": 770,
+        "vote_share": 1.03
+      },
+      {
+        "rank": 9,
+        "party": "हाम्रो नेपाली पार्टी",
+        "party_abbrev": "HNP",
+        "votes": 457,
+        "vote_share": 0.61
+      },
+      {
+        "rank": 10,
+        "party": "राष्ट्रिय जनमोर्चा",
+        "party_abbrev": "RJM",
+        "votes": 312,
+        "vote_share": 0.42
+      }
+    ]
+  }
+}
